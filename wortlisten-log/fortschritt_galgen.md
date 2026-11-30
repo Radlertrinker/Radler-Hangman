@@ -57,3 +57,17 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
   - `abertausende` – Pluralform
   - `abfretten` – österreichisch
   - `abmarachen` – regional
+
+### 2026-11-30 – ERGAENZEN – Tag 1 / Paket 1 (A–M)
+- Paket 1 (A–M): `aachen` – `bartscherer` (Ergänzung über den ganzen Paketbereich)
+- **Geprüft bis:** `abschrift` (unverändert – im Modus ERGAENZEN wurden keine Bestandswörter geprüft; nächster BEREINIGEN-Lauf für Paket 1 A–M setzt nach `abschrift` fort)
+- Entfernt: 0
+- Hinzugefügt: 150 (keins davon in entfernt_galgen.txt; Existenz in beiden Schreibweisen ä/ae usw. geprüft; danach LC_ALL=C sortiert, keine Duplikate)
+  - Schwerpunkt: fehlende Vornamen, Städte/Länder/Regionen, Mythologie-Figuren, Monatsnamen (april, august) sowie gut ratbare Komposita
+  - Liste: aaron abel abraham accra achilles adam adele adelheid adelina adenauer adolf adonis adrian adriana adrienne aeneas agamemnon agatha agnes agneta ahmed aida aileen ajaccio ajax aladin alan albert alberta alberto aleksandra alessia alexander alexandra alfonso alfred alhambra alibaba alicante alice alicia alina aline alisa alissa almaty alois alpakawolle alpenhuette alpensee altmuehl amadeus amalfi amalia amanda ameisennest amelia amelie amira ampelmann anabel anabella anastasia anchorage andrea andreas andromeda angela angelika angelique anglerhut anika anita anja ankara anke anna annabell anneke annette annika anouk antalya antares antigone antje antoine anton antonella antonia antonio anubis apennin apfelkorn apfelschorle aphrodite april aquariumfisch archimedes ares ariadne arian ariana arizona arkansas armin arne artemis arthur assisi asuncion athena athene attila auckland august augusta aurelia aurora avignon axolotl ayla aylin azra babette babybauch babyflasche babykatze babyphone bacchus badeente badeschaum baklava baku balsamico baltimore balzac bamako bambi bananenbrot bananeneis bananenmilch bananensplit bandsalat bangalore barack barbados barbara barcelona barnabas
+- Unsichere Fälle (aufgenommen, bitte ggf. prüfen):
+  - `aquariumfisch`, `alpakawolle`, `ameisennest`, `bandsalat` – seltenere Komposita, aber gut ratbar
+  - `azra`, `aylin`, `ayla`, `amira`, `anouk`, `agneta`, `anneke` – Vornamen, regional/weniger verbreitet
+  - `ajaccio`, `asuncion` (ohne Akzent), `bamako`, `almaty` – Orte, evtl. weniger bekannt
+  - `ampelmann` – Eigenname/Begriff (Ost-Ampelmännchen)
+- Bemerkung: Bestandsliste enthält noch ~37.600 Zeilen mit ä/ö/ü/ß (wird beim BEREINIGEN paketweise umgeschrieben)
