@@ -88,3 +88,18 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
   - `beamte`/`beamter`, `beauftragte`, `bedienstete`/`bediensteter`, `befragte` – substantivierte Adjektive, beide Grundformen behalten
   - `beauty`, `beatnik`, `bebop`, `beatbox` – Anglizismen, im Deutschen gebräuchlich
   - `bauz`, `bazi` – Interjektion/bairisch
+
+### 2026-12-01 – ERGAENZEN – Tag 2 / Paket 2 (A–M)
+- Paket 2 (A–M): `bartschmuck` – `defloration` (Ergänzung über den ganzen Paketbereich)
+- **Geprüft bis:** `begeifern` (unverändert – im Modus ERGAENZEN wurden keine Bestandswörter geprüft; nächster BEREINIGEN-Lauf für Paket 2 A–M setzt bei `begeistern` fort)
+- Entfernt: 0
+- Hinzugefügt: 144 (keins davon in entfernt_galgen.txt; Existenz in beiden Schreibweisen ä/ae usw. geprüft; danach LC_ALL=C sortiert, keine Duplikate)
+  - Schwerpunkt: fehlende Vornamen, Städte/Länder/Regionen, Mythologie-Figuren, bekannte Persönlichkeiten (Komponisten, Maler, Schriftsteller) sowie einige gut ratbare Alltagswörter (bikini, camembert, couscous, bobbycar, comicheft, bastelschere, bastelkleber, beutelratte)
+  - Bewusst nicht aufgenommen: Mehrwort-Namen (buenosaires, bugsbunny), englische/lateinische Schreibweisen mit gängiger deutscher Form (cairo, california, calcutta, copernicus, confucius, centaurus, cronos)
+  - Liste: bastelkleber bastelschere bastian beate beelzebub beethoven belinda belize benedikt benin benjamin bergamo bermuda bernadette bernhard berta bethlehem bettina beutelratte bhutan bianca biarritz bikini bilbao birgit birmingham birte bismarck bizet bjoern bobbycar boccaccio bodo bogota bologna bonhoeffer bonnie boreas boris bosch bosporus botswana botticelli brahms brandt bratislava bretagne brighton brigitte brisbane bristol brooklyn brunhild brunhilde bruno buddha burkhard burundi byron calypso cambridge camembert camilla camus canberra cannes caracas caravaggio cardiff carina carl carla carlo carlos carlotta carmen carolin caroline carsten cassandra cassiopeia catania catherine cayenne cecilia celina cerberus ceres cervantes cezanne chamonix chanel chantal chaplin charlotte charon chelsea chris christa christian christiane christina christine christoph christopher cincinnati cindy circe claire clara clarissa claudia claus clemens cleo cleopatra colin colorado columbia columbus comicheft connecticut conny cordoba cornelia cornwall couscous cupido curie daedalus dakar dakota dali dallas daniel daniela daphne dario darjeeling darwin david debora deborah debussy
+- Unsichere Fälle (aufgenommen, bitte ggf. prüfen):
+  - `cupido`, `boreas`, `charon`, `ceres`, `daedalus` (ohne ä-Umschrift, lat. Daedalus) – Mythologie, weniger bekannt
+  - `bosch`, `chanel` – Personen-/Markennamen
+  - `cayenne` – Stadt und Pfeffer
+  - `darjeeling`, `chamonix`, `biarritz`, `cordoba`, `cardiff` – englisch/französisch geschriebene Orte, evtl. schwer ratbar
+  - `bjoern`, `birte`, `carlotta`, `celina`, `dario`, `conny`, `cleo` – Vornamen, regional/weniger verbreitet
