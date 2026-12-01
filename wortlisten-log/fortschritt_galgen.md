@@ -71,3 +71,20 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
   - `ajaccio`, `asuncion` (ohne Akzent), `bamako`, `almaty` – Orte, evtl. weniger bekannt
   - `ampelmann` – Eigenname/Begriff (Ost-Ampelmännchen)
 - Bemerkung: Bestandsliste enthält noch ~37.600 Zeilen mit ä/ö/ü/ß (wird beim BEREINIGEN paketweise umgeschrieben)
+
+### 2026-12-01 – BEREINIGEN – Tag 2 / Paket 2 (A–M)
+- Paket 2 (A–M): `bartschmuck` – `defloration`, geprüft in diesem Lauf: `bartschmuck` – `begeifern` (2.000 Wörter)
+- **Geprüft bis:** `begeifern` (nächster BEREINIGEN-Lauf für Paket 2 A–M setzt bei `begeistern` fort)
+- Entfernt: 644 (423 gebeugte Formen, 188 regelwidrig – davon fast alle über 14 Buchstaben, 3 unter 4 –, 17 unbekannt, 13 englische Fremdwörter, 2 Duplikate nach Umschreibung: `baß`, `bauausschuß`, 1 Tippfehler/Nebenform: `beflüglung`)
+- Hinzugefügt: 0 · Umgeschrieben (ä/ö/ü/ß → ae/oe/ue/ss): 155
+- Unsichere Fälle (drin gelassen):
+  - `bashen` – Anglizismus-Verb (alle gebeugten Formen entfernt)
+  - `basilica` – lat./ital. Nebenform von `basilika`
+  - `basso`, `bates`, `bath`, `bataille` – fremdsprachlich/Eigennamen
+  - `bauerei`, `bauersame`, `baugefangene`, `bauerntrine` – selten/regional
+  - `bauchkneipen` – regionale Variante von `bauchkneifen`
+  - `baumer`, `baeumer`, `baumert`, `baeumler`, `baustert`, `beermann`, `becherbach` – seltene Familien-/Ortsnamen
+  - `beaugapfeln`, `begehrnis`, `begebnis`, `bedraeuen` – scherzhaft/veraltet
+  - `beamte`/`beamter`, `beauftragte`, `bedienstete`/`bediensteter`, `befragte` – substantivierte Adjektive, beide Grundformen behalten
+  - `beauty`, `beatnik`, `bebop`, `beatbox` – Anglizismen, im Deutschen gebräuchlich
+  - `bauz`, `bazi` – Interjektion/bairisch
