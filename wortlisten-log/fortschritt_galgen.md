@@ -103,3 +103,21 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
   - `cayenne` – Stadt und Pfeffer
   - `darjeeling`, `chamonix`, `biarritz`, `cordoba`, `cardiff` – englisch/französisch geschriebene Orte, evtl. schwer ratbar
   - `bjoern`, `birte`, `carlotta`, `celina`, `dario`, `conny`, `cleo` – Vornamen, regional/weniger verbreitet
+
+### 2026-12-02 – BEREINIGEN – Tag 3 / Paket 3 (A–M)
+- Paket 3 (A–M): `deflorieren` – `farbsättigung`, geprüft in diesem Lauf: `deflorieren` – `diskonterhöhung` (2.000 Wörter)
+- **Geprüft bis:** `diskonterhöhung` (nächster BEREINIGEN-Lauf für Paket 3 A–M setzt bei `diskontgeschäft` fort)
+- Entfernt: 676 (374 gebeugte Formen, 233 regelwidrig – 221 über 14 Buchstaben, 12 unter 4 –, 37 englische Fremdwörter, 31 unbekannt/fremdsprachige Fragmente, 1 falsche Schreibung: `desweiteren`)
+- Hinzugefügt: 0 (davon Eigennamen: 0) · Umgeschrieben (ä/ö/ü/ß → ae/oe/ue/ss): 99 · Duplikate nach Umschreibung: 0
+- Unsichere Fälle (drin gelassen):
+  - `deidesheimer`, `delitzscher`, `dessauer` – Ableitungen von Ortsnamen
+  - `deichen`, `dekatieren`, `dibbeln`, `dibbelmaschine`, `dibbelsaat` – selten/fachsprachlich
+  - `dekokt`, `demiurg`, `deponens`, `diachronie`, `dimorph`, `diluvial`, `dioskuren` – Fachwörter, wenig bekannt
+  - `deubel`, `deiwel`, `detto`, `dirnchen`, `dicksack`, `dieselameise`, `dingskirchen` – regional/umgangssprachlich
+  - `diensttelephon` – veraltete Schreibung
+  - `digga` – Jugendsprache
+  - `deluxe`, `desktop`, `detox`, `dinner`, `discount`, `diner` – Anglizismen, im Deutschen gebräuchlich
+  - `deisler`, `demel`, `demirel`, `demichelis`, `diestel`, `digel`, `diel`, `dielmann`, `dickerhof`, `deppendorf` – seltene Familien-/Ortsnamen
+  - `deutsche`/`deutscher`, `delegierte`/`delegierter`, `deputierte`/`deputierter`, `deportierte` – substantivierte Adjektive, Grundformen behalten
+  - `dieser`, `dein`, `deinige`, `derselbige` – Pronomen-Grundformen behalten
+  - Partizipien mit Adjektivgebrauch behalten (z. B. `deformiert`, `dekoriert`, `deprimiert`, `desillusioniert`, `destilliert`, `differenziert`, `detailliert`, `designiert`, `diplomiert`)
