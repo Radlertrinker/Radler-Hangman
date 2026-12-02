@@ -496,4 +496,5 @@ let lastGo=0;$('bLob').addEventListener('click',e=>{const b=e.target.closest('#s
 function share(){const u=location.origin+location.pathname+'?r='+V.room;
  if(navigator.share){navigator.share({title:'Radlers Galgenmännchen',text:'Spiel mit mir Galgenmännchen!',url:u}).catch(()=>{})}
  else if(navigator.clipboard){navigator.clipboard.writeText(u).then(()=>toast('Link kopiert ✓'),()=>toast(u))}else toast(u)}
-</script></body></html>
+</script><script src="biermuster.js" defer></script>
+</body></html>
