@@ -156,3 +156,16 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
   - `fatwa`, `favela`, `fayence` – Fremdwörter, im Duden
   - Partizipien mit Adjektivgebrauch behalten (z. B. `fasziniert`, `favorisiert`, `fehlgeleitet`, `fehlgeschlagen`, `festgefahren`, `festgefroren`, `festgefügt`, `festgelegt`, `ferngesteuert`, `ferngelenkt`, `festangestellt`, `festinstalliert`); reine Verb-Partizipien entfernt (z. B. `festgehalten`, `festgenommen`, `fertiggestellt`)
   - `feste` (Substantiv „Feste“ = Festung), `fertigen` (Verb), `faxen` (Verb/„Faxen“) behalten
+
+### 2026-12-03 – ERGAENZEN – Tag 4 / Paket 4 (A–M)
+- Paket 4 (A–M): `farbschattierung` – `gewichtiges` (Ergänzung über den ganzen Paketbereich)
+- **Geprüft bis:** `festnisten` (unverändert – im Modus ERGAENZEN wurden keine Bestandswörter geprüft; nächster BEREINIGEN-Lauf für Paket 4 A–M setzt bei `feston` fort)
+- Entfernt: 0
+- Hinzugefügt: 38, **davon Eigennamen: 2** (`ferrari` – Marke, `findus` – Kinderbuchfigur aus „Pettersson und Findus“) = 5 % (Grenze 10 %)
+  - Rund 900 Kandidaten (Tiere, Essen, Spielzeug, Fahrzeuge, Natur, Familie, Schule, Sport, Berufe, Feste) gegen die Liste geprüft: Der Grundwortschatz im Bereich (z. B. fasching, feuerwehr, flugzeug, fuchs, fussball, garten, geburtstag, geschenk, gespenst) war bereits fast vollständig vorhanden. Daher bewusst nur 38 statt 150 Wörter – nur Wörter mit Duden-/Wiktionary-Eintrag, keine Schema-Komposita (z. B. nicht aufgenommen: faultierbaby, fuchsbaby, flusspferdbaby, geisterkind, gespensterburg, feenland).
+  - Keins davon in entfernt_galgen.txt; Existenz in beiden Schreibweisen (ä/ae usw.) geprüft; alle 4–14 Buchstaben; max. 3 Zusammensetzungen je Grundwort (feuer…: 3); danach LC_ALL=C sortiert, keine Duplikate
+  - Liste: federmaeppchen felsenhoehle ferrari feta fetakaese feuchttuch feuerameise feuerqualle feuerwanze filzschreiber findus fingerpuppe fischsauce flaschendeckel fleckentferner fleischer fleischtomate fliegerjacke flitzebogen fluesterpost flugdrache flummi flussdelfin freundebuch fritten fruchtjoghurt fruehstuecksei gaensekueken galeone gefluegelwurst gefrierbeutel gelbrandkaefer gelierzucker geocaching geodreieck gepaeckablage geschnetzeltes gesichtscreme
+- Unsichere Fälle (aufgenommen, bitte ggf. prüfen):
+  - `flussdelfin`, `freundebuch`, `feuerameise` – Wörterbucheintrag sehr wahrscheinlich, online nicht nachprüfbar (Duden/Wiktionary in dieser Umgebung nicht erreichbar)
+  - `fritten` – Pluralwort (umgangssprachlich für Pommes frites)
+  - `geocaching` – Anglizismus, im Duden

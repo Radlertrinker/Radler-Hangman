@@ -49499,6 +49499,7 @@ federkraft
 federkrieg
 federleicht
 federlesen
+federmaeppchen
 federmappe
 federmesser
 federn
@@ -49938,6 +49939,7 @@ felsengewirr
 felsengrab
 felsengruft
 felsengruppe
+felsenhoehle
 felseninsel
 felsenkeller
 felsenkette
@@ -50381,6 +50383,7 @@ fernziel
 fernzone
 fernzuendung
 fernzug
+ferrari
 ferrero
 ferse
 fersenbein
@@ -50689,6 +50692,8 @@ festzuschuss
 festzusetzen
 festzustehen
 festzustellen
+feta
+fetakaese
 fetal
 fete
 fetisch
@@ -50803,6 +50808,7 @@ feuchtkühl
 feuchtsalz
 feuchtschwül
 feuchtschwüle
+feuchttuch
 feuchtwange
 feuchtwarm
 feuchtwiese
@@ -50833,6 +50839,7 @@ feudel
 feudenheimer
 feuer
 feueralarm
+feuerameise
 feueranbeter
 feueranzünder
 feueratem
@@ -50906,6 +50913,7 @@ feuerpause
 feuerpolizei
 feuerpolizeilich
 feuerprobe
+feuerqualle
 feuerrad
 feuerrate
 feuerregen
@@ -50964,6 +50972,7 @@ feuerwaffe
 feuerwaffen
 feuerwalze
 feuerwand
+feuerwanze
 feuerwasser
 feuerwechsel
 feuerwehr
@@ -51542,6 +51551,7 @@ filzmatte
 filzpantoffel
 filzpariser
 filzpatschen
+filzschreiber
 filzschuh
 filzsohle
 filzstiefel
@@ -51874,6 +51884,7 @@ findlingsblock
 findlingsstein
 findung
 findungsprozess
+findus
 fine
 finesse
 finessen
@@ -51909,6 +51920,7 @@ fingernagel
 fingernagelgroß
 fingernägel
 fingernägeln
+fingerpuppe
 fingerreif
 fingerring
 fingers
@@ -52256,6 +52268,7 @@ fischreuse
 fischrogen
 fischräucherei
 fischsalat
+fischsauce
 fischschuppe
 fischschwanz
 fischschwarm
@@ -52562,6 +52575,7 @@ flaschenbauch
 flaschenbier
 flaschenbofist
 flaschenbürste
+flaschendeckel
 flaschenetikett
 flaschenförmig
 flaschengas
@@ -52652,6 +52666,7 @@ fleckenentferner
 fleckenlos
 fleckenreiniger
 fleckenstein
+fleckentferner
 fleckenwasser
 fleckerl
 fleckerlteppich
@@ -52704,6 +52719,7 @@ fleischbüchse
 fleischeinfuhr
 fleischeinlage
 fleischeinwaage
+fleischer
 fleischerbeil
 fleischerei
 fleischergeselle
@@ -52800,6 +52816,7 @@ fleischstück
 fleischsuppe
 fleischtag
 fleischtheke
+fleischtomate
 fleischtopf
 fleischverzehr
 fleischware
@@ -52942,6 +52959,7 @@ fliegerhaube
 fliegerhorst
 fliegerin
 fliegerisch
+fliegerjacke
 fliegerkappe
 fliegerkrankheit
 fliegeroffizier
@@ -53058,6 +53076,7 @@ flitterwerk
 flitterwoche
 flitterwochen
 flitzbogen
+flitzebogen
 flitzen
 flitzer
 flo
@@ -53211,6 +53230,7 @@ fluchtwelle
 fluchtwährung
 fluchwort
 fluchwürdig
+fluesterpost
 flug
 flugabwehr
 flugabwehrrakete
@@ -53250,6 +53270,7 @@ flugdeck
 flugdichte
 flugdienst
 flugdispatcher
+flugdrache
 flugeigenschaft
 flugeinlage
 flugente
@@ -53456,6 +53477,7 @@ fluid
 fluidum
 fluktuation
 fluktuieren
+flummi
 flunder
 flunkerei
 flunkerer
@@ -53509,6 +53531,7 @@ flussbarsch
 flussbecken
 flussbett
 flussdampfer
+flussdelfin
 flussdelta
 flussdichte
 flussebene
@@ -55758,6 +55781,7 @@ freuen
 freund
 freundchen
 freunde
+freundebuch
 freunden
 freundes
 freundesarm
@@ -56155,6 +56179,7 @@ fritsch
 fritsche
 frittate
 fritte
+fritten
 frittenbude
 fritteuse
 frittieren
@@ -56372,6 +56397,7 @@ fruchtgummi
 fruchtholz
 fruchthülle
 fruchtig
+fruchtjoghurt
 fruchtjogurt
 fruchtkapsel
 fruchtknoten
@@ -56398,6 +56424,7 @@ fruchtwein
 fruchtzucker
 fruchtzwerg
 fructose
+fruehstuecksei
 frugal
 fruit
 fruktose
@@ -58143,6 +58170,7 @@ gacks
 gaddafi
 gadebusch
 gaebler
+gaensekueken
 gaetano
 gaffel
 gaffelschoner
@@ -58197,6 +58225,7 @@ galeeren
 galeerenbank
 galeerensklave
 galen
+galeone
 galeria
 galerie
 galeriebesucher
@@ -60055,6 +60084,7 @@ geflohene
 geflohenen
 geflossen
 gefluche
+gefluegelwurst
 geflunker
 geflutet
 geflöte
@@ -60124,6 +60154,7 @@ gefressen
 gefrett
 gefreut
 gefrieranlage
+gefrierbeutel
 gefrieren
 gefrierfach
 gefrierfleisch
@@ -61411,6 +61442,7 @@ gelblich
 gelbliche
 gelblichen
 gelblicher
+gelbrandkaefer
 gelbrot
 gelbrübe
 gelbschnabel
@@ -61747,6 +61779,7 @@ geliehen
 geliehenen
 gelieren
 gelierstoff
+gelierzucker
 geliftet
 gelikt
 gelikte
@@ -62625,10 +62658,12 @@ genüsslich
 genützt
 genüßlich
 geobotanik
+geocaching
 geochemie
 geochemiker
 geocity
 geodatum
+geodreieck
 geodynamik
 geodäsie
 geodät
@@ -62719,6 +62754,7 @@ gepaart
 gepachtet
 gepackt
 gepackten
+gepaeckablage
 gepanscht
 gepanzert
 gepanzerte
@@ -63813,6 +63849,7 @@ geschneidert
 geschneit
 geschnellt
 geschnetzelte
+geschnetzeltes
 geschneuze
 geschniegelt
 geschnitten
@@ -64236,6 +64273,7 @@ gesichts
 gesichtsausdruck
 gesichtsbereich
 gesichtsbildung
+gesichtscreme
 gesichtserker
 gesichtsfarbe
 gesichtsfeld
