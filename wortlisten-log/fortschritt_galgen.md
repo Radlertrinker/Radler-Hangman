@@ -136,3 +136,8 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
   - `eisfee`, `eisdrache`, `elfenstaub`, `fantasieland` – Fantasiebegriffe
   - `drachenzahn` – auch Pflanzenname; `eisbaerjunges` – substantiviertes Adjektiv
   - `duplo` – Marke (Lego Duplo / Ferrero), `dumbo` – Disney-Figur, `entenhausen` – Comic-Stadt
+
+### 2026-12-03 – Korrektur (manuell, auf Wunsch des Nutzers)
+- Von den 150 Ergänzungen vom 2026-12-02 wurden 115 wieder entfernt: erfundene Zusammensetzungen nach Schema (z. B. dinomama, drachenbaby, einhornfee, eulenbaby) und mehr als 3 Zusammensetzungen je Grundwort.
+- Behalten (35): dinkelbrot, domino, donut, doppelkeks, dosentelefon, drachenflug, drachenfrucht, drachensteigen, dumbo, duplo, duschhaube, duschmatte, eierfarbe, eierkocher, eimerchen, einschlaflied, eisbude, eiscafe, eistorte, elchkuh, entenhausen, erbsenpueree, erdbeerjoghurt, erdbeermilch, erdbeertorte, erdhoernchen, erdnussflips, eselchen, eselfohlen, fadenspiel, fahrradlicht, fahrradpumpe, fahrradtasche, farbkreis, farbroller.
+- Ab jetzt gilt beim Ergänzen: nur Wörter aus Duden/Wiktionary, höchstens 3 Zusammensetzungen je Grundwort pro Lauf.
