@@ -1850,3 +1850,612 @@ familienbett	erfundene Zusammensetzung bzw. mehr als 3 je Grundwort (nicht im W�
 familienpizza	erfundene Zusammensetzung bzw. mehr als 3 je Grundwort (nicht im Wörterbuch), Ergänzung vom 2026-12-02 zurückgenommen	2026-12-03
 fantasieland	erfundene Zusammensetzung bzw. mehr als 3 je Grundwort (nicht im Wörterbuch), Ergänzung vom 2026-12-02 zurückgenommen	2026-12-03
 farbpinsel	erfundene Zusammensetzung bzw. mehr als 3 je Grundwort (nicht im Wörterbuch), Ergänzung vom 2026-12-02 zurückgenommen	2026-12-03
+farbschattierung	regelwidrig: über 14 Buchstaben	2026-12-03
+farbschmiererei	regelwidrig: über 14 Buchstaben	2026-12-03
+farbstoffe	gebeugte Form	2026-12-03
+farbstoffen	gebeugte Form	2026-12-03
+färbt	gebeugte Form	2026-12-03
+farbtöne	gebeugte Form	2026-12-03
+farbtönen	gebeugte Form	2026-12-03
+färbungen	gebeugte Form	2026-12-03
+farbvarianten	gebeugte Form	2026-12-03
+farbveränderung	regelwidrig: über 14 Buchstaben	2026-12-03
+farbwerke	gebeugte Form	2026-12-03
+farbwerte	gebeugte Form	2026-12-03
+farc	unbekannt/zu selten oder Fremdname	2026-12-03
+farid	unbekannt/zu selten oder Fremdname	2026-12-03
+farin	unbekannt/zu selten oder Fremdname	2026-12-03
+farkas	unbekannt/zu selten oder Fremdname	2026-12-03
+farman	unbekannt/zu selten oder Fremdname	2026-12-03
+farme	gebeugte Form	2026-12-03
+farmen	gebeugte Form	2026-12-03
+farmend	gebeugte Form	2026-12-03
+farmende	gebeugte Form	2026-12-03
+farmendem	gebeugte Form	2026-12-03
+farmenden	gebeugte Form	2026-12-03
+farmender	gebeugte Form	2026-12-03
+farmendes	gebeugte Form	2026-12-03
+farmern	gebeugte Form	2026-12-03
+farmst	gebeugte Form	2026-12-03
+farmt	gebeugte Form	2026-12-03
+farmte	gebeugte Form	2026-12-03
+farmten	gebeugte Form	2026-12-03
+farmtest	unbekannt/zu selten oder Fremdname	2026-12-03
+farmtet	gebeugte Form	2026-12-03
+farnen	gebeugte Form	2026-12-03
+farnsworth	englisches Fremdwort	2026-12-03
+färöern	gebeugte Form	2026-12-03
+färöische	gebeugte Form	2026-12-03
+färöischen	gebeugte Form	2026-12-03
+faruk	unbekannt/zu selten oder Fremdname	2026-12-03
+fasanenstraße	unbekannt/zu selten oder Fremdname	2026-12-03
+faschiermaschine	regelwidrig: über 14 Buchstaben	2026-12-03
+faschingdienstag	regelwidrig: über 14 Buchstaben	2026-12-03
+faschingskonzert	regelwidrig: über 14 Buchstaben	2026-12-03
+faschingskostüm	regelwidrig: über 14 Buchstaben	2026-12-03
+faschingskrapfen	regelwidrig: über 14 Buchstaben	2026-12-03
+faschingssaison	regelwidrig: über 14 Buchstaben	2026-12-03
+faschingssamstag	regelwidrig: über 14 Buchstaben	2026-12-03
+faschingsscherz	regelwidrig: über 14 Buchstaben	2026-12-03
+faschingssitzung	regelwidrig: über 14 Buchstaben	2026-12-03
+faschingssonntag	regelwidrig: über 14 Buchstaben	2026-12-03
+faschingstreiben	regelwidrig: über 14 Buchstaben	2026-12-03
+faschingstrubel	regelwidrig: über 14 Buchstaben	2026-12-03
+faschisten	gebeugte Form	2026-12-03
+faschistische	gebeugte Form	2026-12-03
+faschistischen	gebeugte Form	2026-12-03
+faselfehler	unbekannt/zu selten oder Fremdname	2026-12-03
+fashion	englisches Fremdwort	2026-12-03
+fasnachtssamstag	regelwidrig: über 14 Buchstaben	2026-12-03
+fasnachtssonntag	regelwidrig: über 14 Buchstaben	2026-12-03
+fasnachtsverein	regelwidrig: über 14 Buchstaben	2026-12-03
+faso	unbekannt/zu selten oder Fremdname	2026-12-03
+faß	Duplikat nach Umschreibung (fass)	2026-12-03
+fassaden	gebeugte Form	2026-12-03
+fassadenelement	regelwidrig: über 14 Buchstaben	2026-12-03
+faßbender	unbekannt/zu selten oder Fremdname	2026-12-03
+fassbieranstich	regelwidrig: über 14 Buchstaben	2026-12-03
+faßbinder	Duplikat nach Umschreibung (fassbinder)	2026-12-03
+fassbinders	gebeugte Form	2026-12-03
+fasse	gebeugte Form	2026-12-03
+fassend	gebeugte Form	2026-12-03
+fassende	gebeugte Form	2026-12-03
+fassenden	gebeugte Form	2026-12-03
+fässer	gebeugte Form	2026-12-03
+fässern	gebeugte Form	2026-12-03
+fassettenschliff	regelwidrig: über 14 Buchstaben	2026-12-03
+fasslabend	unbekannt/zu selten oder Fremdname	2026-12-03
+fässler	unbekannt/zu selten oder Fremdname	2026-12-03
+fassmann	unbekannt/zu selten oder Fremdname	2026-12-03
+fasst	gebeugte Form	2026-12-03
+faßt	gebeugte Form	2026-12-03
+fasste	gebeugte Form	2026-12-03
+fassten	gebeugte Form	2026-12-03
+fassungen	gebeugte Form	2026-12-03
+fassungsvermögen	regelwidrig: über 14 Buchstaben	2026-12-03
+fastenmonats	gebeugte Form	2026-12-03
+fastnachtbrauch	regelwidrig: über 14 Buchstaben	2026-12-03
+fastnachtkrapfen	regelwidrig: über 14 Buchstaben	2026-12-03
+fastnachtsamstag	regelwidrig: über 14 Buchstaben	2026-12-03
+fastnachtsfeier	regelwidrig: über 14 Buchstaben	2026-12-03
+fastnachtsmuseum	regelwidrig: über 14 Buchstaben	2026-12-03
+fastnachtsparty	regelwidrig: über 14 Buchstaben	2026-12-03
+fastnachtsscherz	regelwidrig: über 14 Buchstaben	2026-12-03
+fastnachtsumzug	regelwidrig: über 14 Buchstaben	2026-12-03
+fastnachtsverein	regelwidrig: über 14 Buchstaben	2026-12-03
+fastnachtumzug	Nebenform/Duplikat (Form mit Fugen-s vorhanden)	2026-12-03
+fastnachtzeit	Nebenform/Duplikat (Form mit Fugen-s vorhanden)	2026-12-03
+faszinierende	gebeugte Form	2026-12-03
+faszinierenden	gebeugte Form	2026-12-03
+faszinierender	gebeugte Form	2026-12-03
+faszinierendes	gebeugte Form	2026-12-03
+faszinierte	gebeugte Form	2026-12-03
+faszinierten	gebeugte Form	2026-12-03
+fat	regelwidrig: unter 4 Buchstaben	2026-12-03
+fata	unbekannt/zu selten oder Fremdname	2026-12-03
+fatah	unbekannt/zu selten oder Fremdname	2026-12-03
+fatale	gebeugte Form	2026-12-03
+fatalen	gebeugte Form	2026-12-03
+fataler	gebeugte Form	2026-12-03
+fate	englisches Fremdwort	2026-12-03
+father	englisches Fremdwort	2026-12-03
+fathi	unbekannt/zu selten oder Fremdname	2026-12-03
+fatih	unbekannt/zu selten oder Fremdname	2026-12-03
+fatimiden	gebeugte Form	2026-12-03
+faule	gebeugte Form	2026-12-03
+faulen	gebeugte Form	2026-12-03
+faulenquartier	unbekannt/zu selten oder Fremdname	2026-12-03
+fauler	gebeugte Form	2026-12-03
+faulhaber	unbekannt/zu selten oder Fremdname	2026-12-03
+fäulnisbakterie	regelwidrig: über 14 Buchstaben	2026-12-03
+fäulniserreger	regelwidrig: über 14 Buchstaben	2026-12-03
+fäulnisprozess	regelwidrig: über 14 Buchstaben	2026-12-03
+faustballturnier	regelwidrig: über 14 Buchstaben	2026-12-03
+fäuste	gebeugte Form	2026-12-03
+fausten	unbekannt/zu selten oder Fremdname	2026-12-03
+fäusten	gebeugte Form	2026-12-03
+fauster	unbekannt/zu selten oder Fremdname	2026-12-03
+faustfeuerwaffe	regelwidrig: über 14 Buchstaben	2026-12-03
+faustmann	unbekannt/zu selten oder Fremdname	2026-12-03
+fausts	gebeugte Form	2026-12-03
+favorisierte	gebeugte Form	2026-12-03
+favorisierten	gebeugte Form	2026-12-03
+favoriten	gebeugte Form	2026-12-03
+favoritenbürde	regelwidrig: über 14 Buchstaben	2026-12-03
+favoritenschreck	regelwidrig: über 14 Buchstaben	2026-12-03
+favoritensterben	regelwidrig: über 14 Buchstaben	2026-12-03
+favoritinnen	gebeugte Form	2026-12-03
+fax	regelwidrig: unter 4 Buchstaben	2026-12-03
+faxe	gebeugte Form	2026-12-03
+faxend	gebeugte Form	2026-12-03
+faxende	gebeugte Form	2026-12-03
+faxendem	gebeugte Form	2026-12-03
+faxenden	gebeugte Form	2026-12-03
+faxender	gebeugte Form	2026-12-03
+faxendes	gebeugte Form	2026-12-03
+faxst	gebeugte Form	2026-12-03
+faxt	gebeugte Form	2026-12-03
+faxte	gebeugte Form	2026-12-03
+faxten	gebeugte Form	2026-12-03
+faxtest	gebeugte Form	2026-12-03
+faxtet	gebeugte Form	2026-12-03
+fay	unbekannt/zu selten oder Fremdname	2026-12-03
+fayed	unbekannt/zu selten oder Fremdname	2026-12-03
+fayenceschüssel	regelwidrig: über 14 Buchstaben	2026-12-03
+fayette	unbekannt/zu selten oder Fremdname	2026-12-03
+fear	englisches Fremdwort	2026-12-03
+feat	englisches Fremdwort	2026-12-03
+features	gebeugte Form	2026-12-03
+februarsession	unbekannt/zu selten oder Fremdname	2026-12-03
+fechtunterricht	regelwidrig: über 14 Buchstaben	2026-12-03
+fed	regelwidrig: unter 4 Buchstaben	2026-12-03
+federation	englisches Fremdwort	2026-12-03
+federführenden	regelwidrig: über 14 Buchstaben	2026-12-03
+federgewichtler	regelwidrig: über 14 Buchstaben	2026-12-03
+federungskomfort	regelwidrig: über 14 Buchstaben	2026-12-03
+federweiße	gebeugte Form	2026-12-03
+federweißenfest	unbekannt/zu selten oder Fremdname	2026-12-03
+fee	regelwidrig: unter 4 Buchstaben	2026-12-03
+feed	unbekannt/zu selten oder Fremdname	2026-12-03
+feeds	gebeugte Form	2026-12-03
+feel	unbekannt/zu selten oder Fremdname	2026-12-03
+feen	gebeugte Form	2026-12-03
+feet	unbekannt/zu selten oder Fremdname	2026-12-03
+fegt	gebeugte Form	2026-12-03
+fegte	gebeugte Form	2026-12-03
+fegten	gebeugte Form	2026-12-03
+feh	regelwidrig: unter 4 Buchstaben	2026-12-03
+fehden	gebeugte Form	2026-12-03
+fehlbildungen	gebeugte Form	2026-12-03
+fehldisposition	regelwidrig: über 14 Buchstaben	2026-12-03
+fehle	gebeugte Form	2026-12-03
+fehleinschätzung	regelwidrig: über 14 Buchstaben	2026-12-03
+fehlend	gebeugte Form	2026-12-03
+fehlende	gebeugte Form	2026-12-03
+fehlendem	gebeugte Form	2026-12-03
+fehlenden	gebeugte Form	2026-12-03
+fehlender	gebeugte Form	2026-12-03
+fehlendes	gebeugte Form	2026-12-03
+fehlens	gebeugte Form	2026-12-03
+fehlentscheidung	regelwidrig: über 14 Buchstaben	2026-12-03
+fehlentwicklung	regelwidrig: über 14 Buchstaben	2026-12-03
+fehleranfällig	regelwidrig: über 14 Buchstaben	2026-12-03
+fehlerdiskussion	regelwidrig: über 14 Buchstaben	2026-12-03
+fehlerfreie	gebeugte Form	2026-12-03
+fehlerfreien	gebeugte Form	2026-12-03
+fehlerhafte	gebeugte Form	2026-12-03
+fehlerhaften	gebeugte Form	2026-12-03
+fehlerhafter	gebeugte Form	2026-12-03
+fehlerhaftigkeit	regelwidrig: über 14 Buchstaben	2026-12-03
+fehlerkorrektur	regelwidrig: über 14 Buchstaben	2026-12-03
+fehlern	gebeugte Form	2026-12-03
+fehlers	gebeugte Form	2026-12-03
+fehlfunktionen	gebeugte Form	2026-12-03
+fehlgeschlagenen	gebeugte Form	2026-12-03
+fehlheim	unbekannt/zu selten oder Fremdname	2026-12-03
+fehlinformation	regelwidrig: über 14 Buchstaben	2026-12-03
+fehlinvestieren	regelwidrig: über 14 Buchstaben	2026-12-03
+fehlinvestition	regelwidrig: über 14 Buchstaben	2026-12-03
+fehlkalkulation	regelwidrig: über 14 Buchstaben	2026-12-03
+fehlkonstruktion	regelwidrig: über 14 Buchstaben	2026-12-03
+fehlleistungen	gebeugte Form	2026-12-03
+fehlmann	unbekannt/zu selten oder Fremdname	2026-12-03
+fehlpässe	gebeugte Form	2026-12-03
+fehlschlug	gebeugte Form	2026-12-03
+fehlsichtigkeit	regelwidrig: über 14 Buchstaben	2026-12-03
+fehlspekulation	regelwidrig: über 14 Buchstaben	2026-12-03
+fehlt	gebeugte Form	2026-12-03
+fehlte	gebeugte Form	2026-12-03
+fehlten	gebeugte Form	2026-12-03
+fehlzeiten	gebeugte Form	2026-12-03
+fehr	unbekannt/zu selten oder Fremdname	2026-12-03
+fei	unbekannt/zu selten oder Fremdname	2026-12-03
+feierabendarbeit	regelwidrig: über 14 Buchstaben	2026-12-03
+feiere	gebeugte Form	2026-12-03
+feierliche	gebeugte Form	2026-12-03
+feierlichen	gebeugte Form	2026-12-03
+feierlichkeiten	gebeugte Form	2026-12-03
+feiersinger	unbekannt/zu selten oder Fremdname	2026-12-03
+feierst	gebeugte Form	2026-12-03
+feiert	gebeugte Form	2026-12-03
+feiertage	gebeugte Form	2026-12-03
+feiertagen	gebeugte Form	2026-12-03
+feiertages	gebeugte Form	2026-12-03
+feiertagsarbeit	regelwidrig: über 14 Buchstaben	2026-12-03
+feiertagsbedingt	regelwidrig: über 14 Buchstaben	2026-12-03
+feiertagsgesetz	regelwidrig: über 14 Buchstaben	2026-12-03
+feiertagsgewand	regelwidrig: über 14 Buchstaben	2026-12-03
+feierte	gebeugte Form	2026-12-03
+feierten	gebeugte Form	2026-12-03
+feiertest	gebeugte Form	2026-12-03
+feiertet	gebeugte Form	2026-12-03
+feigen	gebeugte Form	2026-12-03
+feilgeboten	gebeugte Form	2026-12-03
+feilt	gebeugte Form	2026-12-03
+feinbearbeitung	regelwidrig: über 14 Buchstaben	2026-12-03
+feindberührung	regelwidrig: über 14 Buchstaben	2026-12-03
+feindbilder	gebeugte Form	2026-12-03
+feinde	gebeugte Form	2026-12-03
+feinden	gebeugte Form	2026-12-03
+feindes	gebeugte Form	2026-12-03
+feindfahrten	gebeugte Form	2026-12-03
+feindliche	gebeugte Form	2026-12-03
+feindlichen	gebeugte Form	2026-12-03
+feindlicher	gebeugte Form	2026-12-03
+feindliches	gebeugte Form	2026-12-03
+feindpropaganda	regelwidrig: über 14 Buchstaben	2026-12-03
+feindschaftlich	regelwidrig: über 14 Buchstaben	2026-12-03
+feindseligkeiten	gebeugte Form	2026-12-03
+feine	gebeugte Form	2026-12-03
+feineinstellung	regelwidrig: über 14 Buchstaben	2026-12-03
+feinem	gebeugte Form	2026-12-03
+feinen	gebeugte Form	2026-12-03
+feiner	gebeugte Form	2026-12-03
+feinere	gebeugte Form	2026-12-03
+feineren	gebeugte Form	2026-12-03
+feines	gebeugte Form	2026-12-03
+feinfrostgemüse	regelwidrig: über 14 Buchstaben	2026-12-03
+feinfühligkeit	regelwidrig: über 14 Buchstaben	2026-12-03
+feingeschliffen	regelwidrig: über 14 Buchstaben	2026-12-03
+feingeschnitten	regelwidrig: über 14 Buchstaben	2026-12-03
+feinheiten	gebeugte Form	2026-12-03
+feinkörnigkeit	regelwidrig: über 14 Buchstaben	2026-12-03
+feinkostgeschäft	regelwidrig: über 14 Buchstaben	2026-12-03
+feinkosthandlung	regelwidrig: über 14 Buchstaben	2026-12-03
+feinmesstechnik	regelwidrig: über 14 Buchstaben	2026-12-03
+feinsäuberlich	regelwidrig: über 14 Buchstaben	2026-12-03
+feinste	gebeugte Form	2026-12-03
+feinsten	gebeugte Form	2026-12-03
+feinwaschmittel	regelwidrig: über 14 Buchstaben	2026-12-03
+feinwaschpulver	regelwidrig: über 14 Buchstaben	2026-12-03
+feinwerktechnik	regelwidrig: über 14 Buchstaben	2026-12-03
+feinwertung	unbekannt/zu selten oder Fremdname	2026-12-03
+feiste	gebeugte Form	2026-12-03
+feistritz	unbekannt/zu selten oder Fremdname	2026-12-03
+feldbach	unbekannt/zu selten oder Fremdname	2026-12-03
+feldbaubrigade	unbekannt/zu selten oder Fremdname	2026-12-03
+feldbaubrigadier	unbekannt/zu selten oder Fremdname	2026-12-03
+feldbearbeitung	regelwidrig: über 14 Buchstaben	2026-12-03
+feldberger	unbekannt/zu selten oder Fremdname	2026-12-03
+feldbrigade	unbekannt/zu selten oder Fremdname	2026-12-03
+feldbrigadier	unbekannt/zu selten oder Fremdname	2026-12-03
+feldbusch	unbekannt/zu selten oder Fremdname	2026-12-03
+felddienstfähig	regelwidrig: über 14 Buchstaben	2026-12-03
+felde	gebeugte Form	2026-12-03
+felder	gebeugte Form	2026-12-03
+feldern	gebeugte Form	2026-12-03
+feldes	gebeugte Form	2026-12-03
+feldfrüchte	gebeugte Form	2026-12-03
+feldgendarmerie	regelwidrig: über 14 Buchstaben	2026-12-03
+feldgottesdienst	regelwidrig: über 14 Buchstaben	2026-12-03
+feldhaus	unbekannt/zu selten oder Fremdname	2026-12-03
+feldherren	gebeugte Form	2026-12-03
+feldherrn	gebeugte Form	2026-12-03
+feldherrnstimme	regelwidrig: über 14 Buchstaben	2026-12-03
+feldhoff	unbekannt/zu selten oder Fremdname	2026-12-03
+feldkirchen	unbekannt/zu selten oder Fremdname	2026-12-03
+feldkircher	unbekannt/zu selten oder Fremdname	2026-12-03
+feldlinien	gebeugte Form	2026-12-03
+feldman	unbekannt/zu selten oder Fremdname	2026-12-03
+feldmann	unbekannt/zu selten oder Fremdname	2026-12-03
+feldmarschmäßig	regelwidrig: über 14 Buchstaben	2026-12-03
+feldmoching	unbekannt/zu selten oder Fremdname	2026-12-03
+feldpostpäckchen	regelwidrig: über 14 Buchstaben	2026-12-03
+feldschiessen	unbekannt/zu selten oder Fremdname	2026-12-03
+feldsteinen	gebeugte Form	2026-12-03
+feldsteinkirche	regelwidrig: über 14 Buchstaben	2026-12-03
+feldstraße	unbekannt/zu selten oder Fremdname	2026-12-03
+feldverteidigung	regelwidrig: über 14 Buchstaben	2026-12-03
+feldzüge	gebeugte Form	2026-12-03
+feldzügen	gebeugte Form	2026-12-03
+feldzuges	gebeugte Form	2026-12-03
+feldzugs	gebeugte Form	2026-12-03
+felgen	gebeugte Form	2026-12-03
+felgenhauer	unbekannt/zu selten oder Fremdname	2026-12-03
+fellbach	unbekannt/zu selten oder Fremdname	2026-12-03
+felle	gebeugte Form	2026-12-03
+fellen	gebeugte Form	2026-12-03
+feller	unbekannt/zu selten oder Fremdname	2026-12-03
+fellhauer	unbekannt/zu selten oder Fremdname	2026-12-03
+fellmann	unbekannt/zu selten oder Fremdname	2026-12-03
+fellner	unbekannt/zu selten oder Fremdname	2026-12-03
+fellow	englisches Fremdwort	2026-12-03
+fellows	gebeugte Form	2026-12-03
+fellowship	englisches Fremdwort	2026-12-03
+fells	gebeugte Form	2026-12-03
+felsberg	unbekannt/zu selten oder Fremdname	2026-12-03
+felsenbunker	unbekannt/zu selten oder Fremdname	2026-12-03
+felseneinschnitt	regelwidrig: über 14 Buchstaben	2026-12-03
+felseninschrift	regelwidrig: über 14 Buchstaben	2026-12-03
+felsenreitschule	regelwidrig: über 14 Buchstaben	2026-12-03
+felsens	gebeugte Form	2026-12-03
+felsformationen	gebeugte Form	2026-12-03
+felsige	gebeugte Form	2026-12-03
+felsigen	gebeugte Form	2026-12-03
+felski	unbekannt/zu selten oder Fremdname	2026-12-03
+felsspalten	gebeugte Form	2026-12-03
+felswände	gebeugte Form	2026-12-03
+felswänden	gebeugte Form	2026-12-03
+felszeichnungen	gebeugte Form	2026-12-03
+female	englisches Fremdwort	2026-12-03
+feministinnen	gebeugte Form	2026-12-03
+feministische	gebeugte Form	2026-12-03
+feministischen	gebeugte Form	2026-12-03
+femme	englisches Fremdwort	2026-12-03
+fender	englisches Fremdwort	2026-12-03
+fenerbahce	unbekannt/zu selten oder Fremdname	2026-12-03
+feng	unbekannt/zu selten oder Fremdname	2026-12-03
+fenner	unbekannt/zu selten oder Fremdname	2026-12-03
+fensterbeschlag	regelwidrig: über 14 Buchstaben	2026-12-03
+fensterbrüstung	regelwidrig: über 14 Buchstaben	2026-12-03
+fenstergewände	regelwidrig: über 14 Buchstaben	2026-12-03
+fensterlosen	gebeugte Form	2026-12-03
+fenstern	gebeugte Form	2026-12-03
+fensteröffnung	regelwidrig: über 14 Buchstaben	2026-12-03
+fensteröffnungen	gebeugte Form	2026-12-03
+fensterprogramm	regelwidrig: über 14 Buchstaben	2026-12-03
+fensters	gebeugte Form	2026-12-03
+fensterscheiben	gebeugte Form	2026-12-03
+fenz	unbekannt/zu selten oder Fremdname	2026-12-03
+fer	regelwidrig: unter 4 Buchstaben	2026-12-03
+ferch	unbekannt/zu selten oder Fremdname	2026-12-03
+ferenc	unbekannt/zu selten oder Fremdname	2026-12-03
+feri	unbekannt/zu selten oder Fremdname	2026-12-03
+ferienaufenthalt	regelwidrig: über 14 Buchstaben	2026-12-03
+ferienaustausch	regelwidrig: über 14 Buchstaben	2026-12-03
+ferienbetreuung	regelwidrig: über 14 Buchstaben	2026-12-03
+feriengäste	gebeugte Form	2026-12-03
+feriengestaltung	regelwidrig: über 14 Buchstaben	2026-12-03
+ferienhäuschen	regelwidrig: über 14 Buchstaben	2026-12-03
+ferienhäuser	gebeugte Form	2026-12-03
+ferienimmobilie	regelwidrig: über 14 Buchstaben	2026-12-03
+ferienmaßnahme	regelwidrig: über 14 Buchstaben	2026-12-03
+feriensonderzug	regelwidrig: über 14 Buchstaben	2026-12-03
+ferienspiele	gebeugte Form	2026-12-03
+ferienspielkind	regelwidrig: über 14 Buchstaben	2026-12-03
+ferienwanderung	regelwidrig: über 14 Buchstaben	2026-12-03
+ferienwochenende	regelwidrig: über 14 Buchstaben	2026-12-03
+ferienwohnungen	gebeugte Form	2026-12-03
+ferkeln	gebeugte Form	2026-12-03
+fermionen	gebeugte Form	2026-12-03
+fernand	unbekannt/zu selten oder Fremdname	2026-12-03
+fernandes	unbekannt/zu selten oder Fremdname	2026-12-03
+fernbleibe	gebeugte Form	2026-12-03
+fernbrille	unbekannt/zu selten oder Fremdname	2026-12-03
+ferndispatcher	unbekannt/zu selten oder Fremdname	2026-12-03
+ferneinstellung	regelwidrig: über 14 Buchstaben	2026-12-03
+fernen	gebeugte Form	2026-12-03
+ferngeblieben	gebeugte Form	2026-12-03
+ferngehalten	gebeugte Form	2026-12-03
+ferngespräche	gebeugte Form	2026-12-03
+ferngesteuerten	gebeugte Form	2026-12-03
+ferngezündet	gebeugte Form	2026-12-03
+fernleihverkehr	regelwidrig: über 14 Buchstaben	2026-12-03
+fernmeldeanlage	regelwidrig: über 14 Buchstaben	2026-12-03
+fernmeldebehörde	regelwidrig: über 14 Buchstaben	2026-12-03
+fernmeldedienst	regelwidrig: über 14 Buchstaben	2026-12-03
+fernmeldegesetz	regelwidrig: über 14 Buchstaben	2026-12-03
+fernmeldetechnik	regelwidrig: über 14 Buchstaben	2026-12-03
+fernmeldeverkehr	regelwidrig: über 14 Buchstaben	2026-12-03
+fernöstliche	gebeugte Form	2026-12-03
+fernöstlichen	gebeugte Form	2026-12-03
+fernreisen	gebeugte Form	2026-12-03
+fernschreibgerät	regelwidrig: über 14 Buchstaben	2026-12-03
+fernschreibnetz	regelwidrig: über 14 Buchstaben	2026-12-03
+fernschriftlich	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehakademie	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehanbieter	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehansagerin	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehansprache	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehanstalten	gebeugte Form	2026-12-03
+fernsehaufnahme	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehauftritt	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehauftritte	gebeugte Form	2026-12-03
+fernsehautomat	unbekannt/zu selten oder Fremdname	2026-12-03
+fernsehbilder	gebeugte Form	2026-12-03
+fernsehbildern	gebeugte Form	2026-12-03
+fernsehdirektor	regelwidrig: über 14 Buchstaben	2026-12-03
+fernseheinnahme	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehempfänger	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehens	gebeugte Form	2026-12-03
+fernsehereignis	regelwidrig: über 14 Buchstaben	2026-12-03
+fernseherfahrung	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehern	gebeugte Form	2026-12-03
+fernsehfilme	gebeugte Form	2026-12-03
+fernsehfilmen	gebeugte Form	2026-12-03
+fernsehforschung	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehgeräte	gebeugte Form	2026-12-03
+fernsehgeräten	gebeugte Form	2026-12-03
+fernsehgeschäft	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehgespräch	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehhaushalt	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehindustrie	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehinterview	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehkabelnetz	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehkameras	gebeugte Form	2026-12-03
+fernsehkarriere	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehkommentar	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehkommissar	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehkonsument	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehkritiker	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehliebling	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehlotterie	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehmoderator	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehnachricht	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehpräsenz	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehprediger	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehproduzent	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehprogramm	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehprogramme	gebeugte Form	2026-12-03
+fernsehpublikum	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehredakteur	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehredaktion	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehregisseur	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehreportage	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehreporter	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehsatellit	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehschaffen	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehsendern	gebeugte Form	2026-12-03
+fernsehsenders	gebeugte Form	2026-12-03
+fernsehsendungen	gebeugte Form	2026-12-03
+fernsehserien	gebeugte Form	2026-12-03
+fernsehshows	gebeugte Form	2026-12-03
+fernsehspielchef	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehspots	gebeugte Form	2026-12-03
+fernsehsprecher	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehstationen	gebeugte Form	2026-12-03
+fernsehtauglich	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehteams	gebeugte Form	2026-12-03
+fernsehtechniker	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehzeitalter	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsehzuschauer	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsprechanlage	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsprechdienst	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsprechgebühr	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsprechkabel	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsprechnummer	regelwidrig: über 14 Buchstaben	2026-12-03
+fernsprechzelle	regelwidrig: über 14 Buchstaben	2026-12-03
+fernstraßen	gebeugte Form	2026-12-03
+fernstraßenbau	regelwidrig: über 14 Buchstaben	2026-12-03
+fernstraßennetz	regelwidrig: über 14 Buchstaben	2026-12-03
+fernstudiengang	regelwidrig: über 14 Buchstaben	2026-12-03
+ferntransporter	regelwidrig: über 14 Buchstaben	2026-12-03
+fernüberwachung	regelwidrig: über 14 Buchstaben	2026-12-03
+fernuniversität	regelwidrig: über 14 Buchstaben	2026-12-03
+fernverkehrszug	regelwidrig: über 14 Buchstaben	2026-12-03
+fernverkehrszüge	gebeugte Form	2026-12-03
+fernwärmeleitung	regelwidrig: über 14 Buchstaben	2026-12-03
+fernzüge	gebeugte Form	2026-12-03
+fernzuhalten	gebeugte Form	2026-12-03
+ferreira	unbekannt/zu selten oder Fremdname	2026-12-03
+ferrer	unbekannt/zu selten oder Fremdname	2026-12-03
+ferres	unbekannt/zu selten oder Fremdname	2026-12-03
+ferro	unbekannt/zu selten oder Fremdname	2026-12-03
+ferry	englisches Fremdwort	2026-12-03
+fersen	gebeugte Form	2026-12-03
+fersenverletzung	regelwidrig: über 14 Buchstaben	2026-12-03
+fertigbekleidung	regelwidrig: über 14 Buchstaben	2026-12-03
+fertige	gebeugte Form	2026-12-03
+fertigerzeugnis	regelwidrig: über 14 Buchstaben	2026-12-03
+fertiges	gebeugte Form	2026-12-03
+fertiggebaut	gebeugte Form	2026-12-03
+fertiggestellt	gebeugte Form	2026-12-03
+fertiggestellte	gebeugte Form	2026-12-03
+fertiggestellten	gebeugte Form	2026-12-03
+fertigkeiten	gebeugte Form	2026-12-03
+fertigpräparat	regelwidrig: über 14 Buchstaben	2026-12-03
+fertigsauer	unbekannt/zu selten oder Fremdname	2026-12-03
+fertigt	gebeugte Form	2026-12-03
+fertigte	gebeugte Form	2026-12-03
+fertigten	gebeugte Form	2026-12-03
+fertigungsablauf	regelwidrig: über 14 Buchstaben	2026-12-03
+fertigungsanlage	regelwidrig: über 14 Buchstaben	2026-12-03
+fertigungsfolge	regelwidrig: über 14 Buchstaben	2026-12-03
+fertigungshalle	regelwidrig: über 14 Buchstaben	2026-12-03
+fertigungskosten	regelwidrig: über 14 Buchstaben	2026-12-03
+fertigungslinie	regelwidrig: über 14 Buchstaben	2026-12-03
+fertigungsstätte	regelwidrig: über 14 Buchstaben	2026-12-03
+fertigungsstraße	regelwidrig: über 14 Buchstaben	2026-12-03
+fertigungstiefe	regelwidrig: über 14 Buchstaben	2026-12-03
+fertigungsweise	regelwidrig: über 14 Buchstaben	2026-12-03
+fertigzustellen	gebeugte Form	2026-12-03
+fes	regelwidrig: unter 4 Buchstaben	2026-12-03
+fesselt	gebeugte Form	2026-12-03
+fesselte	gebeugte Form	2026-12-03
+fesselten	gebeugte Form	2026-12-03
+festangestellte	regelwidrig: über 14 Buchstaben	2026-12-03
+festaufführung	regelwidrig: über 14 Buchstaben	2026-12-03
+festbeleuchtung	regelwidrig: über 14 Buchstaben	2026-12-03
+festbieranstich	regelwidrig: über 14 Buchstaben	2026-12-03
+festbrodem	unbekannt/zu selten oder Fremdname	2026-12-03
+festem	gebeugte Form	2026-12-03
+festen	gebeugte Form	2026-12-03
+festenberg	unbekannt/zu selten oder Fremdname	2026-12-03
+fester	gebeugte Form	2026-12-03
+festeren	gebeugte Form	2026-12-03
+festes	gebeugte Form	2026-12-03
+festgebissen	gebeugte Form	2026-12-03
+festgefahrenen	gebeugte Form	2026-12-03
+festgehalt	unbekannt/zu selten oder Fremdname	2026-12-03
+festgehalten	gebeugte Form	2026-12-03
+festgehaltenen	gebeugte Form	2026-12-03
+festgeklopft	gebeugte Form	2026-12-03
+festgelegte	gebeugte Form	2026-12-03
+festgelegten	gebeugte Form	2026-12-03
+festgelegter	gebeugte Form	2026-12-03
+festgemacht	gebeugte Form	2026-12-03
+festgemeinschaft	regelwidrig: über 14 Buchstaben	2026-12-03
+festgenommen	gebeugte Form	2026-12-03
+festgenommene	gebeugte Form	2026-12-03
+festgenommenen	gebeugte Form	2026-12-03
+festgeschnallt	gebeugte Form	2026-12-03
+festgeschrieben	gebeugte Form	2026-12-03
+festgeschriebene	gebeugte Form	2026-12-03
+festgesellschaft	regelwidrig: über 14 Buchstaben	2026-12-03
+festgesetzt	gebeugte Form	2026-12-03
+festgesetzte	gebeugte Form	2026-12-03
+festgesetzten	gebeugte Form	2026-12-03
+festgestellt	gebeugte Form	2026-12-03
+festgestellte	gebeugte Form	2026-12-03
+festgestellten	gebeugte Form	2026-12-03
+festgetriebe	unbekannt/zu selten oder Fremdname	2026-12-03
+festgezurrt	gebeugte Form	2026-12-03
+festgottesdienst	regelwidrig: über 14 Buchstaben	2026-12-03
+festhalt	unbekannt/zu selten oder Fremdname	2026-12-03
+festhält	gebeugte Form	2026-12-03
+festhalte	gebeugte Form	2026-12-03
+festhielt	gebeugte Form	2026-12-03
+festhielten	gebeugte Form	2026-12-03
+festigkeitslehre	regelwidrig: über 14 Buchstaben	2026-12-03
+festigkeitsprobe	regelwidrig: über 14 Buchstaben	2026-12-03
+festigt	gebeugte Form	2026-12-03
+festigte	gebeugte Form	2026-12-03
+festigten	gebeugte Form	2026-12-03
+festinstalliert	regelwidrig: über 14 Buchstaben	2026-12-03
+festivalbesucher	regelwidrig: über 14 Buchstaben	2026-12-03
+festivaldirektor	regelwidrig: über 14 Buchstaben	2026-12-03
+festivalgelände	regelwidrig: über 14 Buchstaben	2026-12-03
+festivalleiterin	regelwidrig: über 14 Buchstaben	2026-12-03
+festivalleitung	regelwidrig: über 14 Buchstaben	2026-12-03
+festivalprogramm	regelwidrig: über 14 Buchstaben	2026-12-03
+festivals	gebeugte Form	2026-12-03
+festivitäten	gebeugte Form	2026-12-03
+festkörpern	gebeugte Form	2026-12-03
+festkörperphysik	regelwidrig: über 14 Buchstaben	2026-12-03
+festkörpers	gebeugte Form	2026-12-03
+festkrampfen	unbekannt/zu selten oder Fremdname	2026-12-03
+festlandes	gebeugte Form	2026-12-03
+festlands	gebeugte Form	2026-12-03
+festlegt	gebeugte Form	2026-12-03
+festlegte	gebeugte Form	2026-12-03
+festlegungen	gebeugte Form	2026-12-03
+festliche	gebeugte Form	2026-12-03
+festlichen	gebeugte Form	2026-12-03
+festlichkeiten	gebeugte Form	2026-12-03
+festlügen	unbekannt/zu selten oder Fremdname	2026-12-03
+festnahmeaktion	regelwidrig: über 14 Buchstaben	2026-12-03
+festnahmen	gebeugte Form	2026-12-03
+festnetzanbieter	regelwidrig: über 14 Buchstaben	2026-12-03
+festnetzbereich	regelwidrig: über 14 Buchstaben	2026-12-03
+festnetzgeschäft	regelwidrig: über 14 Buchstaben	2026-12-03
+festnetztelefon	regelwidrig: über 14 Buchstaben	2026-12-03

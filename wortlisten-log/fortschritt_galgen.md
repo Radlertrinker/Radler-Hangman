@@ -141,3 +141,18 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
 - Von den 150 Ergänzungen vom 2026-12-02 wurden 115 wieder entfernt: erfundene Zusammensetzungen nach Schema (z. B. dinomama, drachenbaby, einhornfee, eulenbaby) und mehr als 3 Zusammensetzungen je Grundwort.
 - Behalten (35): dinkelbrot, domino, donut, doppelkeks, dosentelefon, drachenflug, drachenfrucht, drachensteigen, dumbo, duplo, duschhaube, duschmatte, eierfarbe, eierkocher, eimerchen, einschlaflied, eisbude, eiscafe, eistorte, elchkuh, entenhausen, erbsenpueree, erdbeerjoghurt, erdbeermilch, erdbeertorte, erdhoernchen, erdnussflips, eselchen, eselfohlen, fadenspiel, fahrradlicht, fahrradpumpe, fahrradtasche, farbkreis, farbroller.
 - Ab jetzt gilt beim Ergänzen: nur Wörter aus Duden/Wiktionary, höchstens 3 Zusammensetzungen je Grundwort pro Lauf.
+
+### 2026-12-03 – BEREINIGEN – Tag 4 / Paket 4 (A–M)
+- Paket 4 (A–M): `farbschattierung` – `gewichtiges`, geprüft in diesem Lauf: `farbschattierung` – `festnisten` (2.000 Wörter)
+- **Geprüft bis:** `festnisten` (nächster BEREINIGEN-Lauf für Paket 4 A–M setzt bei `feston` fort)
+- Entfernt: 609 (283 gebeugte Formen, 215 über 14 Buchstaben, 7 unter 4 Buchstaben, 87 unbekannt/seltene Fremd- und Familiennamen, 13 englische Fremdwörter, 2 Nebenformen ohne Fugen-s: `fastnachtumzug`, `fastnachtzeit`, 2 Duplikate nach Umschreibung: `faß`, `faßbinder`)
+- Hinzugefügt: 0 (davon Eigennamen: 0) · Umgeschrieben (ä/ö/ü/ß → ae/oe/ue/ss): 119
+- Unsichere Fälle (drin gelassen):
+  - `farre`, `feber`, `fechsen`, `fechsung`, `fasnet`, `fassenacht`, `fassenachter`, `feitel`, `fensterln`, `fenstertag`, `ferialtag`, `ferialzeit` – regional (österr./süddt./schweiz.)
+  - `faulbank`, `farbschlag`, `fastnachtbrauch`, `festbraten`, `festbannen`, `fernsehrede` – selten, Wörterbucheintrag nicht sicher
+  - `febril`, `femur`, `felonie`, `fermionen` entfernt (Plural); `femininum`, `fermate`, `faszikel`, `faschine`, `feldscher`, `fehnkultur` – Fachwörter, wenig bekannt
+  - `feature`, `feedback`, `feeling`, `fastfood`, `fauxpas`, `festival` – Anglizismen/Fremdwörter, im Duden
+  - `faro`, `fehmarn`, `feldberg`, `feldkirch`, `federer`, `ferrero`, `faust` – Eigennamen behalten
+  - `fatwa`, `favela`, `fayence` – Fremdwörter, im Duden
+  - Partizipien mit Adjektivgebrauch behalten (z. B. `fasziniert`, `favorisiert`, `fehlgeleitet`, `fehlgeschlagen`, `festgefahren`, `festgefroren`, `festgefügt`, `festgelegt`, `ferngesteuert`, `ferngelenkt`, `festangestellt`, `festinstalliert`); reine Verb-Partizipien entfernt (z. B. `festgehalten`, `festgenommen`, `fertiggestellt`)
+  - `feste` (Substantiv „Feste“ = Festung), `fertigen` (Verb), `faxen` (Verb/„Faxen“) behalten
