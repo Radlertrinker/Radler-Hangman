@@ -150,7 +150,7 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
 - Unsichere Fälle (drin gelassen):
   - `farre`, `feber`, `fechsen`, `fechsung`, `fasnet`, `fassenacht`, `fassenachter`, `feitel`, `fensterln`, `fenstertag`, `ferialtag`, `ferialzeit` – regional (österr./süddt./schweiz.)
   - `faulbank`, `farbschlag`, `fastnachtbrauch`, `festbraten`, `festbannen`, `fernsehrede` – selten, Wörterbucheintrag nicht sicher
-  - `febril`, `femur`, `felonie`, `fermionen` entfernt (Plural); `femininum`, `fermate`, `faszikel`, `faschine`, `feldscher`, `fehnkultur` – Fachwörter, wenig bekannt
+  - `febril`, `femur`, `felonie`, `femininum`, `fermate`, `faszikel`, `faschine`, `feldscher`, `fehnkultur` – Fachwörter, wenig bekannt
   - `feature`, `feedback`, `feeling`, `fastfood`, `fauxpas`, `festival` – Anglizismen/Fremdwörter, im Duden
   - `faro`, `fehmarn`, `feldberg`, `feldkirch`, `federer`, `ferrero`, `faust` – Eigennamen behalten
   - `fatwa`, `favela`, `fayence` – Fremdwörter, im Duden
