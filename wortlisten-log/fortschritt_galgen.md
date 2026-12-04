@@ -169,3 +169,20 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
   - `flussdelfin`, `freundebuch`, `feuerameise` – Wörterbucheintrag sehr wahrscheinlich, online nicht nachprüfbar (Duden/Wiktionary in dieser Umgebung nicht erreichbar)
   - `fritten` – Pluralwort (umgangssprachlich für Pommes frites)
   - `geocaching` – Anglizismus, im Duden
+
+### 2026-12-04 – BEREINIGEN – Tag 5 / Paket 5 (A–M)
+- Paket 5 (A–M): `gewichtigkeit` – `indira`, geprüft in diesem Lauf: `gewichtigkeit` – `gonzaga` (2.000 Wörter)
+- **Geprüft bis:** `gonzaga` (nächster BEREINIGEN-Lauf für Paket 5 A–M setzt bei `good` fort)
+- Entfernt: 664 (314 gebeugte Formen, 187 über 14 Buchstaben, 12 unter 4 Buchstaben, 120 unbekannt/seltene Familien-, Orts- und fremdsprachige Vornamen, 14 englische Fremdwörter, 8 erfundene Zusammensetzungen ohne Wörterbucheintrag (`goetheabend`, `goetheausgabe`, `goethejahr`, `goethekenner`, `goetheplatz`, `goetheschule`, `goethestadt`, `goethestraße`), 3 Nebenformen (`glückspiel`, `glückstein`, `glücksache`), 1 Abkürzung (`ggmbh`), 5 Duplikate nach Umschreibung: `gewiß`, `gewißheit`, `gewißlich`, `gewissermaßen`, `gleichermaßen`)
+- Hinzugefügt: 0 (davon Eigennamen: 0) · Umgeschrieben (ä/ö/ü/ß → ae/oe/ue/ss): 271
+- Unsichere Fälle (drin gelassen):
+  - `giacomo`, `gianni`, `giorgio`, `giulia`, `gisbert`, `gilbert` – Vornamen, teils fremdsprachig
+  - `giengen`, `gleisdorf`, `glogau`, `glücksburg`, `goch`, `gmunden`, `gifhorn`, `glauchau`, `glarnerland`, `glienicke`/`glienicker` – kleinere Orte bzw. Ableitungen
+  - `gibson`, `gillette` – Markennamen
+  - `gewichtstoßen`, `gewindedrehen`, `gewindefräsen`, `gichtbühne`, `gichtgas`, `glanzkobalt`, `glanzgaze`, `goldpool`, `goldparität`, `goldseife`, `gonaden`, `glottis` – Fach­wörter
+  - `gewissensehe`, `gewilltheit`, `gewitternähe`, `gewürzpilz`, `glanzidee`, `glaubensborn`, `glaubenswut`, `glasbassin`, `globalrakete`, `glutwind`, `glühmost`, `goldehrlich`, `goldtreu`, `goldsohn`, `goldengel`, `gloriette` – selten, Wörterbucheintrag nicht sicher (Duden/Wiktionary hier nicht erreichbar)
+  - `gieprig`/`giepern`, `gokeln`/`gokelei`, `gnatzig`, `glasschusser`, `gleichenfeier`, `gleichentags`, `gigerl` – regional
+  - `gewinst`, `gleisner`/`gleisnerisch`, `glatterdings`, `glast`, `gezelt` – veraltet/poetisch
+  - `gittern` – Musikinstrument oder Pluralform von „Gitter“; `gliedmaße` (Plural `gliedmaßen` entfernt)
+  - `ghosten`, `glitch`, `girl`, `girlie`, `goalie`, `goalgetter`, `glamour` – Anglizismen, im Duden
+  - Partizipien mit Adjektivgebrauch behalten (z. B. `gewieft`, `gewiegt`, `gewohnt`, `gewölbt`, `gewollt`, `gewunden`, `gewürfelt`, `gezähnt`, `gezeichnet`, `gezielt`, `geziert`, `gezinkt`, `gezirkelt`, `gezuckert`, `gezwungen`, `glasiert`, `glattrasiert`, `gleichgestimmt`); reine Verb-Partizipien entfernt

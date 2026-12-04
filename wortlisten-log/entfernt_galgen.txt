@@ -2459,3 +2459,667 @@ festnetzanbieter	regelwidrig: über 14 Buchstaben	2026-12-03
 festnetzbereich	regelwidrig: über 14 Buchstaben	2026-12-03
 festnetzgeschäft	regelwidrig: über 14 Buchstaben	2026-12-03
 festnetztelefon	regelwidrig: über 14 Buchstaben	2026-12-03
+gewichtklasse	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gewichtkontrolle	regelwidrig: über 14 Buchstaben	2026-12-04
+gewichtmanko	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gewichtmenge	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gewichtprüfung	regelwidrig: über 14 Buchstaben	2026-12-04
+gewichtreißen	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gewichts	gebeugte Form	2026-12-04
+gewichtsabnahme	regelwidrig: über 14 Buchstaben	2026-12-04
+gewichtseinheit	regelwidrig: über 14 Buchstaben	2026-12-04
+gewichtsklassen	regelwidrig: über 14 Buchstaben	2026-12-04
+gewichtsproblem	regelwidrig: über 14 Buchstaben	2026-12-04
+gewichtstabelle	regelwidrig: über 14 Buchstaben	2026-12-04
+gewichtsverlust	regelwidrig: über 14 Buchstaben	2026-12-04
+gewichtszunahme	regelwidrig: über 14 Buchstaben	2026-12-04
+gewichtverlust	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gewichtzunahme	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gewickelt	gebeugte Form	2026-12-04
+gewidmet	gebeugte Form	2026-12-04
+gewidmete	gebeugte Form	2026-12-04
+gewidmeten	gebeugte Form	2026-12-04
+gewidmetes	gebeugte Form	2026-12-04
+gewiefte	gebeugte Form	2026-12-04
+gewieften	gebeugte Form	2026-12-04
+gewiefter	gebeugte Form	2026-12-04
+gewienert	gebeugte Form	2026-12-04
+gewiesen	gebeugte Form	2026-12-04
+gewindeschleifen	regelwidrig: über 14 Buchstaben	2026-12-04
+gewindeschneiden	regelwidrig: über 14 Buchstaben	2026-12-04
+gewindeschneider	regelwidrig: über 14 Buchstaben	2026-12-04
+gewinnabführung	regelwidrig: über 14 Buchstaben	2026-12-04
+gewinnabhängig	regelwidrig: über 14 Buchstaben	2026-12-04
+gewinnaussichten	regelwidrig: über 14 Buchstaben	2026-12-04
+gewinnauszahlung	regelwidrig: über 14 Buchstaben	2026-12-04
+gewinnchancen	gebeugte Form	2026-12-04
+gewinne	gebeugte Form	2026-12-04
+gewinnenmüssen	regelwidrig: über 14 Buchstaben	2026-12-04
+gewinnermittlung	regelwidrig: über 14 Buchstaben	2026-12-04
+gewinnern	gebeugte Form	2026-12-04
+gewinnerwartung	regelwidrig: über 14 Buchstaben	2026-12-04
+gewinnerzielung	regelwidrig: über 14 Buchstaben	2026-12-04
+gewinninteresse	regelwidrig: über 14 Buchstaben	2026-12-04
+gewinnmargen	gebeugte Form	2026-12-04
+gewinnmitnahmen	regelwidrig: über 14 Buchstaben	2026-12-04
+gewinnmitteilung	regelwidrig: über 14 Buchstaben	2026-12-04
+gewinnorientiert	regelwidrig: über 14 Buchstaben	2026-12-04
+gewinnpotenzial	regelwidrig: über 14 Buchstaben	2026-12-04
+gewinnprognosen	regelwidrig: über 14 Buchstaben	2026-12-04
+gewinnrückgang	regelwidrig: über 14 Buchstaben	2026-12-04
+gewinnrücklage	regelwidrig: über 14 Buchstaben	2026-12-04
+gewinns	gebeugte Form	2026-12-04
+gewinnschätzung	regelwidrig: über 14 Buchstaben	2026-12-04
+gewinnsituation	regelwidrig: über 14 Buchstaben	2026-12-04
+gewinnspannen	gebeugte Form	2026-12-04
+gewinnspiele	gebeugte Form	2026-12-04
+gewinnsteigerung	regelwidrig: über 14 Buchstaben	2026-12-04
+gewinnt	gebeugte Form	2026-12-04
+gewinnträchtig	regelwidrig: über 14 Buchstaben	2026-12-04
+gewinnverteilung	regelwidrig: über 14 Buchstaben	2026-12-04
+gewinnverwendung	regelwidrig: über 14 Buchstaben	2026-12-04
+gewinnzahlen	gebeugte Form	2026-12-04
+gewinnziele	gebeugte Form	2026-12-04
+gewirbelt	gebeugte Form	2026-12-04
+gewirkt	gebeugte Form	2026-12-04
+gewirtschaftet	gebeugte Form	2026-12-04
+gewischt	gebeugte Form	2026-12-04
+gewiß	Duplikat nach Umschreibung (gewiss)	2026-12-04
+gewisse	gebeugte Form	2026-12-04
+gewissem	gebeugte Form	2026-12-04
+gewissens	gebeugte Form	2026-12-04
+gewissensprüfung	regelwidrig: über 14 Buchstaben	2026-12-04
+gewissensskrupel	regelwidrig: über 14 Buchstaben	2026-12-04
+gewissenszweifel	regelwidrig: über 14 Buchstaben	2026-12-04
+gewisser	gebeugte Form	2026-12-04
+gewissermaßen	Duplikat nach Umschreibung (gewissermassen)	2026-12-04
+gewisses	gebeugte Form	2026-12-04
+gewißheit	Duplikat nach Umschreibung (gewissheit)	2026-12-04
+gewißlich	Duplikat nach Umschreibung (gewisslich)	2026-12-04
+gewittergewölk	regelwidrig: über 14 Buchstaben	2026-12-04
+gewitterneigung	regelwidrig: über 14 Buchstaben	2026-12-04
+gewitterschauer	regelwidrig: über 14 Buchstaben	2026-12-04
+gewitterschwül	regelwidrig: über 14 Buchstaben	2026-12-04
+gewitterschwüle	regelwidrig: über 14 Buchstaben	2026-12-04
+gewitterstimmung	regelwidrig: über 14 Buchstaben	2026-12-04
+gewohnheiten	gebeugte Form	2026-12-04
+gewohnheitsdieb	regelwidrig: über 14 Buchstaben	2026-12-04
+gewohnheitsgemäß	regelwidrig: über 14 Buchstaben	2026-12-04
+gewohnheitsmäßig	regelwidrig: über 14 Buchstaben	2026-12-04
+gewohnheitsrecht	regelwidrig: über 14 Buchstaben	2026-12-04
+gewohnheitstier	regelwidrig: über 14 Buchstaben	2026-12-04
+gewohnheitszwang	regelwidrig: über 14 Buchstaben	2026-12-04
+gewöhnliche	gebeugte Form	2026-12-04
+gewöhnlichen	gebeugte Form	2026-12-04
+gewöhnlicher	gebeugte Form	2026-12-04
+gewöhnliches	gebeugte Form	2026-12-04
+gewöhnlichkeit	regelwidrig: über 14 Buchstaben	2026-12-04
+gewöhnt	gebeugte Form	2026-12-04
+gewohnte	gebeugte Form	2026-12-04
+gewohnten	gebeugte Form	2026-12-04
+gewohnter	gebeugte Form	2026-12-04
+gewöhnungseffekt	regelwidrig: über 14 Buchstaben	2026-12-04
+gewöhnungsphase	regelwidrig: über 14 Buchstaben	2026-12-04
+gewölben	gebeugte Form	2026-12-04
+gewölbepfeiler	regelwidrig: über 14 Buchstaben	2026-12-04
+gewölbes	gebeugte Form	2026-12-04
+gewölbezwickel	regelwidrig: über 14 Buchstaben	2026-12-04
+gewölbte	gebeugte Form	2026-12-04
+gewölbten	gebeugte Form	2026-12-04
+gewollte	gebeugte Form	2026-12-04
+gewollten	gebeugte Form	2026-12-04
+gewonnen	gebeugte Form	2026-12-04
+gewonnene	gebeugte Form	2026-12-04
+gewonnenen	gebeugte Form	2026-12-04
+geworben	gebeugte Form	2026-12-04
+geworden	gebeugte Form	2026-12-04
+gewordene	gebeugte Form	2026-12-04
+gewordenen	gebeugte Form	2026-12-04
+gewordener	gebeugte Form	2026-12-04
+gewordenes	gebeugte Form	2026-12-04
+geworfen	gebeugte Form	2026-12-04
+gewundene	gebeugte Form	2026-12-04
+gewundenen	gebeugte Form	2026-12-04
+gewundert	gebeugte Form	2026-12-04
+gewünscht	gebeugte Form	2026-12-04
+gewünschte	gebeugte Form	2026-12-04
+gewünschten	gebeugte Form	2026-12-04
+gewünschter	gebeugte Form	2026-12-04
+gewürdigt	gebeugte Form	2026-12-04
+gewürgt	gebeugte Form	2026-12-04
+gewürze	gebeugte Form	2026-12-04
+gewürzen	gebeugte Form	2026-12-04
+gewürzmischung	regelwidrig: über 14 Buchstaben	2026-12-04
+gewürznelkenbaum	regelwidrig: über 14 Buchstaben	2026-12-04
+gewürzt	gebeugte Form	2026-12-04
+gewürztraminer	regelwidrig: über 14 Buchstaben	2026-12-04
+gewusst	gebeugte Form	2026-12-04
+gewußt	gebeugte Form	2026-12-04
+gewütet	gebeugte Form	2026-12-04
+geyer	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gezahlt	gebeugte Form	2026-12-04
+gezählt	gebeugte Form	2026-12-04
+gezahlte	gebeugte Form	2026-12-04
+gezahlten	gebeugte Form	2026-12-04
+gezählten	gebeugte Form	2026-12-04
+gezähmt	gebeugte Form	2026-12-04
+gezapft	gebeugte Form	2026-12-04
+gezaubert	gebeugte Form	2026-12-04
+gezeichnete	gebeugte Form	2026-12-04
+gezeichneten	gebeugte Form	2026-12-04
+gezeigt	gebeugte Form	2026-12-04
+gezeigte	gebeugte Form	2026-12-04
+gezeigten	gebeugte Form	2026-12-04
+gezeitenkräfte	regelwidrig: über 14 Buchstaben	2026-12-04
+gezerrt	gebeugte Form	2026-12-04
+gezeugt	gebeugte Form	2026-12-04
+gezielte	gebeugte Form	2026-12-04
+gezielten	gebeugte Form	2026-12-04
+gezielter	gebeugte Form	2026-12-04
+gezieltes	gebeugte Form	2026-12-04
+gezittert	gebeugte Form	2026-12-04
+gezockt	gebeugte Form	2026-12-04
+gezockte	gebeugte Form	2026-12-04
+gezocktem	gebeugte Form	2026-12-04
+gezockten	gebeugte Form	2026-12-04
+gezockter	gebeugte Form	2026-12-04
+gezocktes	gebeugte Form	2026-12-04
+gezogen	gebeugte Form	2026-12-04
+gezogene	gebeugte Form	2026-12-04
+gezogenen	gebeugte Form	2026-12-04
+gezögert	gebeugte Form	2026-12-04
+gezoomt	gebeugte Form	2026-12-04
+gezoomte	gebeugte Form	2026-12-04
+gezoomtem	gebeugte Form	2026-12-04
+gezoomten	gebeugte Form	2026-12-04
+gezoomter	gebeugte Form	2026-12-04
+gezoomtes	gebeugte Form	2026-12-04
+gezüchtet	gebeugte Form	2026-12-04
+gezückt	gebeugte Form	2026-12-04
+gezügelt	gebeugte Form	2026-12-04
+gezündet	gebeugte Form	2026-12-04
+gezupft	gebeugte Form	2026-12-04
+gezwängt	gebeugte Form	2026-12-04
+gezweifelt	gebeugte Form	2026-12-04
+gezwirbelt	gebeugte Form	2026-12-04
+gezwungenermaßen	regelwidrig: über 14 Buchstaben	2026-12-04
+gfk	regelwidrig: unter 4 Buchstaben	2026-12-04
+ggf	regelwidrig: unter 4 Buchstaben	2026-12-04
+ggmbh	Abkürzung	2026-12-04
+ghanaischen	gebeugte Form	2026-12-04
+ghanas	gebeugte Form	2026-12-04
+ghettos	gebeugte Form	2026-12-04
+ghia	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+ghosn	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+ghost	englisches Fremdwort	2026-12-04
+ghoste	gebeugte Form	2026-12-04
+ghostend	gebeugte Form	2026-12-04
+ghostende	gebeugte Form	2026-12-04
+ghostendem	gebeugte Form	2026-12-04
+ghostenden	gebeugte Form	2026-12-04
+ghostender	gebeugte Form	2026-12-04
+ghostendes	gebeugte Form	2026-12-04
+ghostest	gebeugte Form	2026-12-04
+ghostet	gebeugte Form	2026-12-04
+ghostete	gebeugte Form	2026-12-04
+ghosteten	gebeugte Form	2026-12-04
+ghostetest	gebeugte Form	2026-12-04
+ghostetet	gebeugte Form	2026-12-04
+ghosts	gebeugte Form	2026-12-04
+gian	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+giancarlo	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gianfranco	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gianluca	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+giant	englisches Fremdwort	2026-12-04
+giants	gebeugte Form	2026-12-04
+gib	regelwidrig: unter 4 Buchstaben	2026-12-04
+gibst	gebeugte Form	2026-12-04
+gibt	gebeugte Form	2026-12-04
+gibts	gebeugte Form	2026-12-04
+gichtbehandlung	regelwidrig: über 14 Buchstaben	2026-12-04
+giebelmann	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+giebichenstein	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gieblig	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+giersberg	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+giese	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+giesecke	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+giesen	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gießereiarbeiter	regelwidrig: über 14 Buchstaben	2026-12-04
+gießereibetrieb	regelwidrig: über 14 Buchstaben	2026-12-04
+gießereitechnik	regelwidrig: über 14 Buchstaben	2026-12-04
+gifte	gebeugte Form	2026-12-04
+giftes	gebeugte Form	2026-12-04
+giftgasanschlag	regelwidrig: über 14 Buchstaben	2026-12-04
+giftgebläht	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+giftheber	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+giftige	gebeugte Form	2026-12-04
+giftigen	gebeugte Form	2026-12-04
+giftiger	gebeugte Form	2026-12-04
+giftmülldeponie	regelwidrig: über 14 Buchstaben	2026-12-04
+giftmüllskandal	regelwidrig: über 14 Buchstaben	2026-12-04
+giftstoffe	gebeugte Form	2026-12-04
+gig	regelwidrig: unter 4 Buchstaben	2026-12-04
+gigante	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+giganten	gebeugte Form	2026-12-04
+gigantische	gebeugte Form	2026-12-04
+gigantischen	gebeugte Form	2026-12-04
+gigantischer	gebeugte Form	2026-12-04
+gigantisches	gebeugte Form	2026-12-04
+giggs	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gigi	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gigs	gebeugte Form	2026-12-04
+gil	regelwidrig: unter 4 Buchstaben	2026-12-04
+gilden	gebeugte Form	2026-12-04
+gilge	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gill	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gille	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gilles	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gillespie	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gillian	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gilmore	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gilmour	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gilt	gebeugte Form	2026-12-04
+gin	regelwidrig: unter 4 Buchstaben	2026-12-04
+ging	gebeugte Form	2026-12-04
+ginge	gebeugte Form	2026-12-04
+gingen	gebeugte Form	2026-12-04
+ginger	englisches Fremdwort	2026-12-04
+giordano	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+giovane	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gipfelbeschluss	regelwidrig: über 14 Buchstaben	2026-12-04
+gipfelbezwinger	regelwidrig: über 14 Buchstaben	2026-12-04
+gipfelerklärung	regelwidrig: über 14 Buchstaben	2026-12-04
+gipfelgegner	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gipfelgespräch	regelwidrig: über 14 Buchstaben	2026-12-04
+gipfelkonferenz	regelwidrig: über 14 Buchstaben	2026-12-04
+gipfels	gebeugte Form	2026-12-04
+gipfelseilbahn	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gipfelt	gebeugte Form	2026-12-04
+gipfeltag	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gipfelte	gebeugte Form	2026-12-04
+gipfelteilnehmer	regelwidrig: über 14 Buchstaben	2026-12-04
+gipfelten	gebeugte Form	2026-12-04
+gipfeltreffens	gebeugte Form	2026-12-04
+gipsy	englisches Fremdwort	2026-12-04
+giraffen	gebeugte Form	2026-12-04
+girard	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+girls	gebeugte Form	2026-12-04
+girocredit	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+girokonten	gebeugte Form	2026-12-04
+girolamo	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+girondins	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+giroverbandes	gebeugte Form	2026-12-04
+gis	regelwidrig: unter 4 Buchstaben	2026-12-04
+giscard	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gislason	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gisler	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gitarren	gebeugte Form	2026-12-04
+gitarrenensemble	regelwidrig: über 14 Buchstaben	2026-12-04
+gitarrenkonzert	regelwidrig: über 14 Buchstaben	2026-12-04
+gitarrenquartett	regelwidrig: über 14 Buchstaben	2026-12-04
+gitarrensänger	regelwidrig: über 14 Buchstaben	2026-12-04
+gitarrensängerin	regelwidrig: über 14 Buchstaben	2026-12-04
+gitarrenspieler	regelwidrig: über 14 Buchstaben	2026-12-04
+gitarrenvirtuose	regelwidrig: über 14 Buchstaben	2026-12-04
+gitarristen	gebeugte Form	2026-12-04
+giuliano	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+give	englisches Fremdwort	2026-12-04
+glaceehandschuh	regelwidrig: über 14 Buchstaben	2026-12-04
+glacier	englisches Fremdwort	2026-12-04
+gladbachs	gebeugte Form	2026-12-04
+gladiatoren	gebeugte Form	2026-12-04
+gladiatorenkampf	regelwidrig: über 14 Buchstaben	2026-12-04
+glagow	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+glamouröse	gebeugte Form	2026-12-04
+glamourösen	gebeugte Form	2026-12-04
+glan	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+glänzende	gebeugte Form	2026-12-04
+glänzenden	gebeugte Form	2026-12-04
+glänzender	gebeugte Form	2026-12-04
+glänzendes	gebeugte Form	2026-12-04
+glanzlichter	gebeugte Form	2026-12-04
+glanzlosen	gebeugte Form	2026-12-04
+glänzt	gebeugte Form	2026-12-04
+glänzte	gebeugte Form	2026-12-04
+glänzten	gebeugte Form	2026-12-04
+glanzvolle	gebeugte Form	2026-12-04
+glanzvollen	gebeugte Form	2026-12-04
+glanzvorstellung	regelwidrig: über 14 Buchstaben	2026-12-04
+glasbehang	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gläser	gebeugte Form	2026-12-04
+gläserne	gebeugte Form	2026-12-04
+gläsernen	gebeugte Form	2026-12-04
+glases	gebeugte Form	2026-12-04
+glasfabrikation	regelwidrig: über 14 Buchstaben	2026-12-04
+glasfaserleitung	regelwidrig: über 14 Buchstaben	2026-12-04
+glasfasern	gebeugte Form	2026-12-04
+glasherstellung	regelwidrig: über 14 Buchstaben	2026-12-04
+glashütten	gebeugte Form	2026-12-04
+glaskonstruktion	regelwidrig: über 14 Buchstaben	2026-12-04
+glasmalereien	gebeugte Form	2026-12-04
+glasmoor	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+glasperlen	gebeugte Form	2026-12-04
+glasperlenspiel	regelwidrig: über 14 Buchstaben	2026-12-04
+glasreibe	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+glassachen	gebeugte Form	2026-12-04
+glasscheiben	gebeugte Form	2026-12-04
+glasscherben	gebeugte Form	2026-12-04
+glasschiebedach	regelwidrig: über 14 Buchstaben	2026-12-04
+glasüberdachung	regelwidrig: über 14 Buchstaben	2026-12-04
+glatte	gebeugte Form	2026-12-04
+glatten	gebeugte Form	2026-12-04
+glatter	gebeugte Form	2026-12-04
+glattzüngigkeit	regelwidrig: über 14 Buchstaben	2026-12-04
+glatz	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+glatzer	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+glatzköpfigkeit	regelwidrig: über 14 Buchstaben	2026-12-04
+glaub	gebeugte Form	2026-12-04
+glaubens	gebeugte Form	2026-12-04
+glaubensartikel	regelwidrig: über 14 Buchstaben	2026-12-04
+glaubensbekenner	regelwidrig: über 14 Buchstaben	2026-12-04
+glaubensbindung	regelwidrig: über 14 Buchstaben	2026-12-04
+glaubenseiferer	regelwidrig: über 14 Buchstaben	2026-12-04
+glaubenseinfalt	regelwidrig: über 14 Buchstaben	2026-12-04
+glaubenseinheit	regelwidrig: über 14 Buchstaben	2026-12-04
+glaubensfreiheit	regelwidrig: über 14 Buchstaben	2026-12-04
+glaubensgebäude	regelwidrig: über 14 Buchstaben	2026-12-04
+glaubensgemeinde	regelwidrig: über 14 Buchstaben	2026-12-04
+glaubensgenosse	regelwidrig: über 14 Buchstaben	2026-12-04
+glaubensgenossen	regelwidrig: über 14 Buchstaben	2026-12-04
+glaubensgespräch	regelwidrig: über 14 Buchstaben	2026-12-04
+glaubenshungrig	regelwidrig: über 14 Buchstaben	2026-12-04
+glaubenskrieger	regelwidrig: über 14 Buchstaben	2026-12-04
+glaubenspostulat	regelwidrig: über 14 Buchstaben	2026-12-04
+glaubensrichtung	regelwidrig: über 14 Buchstaben	2026-12-04
+glaubensskrupel	regelwidrig: über 14 Buchstaben	2026-12-04
+glaubensstärke	regelwidrig: über 14 Buchstaben	2026-12-04
+glaubensstifter	regelwidrig: über 14 Buchstaben	2026-12-04
+glaubenswahrheit	regelwidrig: über 14 Buchstaben	2026-12-04
+glaubenswoche	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+glaubenszeugnis	regelwidrig: über 14 Buchstaben	2026-12-04
+glaubenszweifel	regelwidrig: über 14 Buchstaben	2026-12-04
+glauber	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+glaubhaftigkeit	regelwidrig: über 14 Buchstaben	2026-12-04
+gläubigen	gebeugte Form	2026-12-04
+gläubigerbanken	regelwidrig: über 14 Buchstaben	2026-12-04
+gläubigern	gebeugte Form	2026-12-04
+gläubigerschutz	regelwidrig: über 14 Buchstaben	2026-12-04
+gläubigerstaat	regelwidrig: über 14 Buchstaben	2026-12-04
+glaubst	gebeugte Form	2026-12-04
+glaubt	gebeugte Form	2026-12-04
+glaubte	gebeugte Form	2026-12-04
+glaubten	gebeugte Form	2026-12-04
+glaubwürdige	gebeugte Form	2026-12-04
+glaubwürdigen	gebeugte Form	2026-12-04
+glaubwürdiger	gebeugte Form	2026-12-04
+glaubwürdigkeit	regelwidrig: über 14 Buchstaben	2026-12-04
+glaxosmithkline	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichaltrigen	gebeugte Form	2026-12-04
+gleichartige	gebeugte Form	2026-12-04
+gleichartigen	gebeugte Form	2026-12-04
+gleichartiger	gebeugte Form	2026-12-04
+gleichartigkeit	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichbedeutend	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichbehandeln	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichbehandlung	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichberechtigt	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichbleibenden	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichbleibender	regelwidrig: über 14 Buchstaben	2026-12-04
+gleiche	gebeugte Form	2026-12-04
+gleichem	gebeugte Form	2026-12-04
+gleicher	gebeugte Form	2026-12-04
+gleichermaßen	Duplikat nach Umschreibung (gleichermassen)	2026-12-04
+gleiches	gebeugte Form	2026-12-04
+gleichförmigkeit	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichgeblieben	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichgemacht	gebeugte Form	2026-12-04
+gleichgerichtet	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichgeschaltet	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichgesetzt	gebeugte Form	2026-12-04
+gleichgesinnten	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichgestaltig	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichgestellt	gebeugte Form	2026-12-04
+gleichgewichtig	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichgewichts	gebeugte Form	2026-12-04
+gleichgroß	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gleichgültigkeit	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichheitsgebot	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichheitssatz	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichhoch	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gleichkam	gebeugte Form	2026-12-04
+gleichkommt	gebeugte Form	2026-12-04
+gleichlang	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gleichlautenden	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichmacherisch	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichmann	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gleichmäßige	gebeugte Form	2026-12-04
+gleichmäßigen	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichmäßiger	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichmäßigkeit	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichnamige	gebeugte Form	2026-12-04
+gleichnamigen	gebeugte Form	2026-12-04
+gleichnamiger	gebeugte Form	2026-12-04
+gleichnamiges	gebeugte Form	2026-12-04
+gleichrangigkeit	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichschaltung	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichschenkelig	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichstark	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gleicht	gebeugte Form	2026-12-04
+gleichungen	gebeugte Form	2026-12-04
+gleichungssystem	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichwenig	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gleichwertige	gebeugte Form	2026-12-04
+gleichwertigen	gebeugte Form	2026-12-04
+gleichwertiger	gebeugte Form	2026-12-04
+gleichwertigkeit	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichzeit	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gleichzeitige	gebeugte Form	2026-12-04
+gleichzeitigem	gebeugte Form	2026-12-04
+gleichzeitigen	gebeugte Form	2026-12-04
+gleichzeitiger	gebeugte Form	2026-12-04
+gleichzeitiges	gebeugte Form	2026-12-04
+gleichzeitigkeit	regelwidrig: über 14 Buchstaben	2026-12-04
+gleichzusetzen	gebeugte Form	2026-12-04
+gleisanlagen	gebeugte Form	2026-12-04
+gleisberg	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gleise	gebeugte Form	2026-12-04
+gleisen	gebeugte Form	2026-12-04
+gleises	gebeugte Form	2026-12-04
+gleißenden	gebeugte Form	2026-12-04
+gleitet	gebeugte Form	2026-12-04
+gleitschutzkette	regelwidrig: über 14 Buchstaben	2026-12-04
+glen	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+glenchek	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gletscherbrille	regelwidrig: über 14 Buchstaben	2026-12-04
+gletschergebiet	regelwidrig: über 14 Buchstaben	2026-12-04
+gletscherlawine	regelwidrig: über 14 Buchstaben	2026-12-04
+gletschermühle	regelwidrig: über 14 Buchstaben	2026-12-04
+gletschern	gebeugte Form	2026-12-04
+gletschers	gebeugte Form	2026-12-04
+gletscherschliff	regelwidrig: über 14 Buchstaben	2026-12-04
+gletscherschutt	regelwidrig: über 14 Buchstaben	2026-12-04
+gletscherspalte	regelwidrig: über 14 Buchstaben	2026-12-04
+glich	gebeugte Form	2026-12-04
+glichen	gebeugte Form	2026-12-04
+glieder	gebeugte Form	2026-12-04
+gliedert	gebeugte Form	2026-12-04
+gliederte	gebeugte Form	2026-12-04
+gliederten	gebeugte Form	2026-12-04
+gliederungen	gebeugte Form	2026-12-04
+gliedmaß	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gliedmaßen	gebeugte Form	2026-12-04
+glietsch	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+glimmerschiefer	regelwidrig: über 14 Buchstaben	2026-12-04
+glimmfähigkeit	regelwidrig: über 14 Buchstaben	2026-12-04
+glitches	gebeugte Form	2026-12-04
+glitt	gebeugte Form	2026-12-04
+glitzernde	gebeugte Form	2026-12-04
+glitzernden	gebeugte Form	2026-12-04
+glitzert	gebeugte Form	2026-12-04
+globale	gebeugte Form	2026-12-04
+globalen	gebeugte Form	2026-12-04
+globaler	gebeugte Form	2026-12-04
+globales	gebeugte Form	2026-12-04
+globalisiert	gebeugte Form	2026-12-04
+globalisierten	gebeugte Form	2026-12-04
+globalzahl	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+globe	englisches Fremdwort	2026-12-04
+globes	gebeugte Form	2026-12-04
+globo	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+glock	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+glocken	gebeugte Form	2026-12-04
+glockengebimmel	regelwidrig: über 14 Buchstaben	2026-12-04
+glockengeläute	regelwidrig: über 14 Buchstaben	2026-12-04
+glockengießerei	regelwidrig: über 14 Buchstaben	2026-12-04
+glockenklöppel	regelwidrig: über 14 Buchstaben	2026-12-04
+glockenschwengel	regelwidrig: über 14 Buchstaben	2026-12-04
+glockenspeise	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+glockentierchen	regelwidrig: über 14 Buchstaben	2026-12-04
+glorifiziert	gebeugte Form	2026-12-04
+glorious	englisches Fremdwort	2026-12-04
+glorreiche	gebeugte Form	2026-12-04
+glorreichen	gebeugte Form	2026-12-04
+glory	englisches Fremdwort	2026-12-04
+glos	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gloser	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+glossen	gebeugte Form	2026-12-04
+glossiert	gebeugte Form	2026-12-04
+glotz	gebeugte Form	2026-12-04
+glubschen	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+glückbegünstigt	regelwidrig: über 14 Buchstaben	2026-12-04
+glückliche	gebeugte Form	2026-12-04
+glücklichen	gebeugte Form	2026-12-04
+glücklicher	gebeugte Form	2026-12-04
+glücklicherweise	regelwidrig: über 14 Buchstaben	2026-12-04
+glückliches	gebeugte Form	2026-12-04
+glücklichste	gebeugte Form	2026-12-04
+glücklichsten	gebeugte Form	2026-12-04
+glücklose	gebeugte Form	2026-12-04
+glücklosen	gebeugte Form	2026-12-04
+glücks	gebeugte Form	2026-12-04
+glücksache	Nebenform (Standardform vorhanden)	2026-12-04
+glücksbotschaft	regelwidrig: über 14 Buchstaben	2026-12-04
+glückseligkeit	regelwidrig: über 14 Buchstaben	2026-12-04
+glücksempfinden	regelwidrig: über 14 Buchstaben	2026-12-04
+glucksmann	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+glückspiel	Nebenform (Standardform vorhanden)	2026-12-04
+glückssträhne	regelwidrig: über 14 Buchstaben	2026-12-04
+glückstein	Nebenform (Standardform vorhanden)	2026-12-04
+glückstrahlend	regelwidrig: über 14 Buchstaben	2026-12-04
+glückte	gebeugte Form	2026-12-04
+glückwunschbrief	regelwidrig: über 14 Buchstaben	2026-12-04
+glückwünsche	gebeugte Form	2026-12-04
+glückwunschkarte	regelwidrig: über 14 Buchstaben	2026-12-04
+glühbirnen	gebeugte Form	2026-12-04
+glühende	gebeugte Form	2026-12-04
+glühenden	gebeugte Form	2026-12-04
+glühender	gebeugte Form	2026-12-04
+glühlampen	gebeugte Form	2026-12-04
+glüht	gebeugte Form	2026-12-04
+glühweinverkauf	regelwidrig: über 14 Buchstaben	2026-12-04
+glyzerinträne	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+glyzerinzäpfchen	regelwidrig: über 14 Buchstaben	2026-12-04
+gmbhs	gebeugte Form	2026-12-04
+gmelin	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gmina	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gmünder	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gmundner	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gnaden	gebeugte Form	2026-12-04
+gnadenausschuss	regelwidrig: über 14 Buchstaben	2026-12-04
+gnadenbezeigung	regelwidrig: über 14 Buchstaben	2026-12-04
+gnadenbezeugung	regelwidrig: über 14 Buchstaben	2026-12-04
+gnadenkette	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gnadenlose	gebeugte Form	2026-12-04
+gnadenlosen	gebeugte Form	2026-12-04
+gnadenloser	gebeugte Form	2026-12-04
+gnadenlosigkeit	regelwidrig: über 14 Buchstaben	2026-12-04
+gneisenau	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gnome	gebeugte Form	2026-12-04
+gnu	regelwidrig: unter 4 Buchstaben	2026-12-04
+goar	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+göbel	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+goc	regelwidrig: unter 4 Buchstaben	2026-12-04
+god	regelwidrig: unter 4 Buchstaben	2026-12-04
+gode	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+godefroot	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gödelmann	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+godfrey	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gods	englisches Fremdwort	2026-12-04
+goebel	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+goes	englisches Fremdwort	2026-12-04
+goetheabend	erfundene Zusammensetzung, kein Wörterbucheintrag	2026-12-04
+goetheausgabe	erfundene Zusammensetzung, kein Wörterbucheintrag	2026-12-04
+goethejahr	erfundene Zusammensetzung, kein Wörterbucheintrag	2026-12-04
+goethekenner	erfundene Zusammensetzung, kein Wörterbucheintrag	2026-12-04
+goetheplatz	erfundene Zusammensetzung, kein Wörterbucheintrag	2026-12-04
+goetheschule	erfundene Zusammensetzung, kein Wörterbucheintrag	2026-12-04
+goethestadt	erfundene Zusammensetzung, kein Wörterbucheintrag	2026-12-04
+goethestraße	erfundene Zusammensetzung, kein Wörterbucheintrag	2026-12-04
+goetsch	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+goetz	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+goghs	gebeugte Form	2026-12-04
+goguryeo	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+göhner	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+going	englisches Fremdwort	2026-12-04
+gojko	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gol	regelwidrig: unter 4 Buchstaben	2026-12-04
+goldaugenbremse	regelwidrig: über 14 Buchstaben	2026-12-04
+goldbach	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+goldberger	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+goldehrlichkeit	regelwidrig: über 14 Buchstaben	2026-12-04
+goldene	gebeugte Form	2026-12-04
+goldenem	gebeugte Form	2026-12-04
+goldenen	gebeugte Form	2026-12-04
+goldener	gebeugte Form	2026-12-04
+goldenes	gebeugte Form	2026-12-04
+goldes	gebeugte Form	2026-12-04
+goldfarbenen	gebeugte Form	2026-12-04
+goldfunde	gebeugte Form	2026-12-04
+goldgräberstadt	regelwidrig: über 14 Buchstaben	2026-12-04
+goldhoffnung	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+goldie	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+goldkäferschuh	regelwidrig: über 14 Buchstaben	2026-12-04
+goldmacherkunst	regelwidrig: über 14 Buchstaben	2026-12-04
+goldman	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+goldmann	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+goldmedaillen	gebeugte Form	2026-12-04
+goldmillion	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+goldminen	gebeugte Form	2026-12-04
+goldmünzen	gebeugte Form	2026-12-04
+goldpfeil	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+goldplattierung	regelwidrig: über 14 Buchstaben	2026-12-04
+goldreserven	gebeugte Form	2026-12-04
+goldschmidt	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+goldschmiedehaus	regelwidrig: über 14 Buchstaben	2026-12-04
+goldstar	englisches Fremdwort	2026-12-04
+goldstein	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+goldtor	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+golfausrüstung	regelwidrig: über 14 Buchstaben	2026-12-04
+golfkrieges	gebeugte Form	2026-12-04
+golfkriegs	gebeugte Form	2026-12-04
+golfplätze	gebeugte Form	2026-12-04
+golfprojekt	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+golfs	gebeugte Form	2026-12-04
+golfstaaten	gebeugte Form	2026-12-04
+golftag	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+golgathaweg	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+goll	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+golo	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+goltz	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+golz	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+goma	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gomes	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gomez	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gon	regelwidrig: unter 4 Buchstaben	2026-12-04
+goncourt	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gondorf	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gone	englisches Fremdwort	2026-12-04
+gönne	gebeugte Form	2026-12-04
+gönnerhaftigkeit	regelwidrig: über 14 Buchstaben	2026-12-04
+gönnern	gebeugte Form	2026-12-04
+gönnersdorf	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gönnt	gebeugte Form	2026-12-04
+gönnte	gebeugte Form	2026-12-04
+gönnungen	gebeugte Form	2026-12-04
+gonsenheimer	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
+gonzaga	unbekannt/seltener Eigen- oder Fremdname	2026-12-04
