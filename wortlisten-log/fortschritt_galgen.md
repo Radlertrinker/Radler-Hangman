@@ -199,3 +199,18 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
   - `gouda`, `gorgonzola` – Käsesorten (Gattungsnamen nach Ortsnamen), nicht als Eigennamen gezählt
   - `haselnusskern`, `hausspinne`, `giftfrosch` – Wörterbucheintrag sehr wahrscheinlich, online nicht nachprüfbar (Duden/Wiktionary in dieser Umgebung nicht erreichbar)
   - `hulahoop`, `hulahoopreifen` – Duden-Schreibung mit Bindestrichen (Hula-Hoop), hier ohne Sonderzeichen
+
+### 2026-12-05 – BEREINIGEN – Tag 6 / Paket 6 (A–M)
+- Paket 6 (A–M): `indirekt` – `kürzere`, geprüft in diesem Lauf: `indirekt` – `jagdvorstand` (2.000 Wörter)
+- **Geprüft bis:** `jagdvorstand` (nächster BEREINIGEN-Lauf für Paket 6 A–M setzt beim darauffolgenden Wort fort, z. B. `jagdwaffe`/`jagdwesen` …)
+- Entfernt: 876 (346 gebeugte Formen, 375 über 14 Buchstaben, 13 unter 4 Buchstaben, 104 unbekannt/selten – v. a. seltene Info-/Industrie-/Insel-/Jagd-Komposita ohne sicheren Wörterbucheintrag sowie seltene fremdsprachige Vor- und Familiennamen –, 33 englische/fremdsprachige Wörter, 2 Tippfehler/falsche Schreibung: `ingesamt`, `insbesonders`, 2 Nebenformen: `inhaltstoff`, `jackettasche`, 1 Duplikat nach Umschreibung: `innenausschuß`)
+- Hinzugefügt: 0 (davon Eigennamen: 0) · Umgeschrieben (ä/ö/ü/ß → ae/oe/ue/ss): 71
+- Unsichere Fälle (drin gelassen):
+  - `indurain`, `indra`, `infineon`, `ingbert`, `ingelheimer`, `ingolstaedter`, `ismaning`, `isny`, `ischl`, `irschenberg`, `isenburg`, `jacksonville`, `iwein`, `irenaeus`, `itunes`, `intersport`, `interpol` – Eigennamen, teils wenig bekannt
+  - `infamieren`, `ingesinde`, `inwohner`, `insbesondre`, `jachtern`, `jagdhabit`, `irrenhaeusler` – veraltet/regional
+  - `inhaltarm`, `inhaltleer`, `inhaltreich`, `inhaltschwer`, `inlandflug`, `inlandhandel`, `intensivkursus` – Nebenformen ohne Fugen-s bzw. Varianten (Duden führt z. T. beide Formen)
+  - `industrieboss`, `industriegut`, `industrieglas`, `industriefirma`, `industriebasis`, `industriepreis`, `industriekunde`, `inflationszahl`, `infopunkt`, `infobuero`, `infobus`, `interimschef`, `istgehalt`, `jagdpech`, `jagdfasan`, `jagdgeleit` – Komposita, Wörterbucheintrag nicht sicher (Duden/Wiktionary hier nicht nachprüfbar)
+  - `influencen` – Anglizismus-Verb (alle Konjugationsformen entfernt); `influencer`, `interface`, `interpreter`, `item`, `intro`, `inliner`, `insider` – Anglizismen, im Duden
+  - `iota` – Fremdschreibung von „Jota“; `jaeger` – Familienname, wird im nächsten Teil des Pakets mit `jäger` → `jaeger` zusammenfallen
+  - `industrielle`/`industrieller`, `intellektuelle`, `interessierte`, `infizierte`, `inhaftierte`, `internationale` (Lied), `innere`/`innerste` – substantivierte Formen, Grundformen behalten
+  - Partizipien mit Adjektivgebrauch behalten (z. B. `indiziert`, `induziert`, `infiziert`, `informiert`, `inhaftiert`, `inkriminiert`, `inspiriert`, `inszeniert`, `integriert`, `interessiert`, `introvertiert`, `involviert`, `irregeleitet`, `irritiert`, `isoliert`); reine Verb-Partizipien entfernt (z. B. `inhaliert`, `initiiert`, `injiziert`, `installiert`, `investiert`)
