@@ -214,3 +214,12 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
   - `iota` – Fremdschreibung von „Jota“; `jaeger` – Familienname, wird im nächsten Teil des Pakets mit `jäger` → `jaeger` zusammenfallen
   - `industrielle`/`industrieller`, `intellektuelle`, `interessierte`, `infizierte`, `inhaftierte`, `internationale` (Lied), `innere`/`innerste` – substantivierte Formen, Grundformen behalten
   - Partizipien mit Adjektivgebrauch behalten (z. B. `indiziert`, `induziert`, `infiziert`, `informiert`, `inhaftiert`, `inkriminiert`, `inspiriert`, `inszeniert`, `integriert`, `interessiert`, `introvertiert`, `involviert`, `irregeleitet`, `irritiert`, `isoliert`); reine Verb-Partizipien entfernt (z. B. `inhaliert`, `initiiert`, `injiziert`, `installiert`, `investiert`)
+
+### 2026-12-05 – ERGAENZEN – Tag 6 / Paket 6 (A–M)
+- Paket 6 (A–M): `indirekt` – `kürzere` (Ergänzung über den ganzen Paketbereich)
+- **Geprüft bis:** `jagdvorstand` (unverändert – im Modus ERGAENZEN wurden keine Bestandswörter geprüft)
+- Entfernt: 0
+- Hinzugefügt: 13, **davon Eigennamen: 1** (`jupiter` – Planet) = 8 % (Grenze 10 %)
+  - Rund 500 kindgerechte Kandidaten gegen Liste und Entfernt-Datei (auch in ä/ae-Normalform) geprüft: Der Grundwortschatz im Bereich war fast vollständig vorhanden. Daher bewusst nur 13 Wörter, nur mit Duden-/Wiktionary-Eintrag, keine Schema-Komposita und keine Vornamen (nicht aufgenommen: jakob, jenny, isabella, katzenbaby, klebezettel, knoblauchbrot).
+  - Liste: inlineskates inuit ischias jaguar jasmin jeep jupiter kakerlake kehrschaufel kipferl klemmbrett knetgummi kreidestift
+- Unsichere Fälle (aufgenommen, bitte ggf. prüfen): `kreidestift`, `klemmbrett` – Wörterbucheintrag sehr wahrscheinlich, online nicht nachprüfbar

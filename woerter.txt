@@ -82184,6 +82184,7 @@ inliegend
 inliner
 inlineskate
 inlineskater
+inlineskates
 inlineskating
 inmitten
 inne
@@ -82618,6 +82619,7 @@ introvertiert
 intuition
 intuitiv
 intus
+inuit
 invalid
 invalide
 invalidendom
@@ -82784,6 +82786,7 @@ isaak
 isabell
 isabelle
 isar
+ischias
 ischiasleiden
 ischiasnerv
 ischl
@@ -83000,6 +83003,7 @@ jagst
 jagt
 jagte
 jagten
+jaguar
 jahan
 jahn
 jahnke
@@ -83336,6 +83340,7 @@ jarowisation
 jarowisieren
 jarre
 jasager
+jasmin
 jasminbusch
 jasper
 jaspers
@@ -83451,6 +83456,7 @@ jedmöglich
 jedoch
 jedwede
 jedweder
+jeep
 jeffrey
 jegliche
 jeglichem
@@ -84474,6 +84480,7 @@ junktim
 junonisch
 junta
 juntachef
+jupiter
 jupiterlampe
 jupitermond
 jupp
@@ -85071,6 +85078,7 @@ kakaoschalentee
 kakaosorte
 kakeln
 kakerlak
+kakerlake
 kakerlaken
 kaki
 kakifarben
@@ -87324,6 +87332,7 @@ kehrig
 kehrmann
 kehrmaschine
 kehrreim
+kehrschaufel
 kehrseite
 kehrt
 kehrte
@@ -88677,6 +88686,7 @@ kioskbesitzer
 kioskbetreiber
 kioske
 kiosken
+kipferl
 kipfl
 kippe
 kippeln
@@ -89926,6 +89936,7 @@ klematis
 klemens
 klement
 klemm
+klemmbrett
 klemme
 klemmen
 klemmer
@@ -90654,6 +90665,7 @@ kneisten
 knetbar
 knete
 kneten
+knetgummi
 knetmaschine
 knetmassage
 knetmasse
@@ -94325,6 +94337,7 @@ kreiden
 kreidepfeil
 kreideschicht
 kreideskizze
+kreidestift
 kreidestrich
 kreideweiß
 kreidezeichnung
