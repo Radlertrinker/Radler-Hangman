@@ -223,3 +223,15 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
   - Rund 500 kindgerechte Kandidaten gegen Liste und Entfernt-Datei (auch in ä/ae-Normalform) geprüft: Der Grundwortschatz im Bereich war fast vollständig vorhanden. Daher bewusst nur 13 Wörter, nur mit Duden-/Wiktionary-Eintrag, keine Schema-Komposita und keine Vornamen (nicht aufgenommen: jakob, jenny, isabella, katzenbaby, klebezettel, knoblauchbrot).
   - Liste: inlineskates inuit ischias jaguar jasmin jeep jupiter kakerlake kehrschaufel kipferl klemmbrett knetgummi kreidestift
 - Unsichere Fälle (aufgenommen, bitte ggf. prüfen): `kreidestift`, `klemmbrett` – Wörterbucheintrag sehr wahrscheinlich, online nicht nachprüfbar
+
+### 2026-12-06 – BEREINIGEN – Tag 7 / Paket 7 (A–M)
+- Paket 7 (A–M): `kürzeren` – `mythos`, geprüft in diesem Lauf: `kürzeren` – `lastenträger` (2.000 Wörter)
+- **Geprüft bis:** `lastenträger` (nächster BEREINIGEN-Lauf für Paket 7 A–M setzt beim darauffolgenden Wort fort)
+- Entfernt: 1275 (251 gebeugte Formen, 284 regelwidrig – 273 über 14 Buchstaben, 11 unter 4 –, 604 unbekannt/selten ohne sicheren Wörterbucheintrag – v. a. erfundene bzw. bürokratische Komposita mit Land-/Lager-/Labor-/Laser-/Lärm-/Lang-, 125 unbekannte Orts-/Familien-/Vornamen, 6 englische Fremdwörter, 5 Duplikate nach Umschreibung: `kuß`, `ladenschluß`, `landstraße`, `laß`, `lässig`)
+- Hinzugefügt: 0 (davon Eigennamen: 0) · Umgeschrieben (ä/ö/ü/ß → ae/oe/ue/ss): 134
+- Unsichere Fälle (drin gelassen):
+  - Seltene, aber plausible Komposita (Duden/Wiktionary online nicht nachprüfbar): z. B. `lampenfabrik`, `lagerführer`, `landesliste`, `landesminister`, `laienorchester`, `laserpistole`, `lasertherapie`, `lärmquelle`, `landkrabbe`, `langform`
+  - Partizipien/Adjektive behalten: `lackiert`, `lädiert`, `langgestreckt`, `lärmgeplagt`-Fälle entfernt, reine Verbformen entfernt
+  - `lanzette`, `landser`, `langschädel`, `lakritzensaft`, `laienschwester` – selten
+  - `landshut`, `lappland`, `lanzarote`, `lagos`, `laos` – Orte, bekannt genug
+  - Hinweis: strengere Linie als zuvor bei „unbekannt/selten“ (hoher Anteil Komposita mit `land…`, `länder…`, `landes…`)
