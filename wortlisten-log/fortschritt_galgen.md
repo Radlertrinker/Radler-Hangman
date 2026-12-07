@@ -235,3 +235,14 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
   - `lanzette`, `landser`, `langschädel`, `lakritzensaft`, `laienschwester` – selten
   - `landshut`, `lappland`, `lanzarote`, `lagos`, `laos` – Orte, bekannt genug
   - Hinweis: strengere Linie als zuvor bei „unbekannt/selten“ (hoher Anteil Komposita mit `land…`, `länder…`, `landes…`)
+
+### 2026-12-07 – BEREINIGEN – Tag 8 / Paket 1 (N–Z)
+- Paket 1 (N–Z): `nabe` – `plazenta`, geprüft in diesem Lauf: `nabe` – `nazistisch` (2.000 Wörter)
+- **Geprüft bis:** `nazistisch` (nächster BEREINIGEN-Lauf für Paket 1 N–Z setzt beim darauffolgenden Wort fort, z. B. `nazizeit` …)
+- Entfernt: 1411 (247 gebeugte Formen, 100 regelwidrig – 98 über 14 Buchstaben, 2 unter 4 –, 979 unbekannt/selten ohne sicheren Wörterbucheintrag – v. a. Schema-Komposita mit nachbar…/nacht…/nachwuchs…/nahrungs…/natur…/national…/narren…/nasen…, Verbformen von nach-…, 61 unbekannte Eigen-/Vor-/Familien-/Ortsnamen, 23 nicht kindgerecht (alle `nazi…`-Wörter), 1 Duplikat nach Umschreibung)
+- Hinzugefügt: 0 (davon Eigennamen: 0) · Umgeschrieben (ä/ö/ü/ß → ae/oe/ue/ss): 98
+- Unsichere Fälle (drin gelassen):
+  - `nabob`, `nacharten`, `nachachtung` (entfernt), `nachtmahl` (österr.), `nachtigall`, `nachen`, `nachtviole`, `nadelstich`, `naphthalin`-Fälle entfernt; `najade`, `nagold`, `naumburg`, `nauru`, `nanjing`, `nanny`, `nano…` – seltene Wörter/Orte
+  - `nachbarsleute`, `nachbarskind`, `nachbarvolk`, `nachholbedarf`, `nachrichtenbüro`, `nachlassgericht`, `nationalelf`, `nationalkultur`-Fälle entfernt – Komposita, Duden-Eintrag nicht online prüfbar
+  - Verb-Infinitive mit `nach-` behalten, wenn gebräuchlich (z. B. `nachahmen`, `nachdenken`, `nachgucken`, `nachsitzen`, `nachspielen`)
+  - Hinweis: Online-Abgleich mit Duden/Wiktionary war nicht möglich; Entscheidung nach eigener Sprachkenntnis, im Zweifel behalten
