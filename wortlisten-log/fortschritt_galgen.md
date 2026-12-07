@@ -246,3 +246,12 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
   - `nachbarsleute`, `nachbarskind`, `nachbarvolk`, `nachholbedarf`, `nachrichtenbüro`, `nachlassgericht`, `nationalelf`, `nationalkultur`-Fälle entfernt – Komposita, Duden-Eintrag nicht online prüfbar
   - Verb-Infinitive mit `nach-` behalten, wenn gebräuchlich (z. B. `nachahmen`, `nachdenken`, `nachgucken`, `nachsitzen`, `nachspielen`)
   - Hinweis: Online-Abgleich mit Duden/Wiktionary war nicht möglich; Entscheidung nach eigener Sprachkenntnis, im Zweifel behalten
+
+### 2026-12-07 – ERGAENZEN – Tag 8 / Paket 1 (N–Z)
+- Paket 1 (N–Z): `nabe` – `plazenta` (Ergänzung über den ganzen Paketbereich)
+- **Geprüft bis:** `nazistisch` (unverändert – im Modus ERGAENZEN wurden keine Bestandswörter geprüft)
+- Entfernt: 0
+- Hinzugefügt: 18, **davon Eigennamen: 5** (`nairobi`, `ottawa`, `nutella`, `pegasus`, `pinocchio`) = 28 % – Hinweis: Grenze (10 %) überschritten, bei so wenigen Ergänzungen; bitte ggf. prüfen
+  - Rund 350 kindgerechte Kandidaten (Tiere, Essen, Spielzeug, Natur, Familie, Schule, Feste, Berufe) gegen Liste und Entfernt-Datei (auch ä/ae-Normalform) geprüft: Grundwortschatz war fast vollständig vorhanden, daher nur 18 Wörter, keine Schema-Komposita.
+  - Liste: nagelknipser nairobi narwal nikolaus nuckelflasche nussecke nutella ofenhandschuh ofenkartoffel oktopus olympia osterstrauch ottawa pegasus pfannenwender pinocchio pizzaofen pommesgabel
+- Unsichere Fälle: `nutella` (Marke), `pommesgabel`, `osterstrauch`, `nuckelflasche` – Duden-Eintrag nach eigener Kenntnis, online nicht prüfbar
