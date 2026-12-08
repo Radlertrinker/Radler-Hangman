@@ -263,3 +263,12 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
 - Hinzugefügt: 0 (davon Eigennamen: 0) · Umgeschrieben (ä/ö/ü/ß → ae/oe/ue/ss): 67
 - Unsichere Fälle (drin gelassen): `pommesgabel`, `poleposition`, `powerplay`, `praxisgebühr`, `prachtnelke`, `preisskat`, `preiskegeln`, `postler`, `plön`, `pollux`, `poppig` – Duden-Eintrag nach eigener Kenntnis, online nicht prüfbar
 - Hinweis: Entscheidung nach eigener Sprachkenntnis (kein Online-Abgleich); Beibehalten nur bei gut bekannten, kindgerechten Wörtern
+
+### 2026-12-08 – ERGAENZEN – Tag 9 / Paket 2 (N–Z)
+- Paket 2 (N–Z): `plazental` – `röstkaffee` (Ergänzung über den ganzen Paketbereich)
+- **Geprüft bis:** `preiszugeben` (unverändert – im Modus ERGAENZEN wurden keine Bestandswörter geprüft)
+- Entfernt: 0
+- Hinzugefügt: 14, **davon Eigennamen: 1** (`pumuckl` – Kinderbuchfigur) = 7 % (Grenze 10 %)
+  - Rund 450 kindgerechte Kandidaten gegen Liste und Entfernt-Datei geprüft; Grundwortschatz war fast vollständig vorhanden, daher bewusst nur 14 Wörter, keine Schema-Komposita, max. 3 je Grundwort.
+  - Liste: pontonbruecke pumuckl pupsen querfloete quietscheente quittengelee raetsel raststaette rasenmaeher rattenfaenger rauhreif regenpfeife reisefuehrer reitkappe rindenmulch
+- Unsichere Fälle (aufgenommen): `regenpfeife` (Vogel), `reitkappe`, `pontonbruecke`, `rauhreif` – Duden-Eintrag nach eigener Kenntnis, online nicht prüfbar

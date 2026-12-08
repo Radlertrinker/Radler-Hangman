@@ -124544,6 +124544,7 @@ pompeji
 pompoes
 pompon
 poncho
+pontonbruecke
 pony
 ponyfrisur
 ponyhof
@@ -126815,6 +126816,7 @@ pumpspeicherwerk
 pumpstation
 pumpt
 pumpwerk
+pumuckl
 punchingball
 puncto
 punisch
@@ -126973,6 +126975,7 @@ puppenwiege
 puppern
 puppig
 pups
+pupsen
 pur
 purbach
 purchase
@@ -127548,6 +127551,7 @@ querfalte
 querfeldein
 querfeldeinlauf
 querfinanzierung
+querfloete
 querflöte
 querflügel
 querfolio
@@ -127651,6 +127655,7 @@ quieken
 quiekser
 quietistisch
 quietschbunt
+quietscheente
 quietschen
 quietschenden
 quietschfidel
@@ -127683,6 +127688,7 @@ quitt
 quitte
 quittegelb
 quittenbaum
+quittengelee
 quittieren
 quittiert
 quittierte
@@ -128146,6 +128152,7 @@ radwegnetz
 radzahn
 radzeit
 raetia
+raetsel
 rafah
 raffael
 raffarin
@@ -128623,6 +128630,7 @@ rasengitterstein
 rasenheizung
 rasenkraftsport
 rasenlatscher
+rasenmaeher
 rasenmäher
 rasennarbe
 rasenpflege
@@ -128748,6 +128756,7 @@ rastlosigkeit
 rastort
 rastpause
 rastplatz
+raststaette
 raststation
 raststätte
 raststätten
@@ -128913,6 +128922,7 @@ ratszimmer
 ratte
 ratten
 rattenbekämpfung
+rattenfaenger
 rattenfalle
 rattenfang
 rattenfänger
@@ -129135,6 +129145,7 @@ rauhe
 rauheit
 rauhen
 rauhheit
+rauhreif
 raul
 raum
 raumakustik
@@ -130525,6 +130536,7 @@ regennässe
 regenpause
 regenpelerine
 regenperiode
+regenpfeife
 regenpfeifer
 regenpfütze
 regenplane
@@ -131449,6 +131461,7 @@ reisefieber
 reisefilm
 reisefreiheit
 reisefreudig
+reisefuehrer
 reisefähig
 reiseführer
 reiseführerin
@@ -131689,6 +131702,7 @@ reithalle
 reithof
 reithose
 reitkamel
+reitkappe
 reitkleid
 reitklub
 reitknecht
@@ -133642,6 +133656,7 @@ rindenboot
 rindenbrand
 rindenhütte
 rindenlos
+rindenmulch
 rinder
 rinderauftrieb
 rinderaufzucht
