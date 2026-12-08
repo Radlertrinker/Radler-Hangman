@@ -272,3 +272,7 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
   - Rund 450 kindgerechte Kandidaten gegen Liste und Entfernt-Datei geprüft; Grundwortschatz war fast vollständig vorhanden, daher bewusst nur 14 Wörter, keine Schema-Komposita, max. 3 je Grundwort.
   - Liste: pontonbruecke pumuckl pupsen querfloete quietscheente quittengelee raetsel raststaette rasenmaeher rattenfaenger rauhreif regenpfeife reisefuehrer reitkappe rindenmulch
 - Unsichere Fälle (aufgenommen): `regenpfeife` (Vogel), `reitkappe`, `pontonbruecke`, `rauhreif` – Duden-Eintrag nach eigener Kenntnis, online nicht prüfbar
+
+### 2026-12-08 – Wiederherstellung (manuell, auf Wunsch des Nutzers)
+- 1387 Wörter wiederhergestellt, die am 06.–08.12. nur wegen „unbekannt/selten“ entfernt worden waren (zu strenge Auslegung). Ihre Zeilen wurden aus der Entfernt-Datei gestrichen.
+- Diese Wörter nicht erneut aus diesem Grund entfernen. Regel seit heute: seltene, korrekt gebildete deutsche Wörter bleiben drin.
