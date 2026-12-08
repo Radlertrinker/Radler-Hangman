@@ -255,3 +255,11 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
   - Rund 350 kindgerechte Kandidaten (Tiere, Essen, Spielzeug, Natur, Familie, Schule, Feste, Berufe) gegen Liste und Entfernt-Datei (auch ä/ae-Normalform) geprüft: Grundwortschatz war fast vollständig vorhanden, daher nur 18 Wörter, keine Schema-Komposita.
   - Liste: nagelknipser nairobi narwal nikolaus nuckelflasche nussecke nutella ofenhandschuh ofenkartoffel oktopus olympia osterstrauch ottawa pegasus pfannenwender pinocchio pizzaofen pommesgabel
 - Unsichere Fälle: `nutella` (Marke), `pommesgabel`, `osterstrauch`, `nuckelflasche` – Duden-Eintrag nach eigener Kenntnis, online nicht prüfbar
+
+### 2026-12-08 – BEREINIGEN – Tag 9 / Paket 2 (N–Z)
+- Paket 2 (N–Z): `plazental` – `röstkaffee`, geprüft in diesem Lauf: `plazental` – `preiszugeben` (2.000 Wörter)
+- **Geprüft bis:** `preiszugeben` (nächster BEREINIGEN-Lauf für Paket 2 N–Z setzt beim darauffolgenden Wort fort)
+- Entfernt: 1601 (273 gebeugte Formen, 261 regelwidrig – Länge über 14 Buchstaben, 63 unbekannte Eigen-/Familien-/Ortsnamen, 1004 unbekannt/selten ohne sicheren Wörterbucheintrag – v. a. Schema-Komposita mit polizei…/politik…/post…/preis…/praxis…/präsident…, Fremd- und Fachwörter)
+- Hinzugefügt: 0 (davon Eigennamen: 0) · Umgeschrieben (ä/ö/ü/ß → ae/oe/ue/ss): 67
+- Unsichere Fälle (drin gelassen): `pommesgabel`, `poleposition`, `powerplay`, `praxisgebühr`, `prachtnelke`, `preisskat`, `preiskegeln`, `postler`, `plön`, `pollux`, `poppig` – Duden-Eintrag nach eigener Kenntnis, online nicht prüfbar
+- Hinweis: Entscheidung nach eigener Sprachkenntnis (kein Online-Abgleich); Beibehalten nur bei gut bekannten, kindgerechten Wörtern
