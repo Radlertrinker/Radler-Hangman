@@ -276,3 +276,11 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
 ### 2026-12-08 – Wiederherstellung (manuell, auf Wunsch des Nutzers)
 - 1387 Wörter wiederhergestellt, die am 06.–08.12. nur wegen „unbekannt/selten“ entfernt worden waren (zu strenge Auslegung). Ihre Zeilen wurden aus der Entfernt-Datei gestrichen.
 - Diese Wörter nicht erneut aus diesem Grund entfernen. Regel seit heute: seltene, korrekt gebildete deutsche Wörter bleiben drin.
+
+### 2026-12-09 – BEREINIGEN – Tag 10 / Paket 3 (N–Z)
+- Paket 3 (N–Z): `röstkartoffel` – `sieber`, geprüft in diesem Lauf: `röstkartoffel` – `saldokonto` (2.000 Wörter)
+- **Geprüft bis:** `saldokonto` (nächster BEREINIGEN-Lauf für Paket 3 N–Z setzt beim darauffolgenden Wort fort)
+- Entfernt: 732 (185 gebeugte Formen, 195 regelwidrig – Länge über 14 Buchstaben, 157 unbekannte Familien-/Vor-/Ortsnamen, 146 Schema-Zusammensetzungen (v. a. saison…/rundfunk…/rückrunden…/sach…-Sportjargon-Reihen), 40 Fremdwörter/englische Formen, 5 Duplikate nach Umschreibung, 4 Tippfehler)
+- Entfernt mit Grund „unbekannt/selten“: 0 (korrekt gebildete deutsche Komposita und Grundformen bleiben drin, wiederhergestellte Wörter nicht angetastet)
+- Hinzugefügt: 0 (davon Eigennamen: 0) · Umgeschrieben (ä/ö/ü/ß → ae/oe/ue/ss): 463
+- Unsichere Fälle (drin gelassen): `rumkrebsen`, `rumkohlen`, `rumpesen`, `rumkabbeln` (umgangssprachlich), `rotgesichtig`, `rotdachig`, `rückbleibsel`, `rückbürge`, `rubinstein`-ähnliche Eigennamen wurden entfernt, `sachwörterbuch` – nach eigener Kenntnis, online nicht prüfbar
