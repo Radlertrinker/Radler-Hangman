@@ -136235,6 +136235,7 @@ rotholz
 rothose
 rotieren
 rotkabis
+rotkaeppchen
 rotkehlchen
 rotklee
 rotkohl
@@ -136250,6 +136251,7 @@ rotlichtbezirk
 rotlichtlampe
 rotlichtmilieu
 rotlichtszene
+rotmilan
 rotnasig
 rotor
 rotorblatt
@@ -136368,6 +136370,7 @@ rucksack
 rucksackschule
 ruckstuhl
 ruckweise
+rucola
 rudel
 rudelbildung
 rudeln
@@ -136607,6 +136610,7 @@ rueckvergueten
 rueckverlegung
 rueckwaertig
 rueckwaerts
+rueckwaertsgang
 rueckwand
 rueckwanderer
 rueckwandern
@@ -137594,6 +137598,7 @@ saftlos
 saftpflanze
 saftpresse
 saftreich
+saftschorle
 saftvoll
 saga
 sagas
@@ -138144,6 +138149,7 @@ sanddorn
 sanddüne
 sanddünen
 sande
+sandeimer
 sandelholz
 sandelholzöl
 sandeln
@@ -145066,6 +145072,7 @@ schwimmmeister
 schwimmnetz
 schwimmpanzer
 schwimmprüfung
+schwimmreifen
 schwimmring
 schwimmschein
 schwimmschule

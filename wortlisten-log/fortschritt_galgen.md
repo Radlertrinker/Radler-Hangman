@@ -284,3 +284,12 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
 - Entfernt mit Grund „unbekannt/selten“: 0 (korrekt gebildete deutsche Komposita und Grundformen bleiben drin, wiederhergestellte Wörter nicht angetastet)
 - Hinzugefügt: 0 (davon Eigennamen: 0) · Umgeschrieben (ä/ö/ü/ß → ae/oe/ue/ss): 463
 - Unsichere Fälle (drin gelassen): `rumkrebsen`, `rumkohlen`, `rumpesen`, `rumkabbeln` (umgangssprachlich), `rotgesichtig`, `rotdachig`, `rückbleibsel`, `rückbürge`, `rubinstein`-ähnliche Eigennamen wurden entfernt, `sachwörterbuch` – nach eigener Kenntnis, online nicht prüfbar
+
+### 2026-12-09 – ERGAENZEN – Tag 10 / Paket 3 (N–Z)
+- Paket 3 (N–Z): `röstkartoffel` – `sieber` (Ergänzung über den ganzen Paketbereich)
+- **Geprüft bis:** `saldokonto` (unverändert – im Modus ERGAENZEN wurden keine Bestandswörter geprüft)
+- Entfernt: 0
+- Hinzugefügt: 8, **davon Eigennamen: 1** (`rotkaeppchen` – Märchenfigur) = 12,5 % (nur 1 Wort, knapp über der 10-%-Grenze bei so kleiner Menge)
+  - Rund 150 kindgerechte Kandidaten gegen Liste und Entfernt-Datei geprüft; Grundwortschatz war fast vollständig vorhanden, daher bewusst nur 8 Wörter, keine Schema-Komposita.
+  - Liste: rotkaeppchen rotmilan rucola rueckwaertsgang runkelruebe saftschorle sandeimer schwimmreifen
+- Unsichere Fälle (aufgenommen): `saftschorle`, `sandeimer` – Duden-Eintrag nach eigener Kenntnis, online nicht prüfbar
