@@ -293,3 +293,11 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
   - Rund 150 kindgerechte Kandidaten gegen Liste und Entfernt-Datei geprüft; Grundwortschatz war fast vollständig vorhanden, daher bewusst nur 8 Wörter, keine Schema-Komposita.
   - Liste: rotkaeppchen rotmilan rucola rueckwaertsgang runkelruebe saftschorle sandeimer schwimmreifen
 - Unsichere Fälle (aufgenommen): `saftschorle`, `sandeimer` – Duden-Eintrag nach eigener Kenntnis, online nicht prüfbar
+
+### 2026-12-10 – BEREINIGEN – Tag 11 / Paket 4 (N–Z)
+- Paket 4 (N–Z): `siebert` – `suppenknödel`, geprüft in diesem Lauf: `siebert` – `sommerspielplan` (2.000 Wörter)
+- **Geprüft bis:** `sommerspielplan` (nächster BEREINIGEN-Lauf für Paket 4 N–Z setzt beim darauffolgenden Wort fort)
+- Entfernt: 1035 (238 gebeugte Formen, 505 erfundene Schema-Zusammensetzungen, 109 unbekannte Familien-/Vor-/kleine Ortsnamen, 104 Fremdwörter/englische Formen, 77 regelwidrig – Länge über 14, 2 unter 4 Buchstaben)
+- Entfernt mit Grund „unbekannt/selten“: 0
+- Hinzugefügt: 0 (davon Eigennamen: 0) · Umgeschrieben (ä/ö/ü/ß → ae/oe/ue/ss): 76
+- Unsichere Fälle (drin gelassen): `sinnflut`-ähnliche Varianten wurden entfernt; unsicher geblieben: `sielen`, `siele`, `söller`, `sinto`, `sinti`, `skywalker`, `sodom`, `sodann`, `silbergehalt`, `siegerland`, `sippschaft`, `sitzball`, `sofarücken` (umgeschrieben beibehalten)
