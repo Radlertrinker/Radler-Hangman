@@ -301,3 +301,11 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
 - Entfernt mit Grund „unbekannt/selten“: 0
 - Hinzugefügt: 0 (davon Eigennamen: 0) · Umgeschrieben (ä/ö/ü/ß → ae/oe/ue/ss): 76
 - Unsichere Fälle (drin gelassen): `sinnflut`-ähnliche Varianten wurden entfernt; unsicher geblieben: `sielen`, `siele`, `söller`, `sinto`, `sinti`, `skywalker`, `sodom`, `sodann`, `silbergehalt`, `siegerland`, `sippschaft`, `sitzball`, `sofarücken` (umgeschrieben beibehalten)
+
+### 2026-12-10 – ERGAENZEN – Tag 11 / Paket 4 (N–Z)
+- Paket 4 (N–Z): `siebert` – `suppenknödel` (Ergänzung über den ganzen Paketbereich)
+- **Geprüft bis:** `sommerspielplan` (unverändert – im Modus ERGAENZEN wurden keine Bestandswörter geprüft; nächster BEREINIGEN-Lauf für Paket 4 N–Z setzt beim darauffolgenden Wort fort)
+- Hinzugefügt: 12 (davon Eigennamen: 1 – `suedafrika`) · Entfernt: 0
+  - Rund 200 kindgerechte Kandidaten gegen Liste und Entfernt-Datei geprüft; Grundwortschatz größtenteils vorhanden, keine Schema-Komposita.
+  - Liste: siebenschlaefer sonnencreme spuelmaschine strassenbahn strassenschild strauss suedafrika suedfrucht suedpol suesskartoffel suessigkeit suppengruen
+- Unsichere Fälle: keine (alle Duden-Wörter nach eigener Kenntnis)
