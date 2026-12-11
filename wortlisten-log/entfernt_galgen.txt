@@ -8661,3 +8661,485 @@ sommerspaß	erfundene Schema-Zusammensetzung	2026-12-10
 sommerspiel	erfundene Schema-Zusammensetzung	2026-12-10
 sommerspielen	erfundene Schema-Zusammensetzung	2026-12-10
 sommerspielplan	erfundene Schema-Zusammensetzung	2026-12-10
+suppenschüssel	regelwidrig (Länge 15)	2026-12-11
+supper	Fremdwort/englisch	2026-12-11
+supply	Fremdwort/englisch	2026-12-11
+support	Fremdwort/englisch	2026-12-11
+supporter	Fremdwort/englisch	2026-12-11
+supreme	Fremdwort/englisch	2026-12-11
+sur	regelwidrig (Länge 3)	2026-12-11
+sure	Fremdwort/englisch	2026-12-11
+surf	Fremdwort/englisch	2026-12-11
+surft	gebeugte Form	2026-12-11
+surre	gebeugte Form	2026-12-11
+surreale	gebeugte Form	2026-12-11
+surrealen	gebeugte Form	2026-12-11
+surrealistische	gebeugte Form	2026-12-11
+surrey	Fremdwort/englisch	2026-12-11
+sursee	unbekannt (Familien-/Kleinortsname)	2026-12-11
+survey	Fremdwort/englisch	2026-12-11
+survival	Fremdwort/englisch	2026-12-11
+survivor	Fremdwort/englisch	2026-12-11
+sus	regelwidrig (Länge 3)	2026-12-11
+susa	unbekannt (Familien-/Kleinortsname)	2026-12-11
+susem	unbekannt (Familien-/Kleinortsname)	2026-12-11
+susen	unbekannt (Familien-/Kleinortsname)	2026-12-11
+suser	unbekannt (Familien-/Kleinortsname)	2026-12-11
+suses	unbekannt (Familien-/Kleinortsname)	2026-12-11
+suspendiert	gebeugte Form	2026-12-11
+suspendierte	gebeugte Form	2026-12-11
+suspendierten	gebeugte Form	2026-12-11
+süßholzraspler	regelwidrig (Länge 16)	2026-12-11
+süßigkeit	Duplikat (umgeschrieben bereits vorhanden)	2026-12-11
+süßkartoffel	Duplikat (umgeschrieben bereits vorhanden)	2026-12-11
+süssmuth	unbekannt (Familien-/Kleinortsname)	2026-12-11
+süßrahmbutter	regelwidrig (Länge 15)	2026-12-11
+süßwarenfabrik	regelwidrig (Länge 16)	2026-12-11
+süßwarenstand	regelwidrig (Länge 15)	2026-12-11
+süßwasserfisch	regelwidrig (Länge 16)	2026-12-11
+süßwasserkrabbe	regelwidrig (Länge 17)	2026-12-11
+süßwassermatrose	regelwidrig (Länge 18)	2026-12-11
+süßwasserpolyp	regelwidrig (Länge 16)	2026-12-11
+süßwasserschwamm	regelwidrig (Länge 18)	2026-12-11
+suter	unbekannt (Familien-/Kleinortsname)	2026-12-11
+sutter	unbekannt (Familien-/Kleinortsname)	2026-12-11
+suu	regelwidrig (Länge 3)	2026-12-11
+suworow	unbekannt (Familien-/Kleinortsname)	2026-12-11
+suzuka	unbekannt (Familien-/Kleinortsname)	2026-12-11
+svenska	Fremdwort/englisch	2026-12-11
+svensson	unbekannt (Familien-/Kleinortsname)	2026-12-11
+sverrisson	unbekannt (Familien-/Kleinortsname)	2026-12-11
+svetislav	unbekannt (Familien-/Kleinortsname)	2026-12-11
+swag	Fremdwort/englisch	2026-12-11
+swags	Fremdwort/englisch	2026-12-11
+swan	Fremdwort/englisch	2026-12-11
+swansea	Fremdwort/englisch	2026-12-11
+swanson	Fremdwort/englisch	2026-12-11
+swap	Fremdwort/englisch	2026-12-11
+sweet	Fremdwort/englisch	2026-12-11
+sweete	Fremdwort/englisch	2026-12-11
+sweetem	Fremdwort/englisch	2026-12-11
+sweeten	Fremdwort/englisch	2026-12-11
+sweeter	Fremdwort/englisch	2026-12-11
+sweetere	Fremdwort/englisch	2026-12-11
+sweeterem	Fremdwort/englisch	2026-12-11
+sweeteren	Fremdwort/englisch	2026-12-11
+sweeterer	Fremdwort/englisch	2026-12-11
+sweeteres	Fremdwort/englisch	2026-12-11
+sweetes	Fremdwort/englisch	2026-12-11
+sweeteste	Fremdwort/englisch	2026-12-11
+sweetestem	Fremdwort/englisch	2026-12-11
+sweetesten	Fremdwort/englisch	2026-12-11
+sweetester	Fremdwort/englisch	2026-12-11
+sweetestes	Fremdwort/englisch	2026-12-11
+swetlana	unbekannt (Familien-/Kleinortsname)	2026-12-11
+swipe	Fremdwort/englisch	2026-12-11
+swipend	Fremdwort/englisch	2026-12-11
+swipende	Fremdwort/englisch	2026-12-11
+swipendem	Fremdwort/englisch	2026-12-11
+swipenden	Fremdwort/englisch	2026-12-11
+swipender	Fremdwort/englisch	2026-12-11
+swipendes	Fremdwort/englisch	2026-12-11
+swipst	Fremdwort/englisch	2026-12-11
+swipt	Fremdwort/englisch	2026-12-11
+swipte	Fremdwort/englisch	2026-12-11
+swipten	Fremdwort/englisch	2026-12-11
+swiptest	Fremdwort/englisch	2026-12-11
+swiptet	Fremdwort/englisch	2026-12-11
+switch	Fremdwort/englisch	2026-12-11
+switches	Fremdwort/englisch	2026-12-11
+swoboda	unbekannt (Familien-/Kleinortsname)	2026-12-11
+sword	Fremdwort/englisch	2026-12-11
+sydow	unbekannt (Familien-/Kleinortsname)	2026-12-11
+symantec	Fremdwort/englisch	2026-12-11
+symbolcharakter	regelwidrig (Länge 15)	2026-12-11
+symbole	gebeugte Form	2026-12-11
+symbolen	gebeugte Form	2026-12-11
+symbolhaftigkeit	regelwidrig (Länge 16)	2026-12-11
+symbolische	gebeugte Form	2026-12-11
+symbolischen	gebeugte Form	2026-12-11
+symbolischer	gebeugte Form	2026-12-11
+symbolisiert	gebeugte Form	2026-12-11
+symbolisierte	gebeugte Form	2026-12-11
+symbolisierten	gebeugte Form	2026-12-11
+symbolträchtig	regelwidrig (Länge 15)	2026-12-11
+symmetrische	gebeugte Form	2026-12-11
+symmetrischen	gebeugte Form	2026-12-11
+sympathiegefühl	regelwidrig (Länge 16)	2026-12-11
+sympathien	gebeugte Form	2026-12-11
+sympathiestreik	regelwidrig (Länge 15)	2026-12-11
+sympathieträger	regelwidrig (Länge 16)	2026-12-11
+sympathiewerbung	regelwidrig (Länge 16)	2026-12-11
+sympathische	gebeugte Form	2026-12-11
+sympathischen	gebeugte Form	2026-12-11
+sympathischer	gebeugte Form	2026-12-11
+sympathisiert	gebeugte Form	2026-12-11
+sympathisierte	gebeugte Form	2026-12-11
+symphonic	Fremdwort/englisch	2026-12-11
+symphoniekonzert	regelwidrig (Länge 16)	2026-12-11
+symphony	Fremdwort/englisch	2026-12-11
+symptome	gebeugte Form	2026-12-11
+symptomen	gebeugte Form	2026-12-11
+synagogen	gebeugte Form	2026-12-11
+synapsen	gebeugte Form	2026-12-11
+synchrone	gebeugte Form	2026-12-11
+synchronen	gebeugte Form	2026-12-11
+synchronfassung	regelwidrig (Länge 15)	2026-12-11
+synchrongetriebe	regelwidrig (Länge 16)	2026-12-11
+synchronisation	regelwidrig (Länge 15)	2026-12-11
+synchronisiere	gebeugte Form	2026-12-11
+synchronisieren	regelwidrig (Länge 15)	2026-12-11
+synchronisierend	regelwidrig (Länge 16)	2026-12-11
+synchronisierst	regelwidrig (Länge 15)	2026-12-11
+synchronisierte	regelwidrig (Länge 15)	2026-12-11
+synchronisiertem	regelwidrig (Länge 16)	2026-12-11
+synchronisierten	regelwidrig (Länge 16)	2026-12-11
+synchronisierter	regelwidrig (Länge 16)	2026-12-11
+synchronisiertes	regelwidrig (Länge 16)	2026-12-11
+synchronisiertet	regelwidrig (Länge 16)	2026-12-11
+synchronisierung	regelwidrig (Länge 16)	2026-12-11
+synchronistisch	regelwidrig (Länge 15)	2026-12-11
+synchronsprecher	regelwidrig (Länge 16)	2026-12-11
+synchronspringen	regelwidrig (Länge 16)	2026-12-11
+syndicate	Fremdwort/englisch	2026-12-11
+syndikatsvertrag	regelwidrig (Länge 16)	2026-12-11
+synergieeffekte	regelwidrig (Länge 15)	2026-12-11
+synergien	gebeugte Form	2026-12-11
+syngenta	unbekannt (Familien-/Kleinortsname)	2026-12-11
+synkopiert	gebeugte Form	2026-12-11
+synodalbeschluss	regelwidrig (Länge 16)	2026-12-11
+synodale	gebeugte Form	2026-12-11
+synoden	gebeugte Form	2026-12-11
+syntaktische	gebeugte Form	2026-12-11
+syntaktischen	gebeugte Form	2026-12-11
+synthesen	gebeugte Form	2026-12-11
+syntheseprodukt	regelwidrig (Länge 15)	2026-12-11
+synthetics	Fremdwort/englisch	2026-12-11
+synthetische	gebeugte Form	2026-12-11
+synthetischen	gebeugte Form	2026-12-11
+synthetischer	gebeugte Form	2026-12-11
+synthetisiert	gebeugte Form	2026-12-11
+syriens	gebeugte Form	2026-12-11
+syringenstrauch	regelwidrig (Länge 15)	2026-12-11
+syrische	gebeugte Form	2026-12-11
+syrischen	gebeugte Form	2026-12-11
+systemänderung	regelwidrig (Länge 15)	2026-12-11
+systematische	gebeugte Form	2026-12-11
+systematischen	gebeugte Form	2026-12-11
+systematischer	gebeugte Form	2026-12-11
+systematisches	gebeugte Form	2026-12-11
+systematisieren	regelwidrig (Länge 15)	2026-12-11
+systematisierung	regelwidrig (Länge 16)	2026-12-11
+systemcharakter	regelwidrig (Länge 15)	2026-12-11
+systeme	gebeugte Form	2026-12-11
+systemen	gebeugte Form	2026-12-11
+systemintegrator	regelwidrig (Länge 16)	2026-12-11
+systemische	gebeugte Form	2026-12-11
+systemischen	gebeugte Form	2026-12-11
+systemlieferant	regelwidrig (Länge 15)	2026-12-11
+systemlosigkeit	regelwidrig (Länge 15)	2026-12-11
+systemsicherheit	regelwidrig (Länge 16)	2026-12-11
+systemspezifisch	regelwidrig (Länge 16)	2026-12-11
+systemsteuerung	regelwidrig (Länge 15)	2026-12-11
+systemumstellung	regelwidrig (Länge 16)	2026-12-11
+szabo	unbekannt (Familien-/Kleinortsname)	2026-12-11
+szenarien	gebeugte Form	2026-12-11
+szenarios	gebeugte Form	2026-12-11
+szenen	gebeugte Form	2026-12-11
+szymanski	unbekannt (Familien-/Kleinortsname)	2026-12-11
+tabakunternehmen	regelwidrig (Länge 16)	2026-12-11
+tabakwerbeverbot	regelwidrig (Länge 16)	2026-12-11
+tabellarisieren	regelwidrig (Länge 15)	2026-12-11
+tabellen	gebeugte Form	2026-12-11
+tabellenbereich	regelwidrig (Länge 15)	2026-12-11
+tabellendrittel	regelwidrig (Länge 15)	2026-12-11
+tabellendritten	gebeugte Form	2026-12-11
+tabellendritter	gebeugte Form	2026-12-11
+tabellenförmig	regelwidrig (Länge 15)	2026-12-11
+tabellenführer	regelwidrig (Länge 15)	2026-12-11
+tabellenführers	gebeugte Form	2026-12-11
+tabellenführung	regelwidrig (Länge 16)	2026-12-11
+tabellenhälfte	regelwidrig (Länge 15)	2026-12-11
+tabellenletzten	gebeugte Form	2026-12-11
+tabellenletzter	gebeugte Form	2026-12-11
+tabellennachbar	regelwidrig (Länge 15)	2026-12-11
+tabellennachbarn	regelwidrig (Länge 16)	2026-12-11
+tabellenposition	regelwidrig (Länge 16)	2026-12-11
+tabellenvierten	gebeugte Form	2026-12-11
+tabellenzweiten	gebeugte Form	2026-12-11
+tabellenzweiter	gebeugte Form	2026-12-11
+tablets	gebeugte Form	2026-12-11
+tabletten	gebeugte Form	2026-12-11
+tablettensüchtig	regelwidrig (Länge 17)	2026-12-11
+tabori	unbekannt (Familien-/Kleinortsname)	2026-12-11
+tachau	unbekannt (Familien-/Kleinortsname)	2026-12-11
+tachometernadel	regelwidrig (Länge 15)	2026-12-11
+tackling	Fremdwort/englisch	2026-12-11
+tactical	Fremdwort/englisch	2026-12-11
+tadellosen	gebeugte Form	2026-12-11
+tadeusz	unbekannt (Familien-/Kleinortsname)	2026-12-11
+tadic	unbekannt (Familien-/Kleinortsname)	2026-12-11
+tafelschokolade	regelwidrig (Länge 15)	2026-12-11
+tag	regelwidrig (Länge 3)	2026-12-11
+tage	gebeugte Form	2026-12-11
+tagebucheintrag	regelwidrig (Länge 15)	2026-12-11
+tagebücher	gebeugte Form	2026-12-11
+tagebüchern	gebeugte Form	2026-12-11
+tagelöhnerarbeit	regelwidrig (Länge 17)	2026-12-11
+tagend	gebeugte Form	2026-12-11
+tagende	gebeugte Form	2026-12-11
+tagenden	gebeugte Form	2026-12-11
+tages	gebeugte Form	2026-12-11
+tagesaktualität	regelwidrig (Länge 16)	2026-12-11
+tagesaufenthalt	regelwidrig (Länge 15)	2026-12-11
+tagesausflügler	regelwidrig (Länge 16)	2026-12-11
+tagesbegebenheit	regelwidrig (Länge 16)	2026-12-11
+tageseinrichtung	regelwidrig (Länge 16)	2026-12-11
+tageseinteilung	regelwidrig (Länge 15)	2026-12-11
+tageserscheinung	regelwidrig (Länge 16)	2026-12-11
+tagesheimstätte	regelwidrig (Länge 16)	2026-12-11
+tageshöchstnote	regelwidrig (Länge 16)	2026-12-11
+tageshöchstwert	regelwidrig (Länge 16)	2026-12-11
+tagesmittelwert	regelwidrig (Länge 15)	2026-12-11
+tagespflegebörse	regelwidrig (Länge 17)	2026-12-11
+tagespflegeplatz	regelwidrig (Länge 16)	2026-12-11
+tagesproduktion	regelwidrig (Länge 15)	2026-12-11
+tagesreichweite	regelwidrig (Länge 15)	2026-12-11
+tagessätze	gebeugte Form	2026-12-11
+tagessätzen	gebeugte Form	2026-12-11
+tagestemperatur	regelwidrig (Länge 15)	2026-12-11
+tagesthemen	gebeugte Form	2026-12-11
+tagestouristen	gebeugte Form	2026-12-11
+tagesverfassung	regelwidrig (Länge 15)	2026-12-11
+tagesverpflegung	regelwidrig (Länge 16)	2026-12-11
+tageszeiten	gebeugte Form	2026-12-11
+tagge	gebeugte Form	2026-12-11
+taggen	gebeugte Form	2026-12-11
+taggend	gebeugte Form	2026-12-11
+taggende	gebeugte Form	2026-12-11
+taggendem	gebeugte Form	2026-12-11
+taggenden	gebeugte Form	2026-12-11
+taggender	gebeugte Form	2026-12-11
+taggendes	gebeugte Form	2026-12-11
+taggst	gebeugte Form	2026-12-11
+taggt	gebeugte Form	2026-12-11
+taggte	gebeugte Form	2026-12-11
+taggten	gebeugte Form	2026-12-11
+taggtest	gebeugte Form	2026-12-11
+taggtet	gebeugte Form	2026-12-11
+tägliche	gebeugte Form	2026-12-11
+täglichen	gebeugte Form	2026-12-11
+täglicher	gebeugte Form	2026-12-11
+tägliches	gebeugte Form	2026-12-11
+tagte	gebeugte Form	2026-12-11
+tagten	gebeugte Form	2026-12-11
+tagungen	gebeugte Form	2026-12-11
+tagungsgebäude	regelwidrig (Länge 15)	2026-12-11
+tagungspräsident	regelwidrig (Länge 17)	2026-12-11
+tagungsprogramm	regelwidrig (Länge 15)	2026-12-11
+tail	Fremdwort/englisch	2026-12-11
+taiwaner	gebeugte Form	2026-12-11
+taiwanesische	gebeugte Form	2026-12-11
+taiwanesischen	gebeugte Form	2026-12-11
+taiwanischen	gebeugte Form	2026-12-11
+taiwans	gebeugte Form	2026-12-11
+tak	regelwidrig (Länge 3)	2026-12-11
+takahashi	unbekannt (Familien-/Kleinortsname)	2026-12-11
+take	Fremdwort/englisch	2026-12-11
+takes	Fremdwort/englisch	2026-12-11
+täks	Tippfehler/Nichtwort	2026-12-11
+taktverdichtung	regelwidrig (Länge 15)	2026-12-11
+tal	regelwidrig (Länge 3)	2026-12-11
+talabani	unbekannt (Familien-/Kleinortsname)	2026-12-11
+talabanus	unbekannt (Familien-/Kleinortsname)	2026-12-11
+talbot	unbekannt (Familien-/Kleinortsname)	2026-12-11
+tale	Tippfehler/Nichtwort	2026-12-11
+talente	gebeugte Form	2026-12-11
+talenten	gebeugte Form	2026-12-11
+talentförderung	regelwidrig (Länge 16)	2026-12-11
+talentierte	gebeugte Form	2026-12-11
+talentierten	gebeugte Form	2026-12-11
+talentierter	gebeugte Form	2026-12-11
+talentlosigkeit	regelwidrig (Länge 15)	2026-12-11
+talents	gebeugte Form	2026-12-11
+talentwettbewerb	regelwidrig (Länge 16)	2026-12-11
+täler	gebeugte Form	2026-12-11
+talern	gebeugte Form	2026-12-11
+tälern	gebeugte Form	2026-12-11
+talking	Fremdwort/englisch	2026-12-11
+talkline	Fremdwort/englisch	2026-12-11
+tall	Fremdwort/englisch	2026-12-11
+tallage	Tippfehler/Nichtwort	2026-12-11
+tallehne	unbekannt (Familien-/Kleinortsname)	2026-12-11
+tals	gebeugte Form	2026-12-11
+tambourenverein	regelwidrig (Länge 15)	2026-12-11
+tamilen	gebeugte Form	2026-12-11
+tamsweg	unbekannt (Familien-/Kleinortsname)	2026-12-11
+tan	regelwidrig (Länge 3)	2026-12-11
+tanaka	unbekannt (Familien-/Kleinortsname)	2026-12-11
+tändelschürze	regelwidrig (Länge 15)	2026-12-11
+tandler	unbekannt (Familien-/Kleinortsname)	2026-12-11
+tangiert	gebeugte Form	2026-12-11
+tankmotorschiff	regelwidrig (Länge 15)	2026-12-11
+tanks	gebeugte Form	2026-12-11
+tankstellenkette	regelwidrig (Länge 16)	2026-12-11
+tankstellennetz	regelwidrig (Länge 15)	2026-12-11
+tankstellenshop	regelwidrig (Länge 15)	2026-12-11
+tannen	gebeugte Form	2026-12-11
+tannhaus	unbekannt (Familien-/Kleinortsname)	2026-12-11
+tanten	gebeugte Form	2026-12-11
+tantiemen	gebeugte Form	2026-12-11
+tantrischen	gebeugte Form	2026-12-11
+tanzaufführung	regelwidrig (Länge 15)	2026-12-11
+tanzbegeisterte	gebeugte Form	2026-12-11
+tänze	gebeugte Form	2026-12-11
+tänzen	gebeugte Form	2026-12-11
+tanzende	gebeugte Form	2026-12-11
+tanzenden	gebeugte Form	2026-12-11
+tanzer	Tippfehler/Nichtwort	2026-12-11
+tänzerinnen	gebeugte Form	2026-12-11
+tänzerischen	gebeugte Form	2026-12-11
+tänzern	gebeugte Form	2026-12-11
+tanzes	gebeugte Form	2026-12-11
+tanzfreudigkeit	regelwidrig (Länge 15)	2026-12-11
+tanzgaststätte	regelwidrig (Länge 15)	2026-12-11
+tanzperformance	regelwidrig (Länge 15)	2026-12-11
+tanzsportverband	regelwidrig (Länge 16)	2026-12-11
+tanzsportverein	regelwidrig (Länge 15)	2026-12-11
+tanzstundenherr	regelwidrig (Länge 15)	2026-12-11
+tanzstundenzeit	regelwidrig (Länge 15)	2026-12-11
+tanzt	gebeugte Form	2026-12-11
+tanzte	gebeugte Form	2026-12-11
+tanzten	gebeugte Form	2026-12-11
+tanztheaterstück	regelwidrig (Länge 17)	2026-12-11
+tanzvorführung	regelwidrig (Länge 15)	2026-12-11
+tao	regelwidrig (Länge 3)	2026-12-11
+tapeten	gebeugte Form	2026-12-11
+tapezieren	gebeugte Form	2026-12-11
+tapeziert	gebeugte Form	2026-12-11
+tapfe	Tippfehler/Nichtwort	2026-12-11
+tapfere	gebeugte Form	2026-12-11
+tapferen	gebeugte Form	2026-12-11
+tappert	gebeugte Form	2026-12-11
+tappt	gebeugte Form	2026-12-11
+tar	regelwidrig (Länge 3)	2026-12-11
+tarabas	unbekannt (Familien-/Kleinortsname)	2026-12-11
+tarantino	unbekannt (Familien-/Kleinortsname)	2026-12-11
+tarent	Tippfehler/Nichtwort	2026-12-11
+target	Fremdwort/englisch	2026-12-11
+tarifabschluß	Altschreibung	2026-12-11
+tarifabschlüsse	regelwidrig (Länge 16)	2026-12-11
+tarifbestimmung	regelwidrig (Länge 15)	2026-12-11
+tarife	gebeugte Form	2026-12-11
+tarifen	gebeugte Form	2026-12-11
+tariferhöhungen	regelwidrig (Länge 16)	2026-12-11
+tarifermäßigung	regelwidrig (Länge 17)	2026-12-11
+tarifgespräche	regelwidrig (Länge 15)	2026-12-11
+tarifgestaltung	regelwidrig (Länge 15)	2026-12-11
+tarifkommission	regelwidrig (Länge 15)	2026-12-11
+tarifkompromiss	regelwidrig (Länge 15)	2026-12-11
+tarifkündigung	regelwidrig (Länge 15)	2026-12-11
+tariflandschaft	regelwidrig (Länge 15)	2026-12-11
+tarifliche	gebeugte Form	2026-12-11
+tariflichen	gebeugte Form	2026-12-11
+tariflöhne	gebeugte Form	2026-12-11
+tarifparteien	gebeugte Form	2026-12-11
+tarifrunden	gebeugte Form	2026-12-11
+tarifsteigerung	regelwidrig (Länge 15)	2026-12-11
+tarifverhandlung	regelwidrig (Länge 16)	2026-12-11
+tarifverträge	gebeugte Form	2026-12-11
+tarifverträgen	gebeugte Form	2026-12-11
+tarifvertrages	gebeugte Form	2026-12-11
+tarifvertraglich	gebeugte Form	2026-12-11
+tarik	unbekannt (Familien-/Kleinortsname)	2026-12-11
+tarnat	Tippfehler/Nichtwort	2026-12-11
+tarnbezeichnung	regelwidrig (Länge 15)	2026-12-11
+tarnkappenbomber	regelwidrig (Länge 16)	2026-12-11
+tarnorganisation	regelwidrig (Länge 16)	2026-12-11
+tarnungsmanöver	regelwidrig (Länge 16)	2026-12-11
+taschen	gebeugte Form	2026-12-11
+taschenapotheke	regelwidrig (Länge 15)	2026-12-11
+taschenbücher	gebeugte Form	2026-12-11
+taschenbuchreihe	regelwidrig (Länge 16)	2026-12-11
+taschenbuchroman	regelwidrig (Länge 16)	2026-12-11
+taschencomputer	regelwidrig (Länge 15)	2026-12-11
+taschendiebstahl	regelwidrig (Länge 16)	2026-12-11
+taschenfahrplan	regelwidrig (Länge 15)	2026-12-11
+taschenfeuerzeug	regelwidrig (Länge 16)	2026-12-11
+taschenkalender	regelwidrig (Länge 15)	2026-12-11
+taschenkontrolle	regelwidrig (Länge 16)	2026-12-11
+taschenlampen	gebeugte Form	2026-12-11
+taschenspielerei	regelwidrig (Länge 16)	2026-12-11
+täschnermeister	regelwidrig (Länge 16)	2026-12-11
+tasks	Fremdwort/englisch	2026-12-11
+tassen	gebeugte Form	2026-12-11
+tasteninstrument	regelwidrig (Länge 16)	2026-12-11
+tastet	gebeugte Form	2026-12-11
+tastkörperchen	regelwidrig (Länge 15)	2026-12-11
+tat	regelwidrig (Länge 3)	2026-12-11
+tatabend	unbekannt (Familien-/Kleinortsname)	2026-12-11
+tatbestände	gebeugte Form	2026-12-11
+tate	gebeugte Form	2026-12-11
+täte	gebeugte Form	2026-12-11
+taten	gebeugte Form	2026-12-11
+täten	gebeugte Form	2026-12-11
+täter	gebeugte Form	2026-12-11
+tätern	gebeugte Form	2026-12-11
+täters	gebeugte Form	2026-12-11
+tätige	gebeugte Form	2026-12-11
+tätiger	gebeugte Form	2026-12-11
+tätigkeitsdrang	regelwidrig (Länge 16)	2026-12-11
+tätigkeitsfeld	regelwidrig (Länge 15)	2026-12-11
+tätigkeitsgebiet	regelwidrig (Länge 17)	2026-12-11
+tätigkeitstrieb	regelwidrig (Länge 16)	2026-12-11
+tätigkeitswort	regelwidrig (Länge 15)	2026-12-11
+tätlichen	gebeugte Form	2026-12-11
+tatorte	gebeugte Form	2026-12-11
+tatorten	gebeugte Form	2026-12-11
+tatortes	gebeugte Form	2026-12-11
+tatorts	gebeugte Form	2026-12-11
+tätowiert	gebeugte Form	2026-12-11
+tätowierungen	gebeugte Form	2026-12-11
+tatsachen	gebeugte Form	2026-12-11
+tatsachenbericht	regelwidrig (Länge 16)	2026-12-11
+tatsachengetreu	regelwidrig (Länge 15)	2026-12-11
+tatsächliche	gebeugte Form	2026-12-11
+tatsächlichen	gebeugte Form	2026-12-11
+tatsächlicher	gebeugte Form	2026-12-11
+tattoos	gebeugte Form	2026-12-11
+tatverdächtige	regelwidrig (Länge 15)	2026-12-11
+tatverdächtigen	gebeugte Form	2026-12-11
+tatverdächtiger	gebeugte Form	2026-12-11
+tatzusammenhang	regelwidrig (Länge 15)	2026-12-11
+tau	regelwidrig (Länge 3)	2026-12-11
+tauben	gebeugte Form	2026-12-11
+taubeneinfalt	Tippfehler/Nichtwort	2026-12-11
+taubheitsgefühl	regelwidrig (Länge 16)	2026-12-11
+taubmann	unbekannt (Familien-/Kleinortsname)	2026-12-11
+tauchausrüstung	regelwidrig (Länge 16)	2026-12-11
+tauchern	gebeugte Form	2026-12-11
+taucherrüstung	regelwidrig (Länge 15)	2026-12-11
+taucht	gebeugte Form	2026-12-11
+tauchte	gebeugte Form	2026-12-11
+tauchten	gebeugte Form	2026-12-11
+tauernkraftwerk	regelwidrig (Länge 15)	2026-12-11
+taufgesellschaft	regelwidrig (Länge 16)	2026-12-11
+taufgottesdienst	regelwidrig (Länge 16)	2026-12-11
+taufte	gebeugte Form	2026-12-11
+tauften	gebeugte Form	2026-12-11
+tauge	gebeugte Form	2026-12-11
+taugt	gebeugte Form	2026-12-11
+tauschgeschäft	regelwidrig (Länge 15)	2026-12-11
+tauscht	gebeugte Form	2026-12-11
+täuscht	gebeugte Form	2026-12-11
+tauschte	gebeugte Form	2026-12-11
+täuschte	gebeugte Form	2026-12-11
+tauschten	gebeugte Form	2026-12-11
+täuschungen	gebeugte Form	2026-12-11
+tauschverhältnis	regelwidrig (Länge 17)	2026-12-11
+tausenden	gebeugte Form	2026-12-11
+tausendfüßler	regelwidrig (Länge 15)	2026-12-11
+tausendjahrfeier	regelwidrig (Länge 16)	2026-12-11
+tausendkünstler	regelwidrig (Länge 16)	2026-12-11
+tausendprozentig	regelwidrig (Länge 16)	2026-12-11
+tausendschönchen	regelwidrig (Länge 17)	2026-12-11

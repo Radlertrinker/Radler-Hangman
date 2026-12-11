@@ -312,3 +312,11 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
 
 ### 2026-12-11 – Wiederherstellung (manuell, auf Wunsch des Nutzers)
 - `skigruppe` wiederhergestellt (am 2026-12-10 als Schema-Zusammensetzung entfernt, korrekt gebildetes Wort); aus der Entfernt-Datei gestrichen.
+
+### 2026-12-11 – BEREINIGEN – Tag 12 / Paket 5 (N–Z)
+- Paket 5 (N–Z): `suppenkraut` – `unterzubringen`, geprüft in diesem Lauf: `suppenkraut` – `tausendundein` (2.000 Wörter, erster Lauf für dieses Paket)
+- **Geprüft bis:** `tausendundein` (nächster BEREINIGEN-Lauf für Paket 5 N–Z setzt beim darauffolgenden Wort fort)
+- Entfernt: 482 (198 gebeugte Formen, 170 regelwidrig – Länge über 14 bzw. unter 4, 65 Fremdwörter/englische Formen, 8 Tippfehler/Nichtwörter, 2 Duplikate, 1 Altschreibung)
+- Entfernt mit Grund „unbekannt“: 38 (nur unbekannte Familien-/Kleinortsnamen, z. B. `svensson`, `szabo`, `tanaka`; = 1,9 % der geprüften Wörter); Schema-Zusammensetzung: 0
+- Hinzugefügt: 0 (davon Eigennamen: 0) · Umgeschrieben (ä/ö/ü/ß → ae/oe/ue/ss): 170
+- Unsichere Fälle (drin gelassen): `suppig`, `süßhahn`, `tapern`, `tauer`, `tapergreis`, `susan`, `susi`, `tatversion`, `tabellensechst`, `tatverdächtige`
