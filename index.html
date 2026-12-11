@@ -161,6 +161,7 @@ summary::-webkit-details-marker{display:none}
 .spk{width:12px;height:12px;margin:-6px 0 0 -6px;background:var(--c,#ffc93c);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:spk .65s var(--out) forwards}
 @keyframes spk{0%{transform:translate(0,0) scale(.3) rotate(0)}45%{transform:translate(calc(var(--x)*.65),calc(var(--y)*.65 - 16px)) scale(1.1) rotate(90deg);opacity:1}100%{transform:translate(var(--x),calc(var(--y) + 14px)) scale(.2) rotate(180deg);opacity:0}}
 #cf{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60}
+.hostbar{position:fixed;left:12px;right:12px;top:calc(62px + env(safe-area-inset-top));z-index:36;max-width:496px;margin:0 auto;background:#fff3d6;color:#7a4b00;border-radius:16px;padding:10px 14px;font-weight:800;font-size:.92rem;text-align:center;box-shadow:0 6px 18px rgba(18,49,90,.18);animation:popIn .35s var(--sp)}
 .toast{position:fixed;left:50%;top:calc(70px + env(safe-area-inset-top));z-index:70;transform:translateX(-50%);background:var(--tx);color:#fff;padding:10px 16px;border-radius:14px;font-weight:800;animation:popIn .35s var(--sp)}
 @media (max-width:359px){#kb{grid-template-columns:repeat(6,1fr)}.rd{display:none}}
 @media (min-width:700px){main{padding-top:24px}.stage .masc{width:110px}}
@@ -250,13 +251,29 @@ const P={},G={};
 // ---------- Host ----------
 function newG(){Object.assign(G,{ph:'lobby',mode:'a',max:8,gv:'rand',served:[],word:'',gid:null,sh:{u:{},e:0,d:null},fin:[],res:null,ord:[]})}
 function startHost(r,n){room=r;peer=new Peer('hm-'+r);
- peer.on('open',()=>{host=true;mid='H';newG();for(const k in P)delete P[k];P.H={n:myName,w:0,a:myAv};bc()});
- peer.on('connection',c=>{c.on('data',d=>hd(c,d));c.on('close',()=>drop(c.peer))});
- peer.on('error',e=>{if(e.type=='unavailable-id'&&n<20)setTimeout(()=>{peer.destroy();startHost(n?r:rc(),n+1)},n?1500:0)})}
+ peer.on('open',()=>{const was=bh;host=true;bh=0;mid='H';lostAt=0;hostLeft=false;hbar(0);newG();for(const k in P)delete P[k];P.H={n:myName,w:0,a:myAv,k:CKEY};bc();if(was)toast('👑 Du leitest jetzt das Spiel')});
+ peer.on('connection',c=>{c.on('data',d=>hd(c,d));c.on('close',()=>{const p=P[c.peer];if(!p||p.c!==c)return;
+  // Verbindung abgerissen: Platz und Spielstand 3 min reservieren (App-Wechsel, Funkloch), dann erst entfernen
+  p.off=Date.now();clearTimeout(p.ot);const id=c.peer;p.ot=setTimeout(()=>{if(P[id]===p&&p.off)drop(id)},HOST_WAIT);bc()})});
+ peer.on('disconnected',()=>{setTimeout(()=>{try{if(!peer.destroyed&&peer.disconnected)peer.reconnect()}catch(e){}},1000)});   // nach App-Wechsel wieder anmelden
+ peer.on('error',e=>{if(e.type!='unavailable-id')return;
+  if(host){demote();return}                                  // jemand anderes leitet inzwischen das Spiel
+  if(n<(bh?100:20))setTimeout(()=>{peer.destroy();startHost(n?r:rc(),n+1)},n?1500:0);   // Nachfolger wartet bis zu 2,5 min, bis die alte Kennung frei ist
+  else if(bh){bh=0;join(r)}})}
+function demote(){host=false;bh=0;try{peer.destroy()}catch(e){}for(const k in P)delete P[k];lostAt=0;hostLeft=false;V=null;toast('Ein anderer Spieler leitet jetzt das Spiel – du spielst mit.');join(room)}
 const rc=()=>Math.random().toString(36).slice(2,6);
-function hd(c,d){if(d.t=='hi'){const n=String(d.n||'').trim().slice(0,14);
-  if(!n||Object.values(P).some(p=>p.n.toLowerCase()==n.toLowerCase())){c.send({t:'dup'});return}
-  P[c.peer]={n,c,w:G.ph!='lobby'?1:0,a:bierOk(String(d.a||''))};bc()}else act(c.peer,d)}
+function hd(c,d){if(d.t=='hi'){const n=String(d.n||'').trim().slice(0,14),k=typeof d.k=='string'?d.k.slice(0,20):'';
+  if(!n){c.send({t:'dup'});return}
+  const ex=Object.entries(P).find(([i,p])=>p.n.toLowerCase()==n.toLowerCase());
+  if(ex){const [oid,op]=ex;
+   // derselbe Spieler kommt zurück (App-Wechsel, Funkloch, Neuladen): Platz und Spielstand behalten
+   if(oid!='H'&&((k&&op.k===k)||oid==c.peer||!(op.c&&op.c.open))){
+    if(oid!=c.peer){P[c.peer]=op;delete P[oid];const sw=x=>x==oid?c.peer:x;G.ord=G.ord.map(sw);G.served=G.served.map(sw);G.fin=G.fin.map(sw);if(G.gid==oid)G.gid=c.peer;if(G.gv==oid)G.gv=c.peer}
+    op.c=c;op.k=k||op.k;op.off=0;clearTimeout(op.ot);op.a=bierOk(String(d.a||''));bc();return}
+   c.send({t:'dup'});return}
+  P[c.peer]={n,c,k,w:G.ph!='lobby'?1:0,a:bierOk(String(d.a||''))};bc()}
+ else if(d.t=='bye'){if(P[c.peer]&&P[c.peer].c===c)drop(c.peer,1)}
+ else act(c.peer,d)}
 function act(id,d){const p=P[id];if(!p)return;const H=id=='H';
  if(d.t=='cfg'&&H&&G.ph=='lobby'){G.mode=d.mode;G.max=Math.min(11,Math.max(6,d.max|0));G.gv=d.gv}
  else if(d.t=='go'&&H&&G.ph=='lobby')go();
@@ -279,25 +296,35 @@ function guess(id,d){const sh=G.mode!='c',g=sh?G.sh:P[id];if(g.d||(G.mode=='a'&&
  else if(d.t=='w'){const w=clean(String(d.w));if(!w)return;if(w==G.word)fin(id,g,'w');else{g.e++;if(g.e>=G.max)fin(id,g,'l')}}}
 function fin(id,g,r){g.d=r;if(G.mode!='c')end(r);else{G.fin.push(id);if(Object.values(P).every(p=>p.w||p.d))end()}}
 function end(r){G.ph='lobby';G.res={w:G.word,m:G.mode,r:G.mode=='c'?G.fin.filter(i=>P[i]).map(i=>[P[i].n,P[i].d]):r}}
-function drop(id,k){const p=P[id];if(!p)return;if(k&&p.c)p.c.close();delete P[id];
+function drop(id,k){const p=P[id];if(!p)return;if(k&&p.c){try{p.c.send({t:'kicked'})}catch(e){}const cc=p.c;setTimeout(()=>{try{cc.close()}catch(e){}},300)}delete P[id];
  if(G.mode=='a'&&id==G.gid&&G.ph!='lobby'){G.ph='lobby';G.res=null}
  else if(G.ph=='play'&&G.mode=='c'&&Object.values(P).every(q=>q.w||q.d))end();bc()}
 function view(id){const p=P[id],sh=G.mode!='c',g=sh?G.sh:p,lb=G.ph=='lobby'||G.ph=='word';
  return{t:'v',room,me:id,ph:G.ph,mode:G.mode,max:G.max,gv:G.gv,w:p.w,ord:G.ord,u:g.u||{},e:g.e||0,d:g.d||null,gid:G.gid,
   gn:G.gid&&P[G.gid]?P[G.gid].n:'',r:G.res,
-  ns:Object.entries(P).map(([i,q])=>({i,n:q.n,a:q.a||'',w:q.w,d:(G.mode=='c'&&q.d)?1:0})),
+  ns:Object.entries(P).map(([i,q])=>({i,n:q.n,a:q.a||'',off:q.off?1:0,w:q.w,d:(G.mode=='c'&&q.d)?1:0})),
   m:lb?'':[...G.word].map(c=>((g.u||{})[c]==1||id==G.gid)?c:'_').join(' ')}}
-function bc(){G.ord=G.ord.filter(i=>P[i]&&i!='H');Object.keys(P).forEach(i=>{if(i!='H'&&!G.ord.includes(i))G.ord.splice(Math.random()*(G.ord.length+1)|0,0,i)});
+function bc(){G.ord=G.ord.filter(i=>P[i]&&i!='H');Object.keys(P).forEach(i=>{if(i!='H'&&!G.ord.includes(i))G.ord.push(i)});   // Reihenfolge = wer am längsten dabei ist (für Host-Übergabe)
  Object.entries(P).forEach(([i,q])=>{try{q.c&&q.c.send(view(i))}catch(e){}});r(view('H'))}
 // ---------- Client ----------
-function join(rm){room=rm;peer=new Peer();peer.on('open',id=>{mid=id;con()});
- peer.on('error',e=>{if(!host){if(V||tries<2)lost();else{tries++;alert('Raum nicht gefunden');}}})}
-function con(){if(host)return;hc=peer.connect('hm-'+room,{reliable:true});
- hc.on('open',()=>{tries=0;hc.send({t:'hi',n:myName,a:myAv})});
- hc.on('data',d=>{if(d.t=='dup'){alert('Name schon vergeben');location.reload()}else r(d)});hc.on('close',lost)}
-function lost(){if(host||bh||++tries>30)return;
- if(V&&V.ord&&V.ord[0]==mid){bh=1;peer.destroy();setTimeout(()=>startHost(room,1),1500);return}
- setTimeout(()=>{if(!host&&(!hc||!hc.open)){try{con()}catch(e){}}},1500)}
+const HOST_WAIT=window.HM_HOST_WAIT||180000;   // so lange warten alle auf einen kurz abwesenden Moderator
+const CKEY=(()=>{try{let k=localStorage.getItem('hm_key');if(!k){k=Math.random().toString(36).slice(2,12);localStorage.setItem('hm_key',k)}return k}catch(e){return Math.random().toString(36).slice(2,12)}})();
+let lostAt=0,hostLeft=false,rt=null;
+function join(rm){room=rm;peer=new Peer();const pp=peer;peer.on('open',id=>{mid=id;con()});
+ peer.on('disconnected',()=>{setTimeout(()=>{try{if(pp===peer&&!pp.destroyed&&pp.disconnected)pp.reconnect()}catch(e){}},1000)});
+ peer.on('error',e=>{if(host||pp!==peer)return;if(V){lost();return}
+  if(++tries>3){alert('Raum nicht gefunden');location.href=location.pathname}else setTimeout(()=>{try{con()}catch(x){}},1500)})}
+function con(){if(host)return;const c=peer.connect('hm-'+room,{reliable:true});hc=c;
+ c.on('open',()=>{if(c!==hc)return;tries=0;lostAt=0;hostLeft=false;clearTimeout(rt);hbar(0);c.send({t:'hi',n:myName,a:myAv,k:CKEY})});
+ c.on('data',d=>{if(c!==hc)return;if(d.t=='dup'){alert('Name schon vergeben');location.reload()}else if(d.t=='kicked'){bh=1;hc=null;hbar(0);alert('Du wurdest vom Moderator entfernt.');location.href=location.pathname}else if(d.t=='bye'){hostLeft=true;try{c.close()}catch(e){}hc=null;lost()}else r(d)});
+ c.on('close',()=>{if(c===hc)lost()})}
+function lost(){if(host||bh)return;
+ if(!lostAt){lostAt=Date.now();hbar(hostLeft?'🔄 Der Moderator hat das Spiel verlassen – es wird übergeben …':'⏳ Der Moderator ist kurz weg (z. B. Link teilen). Wir warten auf ihn …')}
+ clearTimeout(rt);const waited=Date.now()-lostAt;
+ // Übergabe an den Spieler, der am längsten dabei ist – erst nach Wartezeit oder wenn der Moderator wirklich gegangen ist
+ if(V&&V.ord&&V.ord[0]==mid&&(hostLeft||waited>HOST_WAIT)){bh=1;hbar('👑 Du übernimmst das Spiel …');try{peer.destroy()}catch(e){}setTimeout(()=>startHost(room,1),1500);return}
+ if(waited>HOST_WAIT+180000){hbar(0);alert('Die Verbindung zum Spiel ist verloren gegangen.');location.reload();return}
+ rt=setTimeout(()=>{if(host||bh||(hc&&hc.open))return;try{if(peer.disconnected&&!peer.destroyed)peer.reconnect();con()}catch(e){}lost()},hostLeft?1500:3000)}
 const send=d=>host?act('H',d):hc&&hc.open&&hc.send(d);
 /* ---------- Radler-Dose (Seiten-Icon) und Bier-Etiketten (Spieler-Icons) ---------- */
 const CAN_SVG='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="cg" x1="0" x2="1"><stop offset="0" stop-color="#0b5e2f"/><stop offset=".45" stop-color="#14a04f"/><stop offset="1" stop-color="#0a5229"/></linearGradient><linearGradient id="cy" x1="0" x2="1"><stop offset="0" stop-color="#eaaa00"/><stop offset=".45" stop-color="#ffe14d"/><stop offset="1" stop-color="#e2a400"/></linearGradient><linearGradient id="cr" x1="0" x2="1"><stop offset="0" stop-color="#9aa4ad"/><stop offset=".5" stop-color="#eef2f5"/><stop offset="1" stop-color="#8d97a0"/></linearGradient></defs><rect x="17" y="9" width="30" height="47" rx="5" fill="url(#cg)"/><rect x="17" y="24" width="30" height="31" fill="url(#cy)"/><rect x="19" y="4" width="26" height="7" rx="3" fill="url(#cr)"/><rect x="19" y="54" width="26" height="6" rx="3" fill="url(#cr)"/><rect x="29" y="5.5" width="8" height="2.4" rx="1.2" fill="#6b757e"/><text x="32" y="20" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="7" fill="#ffd200">Gösser</text><text x="32" y="33" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="6" letter-spacing=".1" fill="#0b7a3b">RADLER</text><circle cx="32" cy="45.5" r="6.5" fill="#fff3a6" stroke="#0b7a3b" stroke-width="1.3"/><path d="M32 39.5v12M26 45.5h12M27.6 41.1l8.8 8.8M36.4 41.1l-8.8 8.8" stroke="#eaaa00" stroke-width="1"/><rect x="20" y="10" width="3" height="44" rx="1.5" fill="#fff" opacity=".25"/></svg>';
@@ -355,6 +382,9 @@ function confetti(){if(RM)return;const cv=$('cf'),x=cv.getContext('2d'),dpr=Math
  const ps=[];for(let i=0;i<140;i++){const s=i%2?1:-1;ps.push({x:s>0?-10:W+10,y:H*.55+Math.random()*H*.2,vx:s*(4+Math.random()*7),vy:-(9+Math.random()*9),g:.32,r:Math.random()*6,vr:(Math.random()-.5)*.3,w:6+Math.random()*6,h:8+Math.random()*8,c:COLS[i%COLS.length]})}
  const t0=performance.now();(function f(t){x.clearRect(0,0,W,H);for(const p of ps){p.vy+=p.g;p.vx*=.99;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;x.fillRect(-p.w/2,-p.h/2,p.w,p.h*Math.abs(Math.cos(p.r*2)));x.restore()}
   if(t-t0<2600)requestAnimationFrame(f);else{x.clearRect(0,0,W,H);cv.hidden=true}})(t0)}
+function hbar(t){let b=document.getElementById('hbar');if(!t){if(b)b.remove();return}if(!b){b=document.createElement('div');b.id='hbar';b.className='hostbar';b.setAttribute('role','status');document.body.appendChild(b)}b.textContent=t}
+addEventListener('pagehide',e=>{if(e.persisted)return;try{if(host)Object.values(P).forEach(q=>{try{q.c&&q.c.send({t:'bye'})}catch(x){}});else if(hc&&hc.open)hc.send({t:'bye'})}catch(x){}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden||!peer)return;try{if(peer.disconnected&&!peer.destroyed)peer.reconnect()}catch(e){}if(!host&&!bh&&V&&(!hc||!hc.open))lost()});
 function toast(t){const e=document.createElement('div');e.className='toast';e.textContent=t;document.body.appendChild(e);setTimeout(()=>e.remove(),1800)}
 const MS=document.getElementById('mascot').innerHTML;
 document.querySelectorAll('svg.masc').forEach(s=>s.innerHTML=MS);
@@ -477,7 +507,7 @@ function lobH(v,pv){const hs=host,lb=$('lbody');
    setH($('bLob'),'<button class="btn t full" id="swb" disabled onclick="sg()">Wort festlegen ✓</button>');$('swb').disabled=clean($('gw').value).length<2;bar('bLob')}
   else{setH(lb,'<div class="card">'+mascHTML('think',110)+'<h2>'+E(v.gn)+' denkt sich ein Wort aus …</h2><p class="mu">Gleich geht\'s los!</p></div>');bar('')}
   return}
- let h='<div class="card"><h3>Spieler · '+v.ns.length+'</h3><div class="pl">'+v.ns.map(n=>'<span class="chip'+(seen.has(n.i)?'':' pop')+'">'+avH(n.n,n.a)+'<b>'+E(n.n)+'</b>'+(n.w?' ⏳':'')+(n.i==v.me?' <small class="mu">(du)</small>':'')+(hs&&n.i!='H'?'<button class="kx" data-kick="'+E(n.i)+'" aria-label="'+E(n.n)+' entfernen"><span>✕</span></button>':'')+'</span>').join('')+'</div>'+(v.w?'<p class="mu sm">⏳ Warteliste – du steigst in der nächsten Runde ein.</p>':'')+'</div>';
+ let h='<div class="card"><h3>Spieler · '+v.ns.length+'</h3><div class="pl">'+v.ns.map(n=>'<span class="chip'+(seen.has(n.i)?'':' pop')+'">'+avH(n.n,n.a)+'<b>'+E(n.n)+'</b>'+(n.w?' ⏳':'')+(n.off?' <small class="mu">📵 kurz weg</small>':'')+(n.i==v.me?' <small class="mu">(du)</small>':'')+(hs&&n.i!='H'?'<button class="kx" data-kick="'+E(n.i)+'" aria-label="'+E(n.n)+' entfernen"><span>✕</span></button>':'')+'</span>').join('')+'</div>'+(v.w?'<p class="mu sm">⏳ Warteliste – du steigst in der nächsten Runde ein.</p>':'')+'</div>';
  v.ns.forEach(n=>seen.add(n.i));
  if(hs){h+='<div class="card"><h3>Spielart</h3><div class="modes">'+['a','b','c'].map(m=>'<button class="mode'+(v.mode==m?' on':'')+'" data-mode="'+m+'"><span class="em">'+MN[m][0]+'</span><span><b>'+MN[m][1]+'</b><small>'+MN[m][2]+'</small></span></button>').join('')+'</div></div>';
   h+='<div class="card"><h3>Fehlversuche</h3><div class="stp"><button class="btn w" data-max="'+(v.max-1)+'"'+(v.max<=6?' disabled':'')+' aria-label="weniger">−</button><output>'+v.max+'</output><button class="btn w" data-max="'+(v.max+1)+'"'+(v.max>=11?' disabled':'')+' aria-label="mehr">+</button></div></div>';
