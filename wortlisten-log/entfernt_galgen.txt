@@ -8150,7 +8150,6 @@ skiff	erfundene Schema-Zusammensetzung	2026-12-10
 skifirma	erfundene Schema-Zusammensetzung	2026-12-10
 skifreizeit	erfundene Schema-Zusammensetzung	2026-12-10
 skigebiete	erfundene Schema-Zusammensetzung	2026-12-10
-skigruppe	erfundene Schema-Zusammensetzung	2026-12-10
 skigymnasium	erfundene Schema-Zusammensetzung	2026-12-10
 skigymnastik	erfundene Schema-Zusammensetzung	2026-12-10
 skihersteller	erfundene Schema-Zusammensetzung	2026-12-10

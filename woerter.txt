@@ -148932,6 +148932,7 @@ skifliegen
 skiflieger
 skiflug
 skigebiet
+skigruppe
 skihalle
 skihang
 skihase

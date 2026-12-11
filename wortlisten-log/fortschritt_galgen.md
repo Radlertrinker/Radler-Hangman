@@ -309,3 +309,6 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
   - Rund 200 kindgerechte Kandidaten gegen Liste und Entfernt-Datei geprüft; Grundwortschatz größtenteils vorhanden, keine Schema-Komposita.
   - Liste: siebenschlaefer sonnencreme spuelmaschine strassenbahn strassenschild strauss suedafrika suedfrucht suedpol suesskartoffel suessigkeit suppengruen
 - Unsichere Fälle: keine (alle Duden-Wörter nach eigener Kenntnis)
+
+### 2026-12-11 – Wiederherstellung (manuell, auf Wunsch des Nutzers)
+- `skigruppe` wiederhergestellt (am 2026-12-10 als Schema-Zusammensetzung entfernt, korrekt gebildetes Wort); aus der Entfernt-Datei gestrichen.
