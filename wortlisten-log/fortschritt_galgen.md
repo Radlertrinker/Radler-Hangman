@@ -320,3 +320,11 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
 - Entfernt mit Grund „unbekannt“: 38 (nur unbekannte Familien-/Kleinortsnamen, z. B. `svensson`, `szabo`, `tanaka`; = 1,9 % der geprüften Wörter); Schema-Zusammensetzung: 0
 - Hinzugefügt: 0 (davon Eigennamen: 0) · Umgeschrieben (ä/ö/ü/ß → ae/oe/ue/ss): 170
 - Unsichere Fälle (drin gelassen): `suppig`, `süßhahn`, `tapern`, `tauer`, `tapergreis`, `susan`, `susi`, `tatversion`, `tabellensechst`, `tatverdächtige`
+
+### 2026-12-11 – ERGAENZEN – Tag 12 / Paket 5 (N–Z)
+- Paket 5 (N–Z): `suppenkraut` – `unterzubringen` (Ergänzung über den ganzen Paketbereich)
+- **Geprüft bis:** `tausendundein` (unverändert – im Modus ERGAENZEN wurden keine Bestandswörter geprüft; nächster BEREINIGEN-Lauf für Paket 5 N–Z setzt beim darauffolgenden Wort fort)
+- Hinzugefügt: 23 (davon Eigennamen: 1 – `tuerkei`) · Entfernt: 0
+  - Rund 190 kindgerechte Kandidaten gegen Liste und Entfernt-Datei geprüft; Grundwortschatz größtenteils vorhanden, keine Schema-Komposita.
+  - Liste: teddybaer tuer tuerkei tuerkis tukan tausendfuessler teigwaren ueberraschung uebung tiefkuehltruhe tortellini traumfaenger tuerklinke tuerschloss tuete ueberholen umkleide urgrossmutter urgrossvater ueberfall torschuetze tomatensosse suppenschuessel
+- Unsichere Fälle: keine (alle Duden-Wörter nach eigener Kenntnis)
