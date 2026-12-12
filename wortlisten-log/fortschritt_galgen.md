@@ -328,3 +328,11 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
   - Rund 190 kindgerechte Kandidaten gegen Liste und Entfernt-Datei geprüft; Grundwortschatz größtenteils vorhanden, keine Schema-Komposita.
   - Liste: teddybaer tuer tuerkei tuerkis tukan tausendfuessler teigwaren ueberraschung uebung tiefkuehltruhe tortellini traumfaenger tuerklinke tuerschloss tuete ueberholen umkleide urgrossmutter urgrossvater ueberfall torschuetze tomatensosse suppenschuessel
 - Unsichere Fälle: keine (alle Duden-Wörter nach eigener Kenntnis)
+
+### 2026-12-12 – BEREINIGEN – Tag 13 / Paket 6 (N–Z)
+- Paket 6 (N–Z): `unterzuckerung` – `wasserhahn`, geprüft in diesem Lauf: `unterzuckerung` – `vereidigen` (2.000 Wörter, erster Lauf für dieses Paket)
+- **Geprüft bis:** `vereidigen` (nächster BEREINIGEN-Lauf für Paket 6 N–Z setzt beim darauffolgenden Wort fort)
+- Entfernt: 785 (433 gebeugte Formen, 242 regelwidrig – Länge über 14 bzw. unter 4, 33 Fremdwörter/englische Formen, 5 Altschreibung/Tippfehler, 2 Duplikate)
+- Entfernt mit Grund „unbekannt“: 70 (nur unbekannte Familien-/Vor-/Kleinortsnamen, z. B. `vaclav`, `velbert`, `vechta`; = 3,5 % der geprüften Wörter); Schema-Zusammensetzung: 0
+- Hinzugefügt: 0 (davon Eigennamen: 0) · Umgeschrieben (ä/ö/ü/ß → ae/oe/ue/ss): 182
+- Unsichere Fälle (drin gelassen): `upcyceln`, `uploaden`, `urformen`, `ursendung`, `verammeln`, `verbomben`, `verdrucken`, `urteilsklärung`, `urkundentinte`, `ursuline`, `vena`, `urbane`

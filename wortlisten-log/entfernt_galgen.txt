@@ -9143,3 +9143,788 @@ tausendjahrfeier	regelwidrig (Länge 16)	2026-12-11
 tausendkünstler	regelwidrig (Länge 16)	2026-12-11
 tausendprozentig	regelwidrig (Länge 16)	2026-12-11
 tausendschönchen	regelwidrig (Länge 17)	2026-12-11
+untiefen	gebeugte Form	2026-12-12
+untote	gebeugte Form	2026-12-12
+untoten	gebeugte Form	2026-12-12
+untreueverdacht	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+untrügliches	gebeugte Form	2026-12-12
+untypischen	gebeugte Form	2026-12-12
+unüberbrückbar	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unüberlegtheit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unüberschätzbar	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unüberschaubar	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unübersehbarkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unübersichtlich	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unübersichtliche	gebeugte Form	2026-12-12
+unübertrefflich	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unüberwindlich	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unübliche	gebeugte Form	2026-12-12
+unumgänglichkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unumkehrbarkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unumstrittene	gebeugte Form	2026-12-12
+unumstrittenen	gebeugte Form	2026-12-12
+ununterbrochene	gebeugte Form	2026-12-12
+ununterbrochenen	gebeugte Form	2026-12-12
+ununterscheidbar	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unveränderlich	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unveränderte	gebeugte Form	2026-12-12
+unveränderten	gebeugte Form	2026-12-12
+unveränderter	gebeugte Form	2026-12-12
+unverantwortbar	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unverantwortlich	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unveräußerlich	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unverbesserlich	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unverbindliche	gebeugte Form	2026-12-12
+unverbindlichen	gebeugte Form	2026-12-12
+unverblümtheit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unverbrauchtheit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unverbrüchlich	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unverdaulichkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unverdorbenheit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unverdrossenheit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unvereinbarkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unverfälschbar	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unverfälschtheit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unverfrorenheit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unvergessliche	gebeugte Form	2026-12-12
+unvergesslichen	gebeugte Form	2026-12-12
+unvergleichlich	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unvergleichliche	gebeugte Form	2026-12-12
+unverheiratete	gebeugte Form	2026-12-12
+unverheirateten	gebeugte Form	2026-12-12
+unverhoffte	gebeugte Form	2026-12-12
+unverhofften	gebeugte Form	2026-12-12
+unverläßlichkeit	Altschreibung/Tippfehler	2026-12-12
+unverletzbarkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unvermeidliche	gebeugte Form	2026-12-12
+unvermeidlichen	gebeugte Form	2026-12-12
+unvernünftigkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unveröffentlicht	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unverrichteter	gebeugte Form	2026-12-12
+unverschämtheit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unverschließbar	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unverschlüsselt	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unverständlich	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unverständliche	gebeugte Form	2026-12-12
+unverständlichen	gebeugte Form	2026-12-12
+unverständlicher	gebeugte Form	2026-12-12
+unverwechselbar	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unverwechselbare	gebeugte Form	2026-12-12
+unverwundbarkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unverzichtbare	gebeugte Form	2026-12-12
+unverzichtbaren	gebeugte Form	2026-12-12
+unverzichtbarer	gebeugte Form	2026-12-12
+unverzügliche	gebeugte Form	2026-12-12
+unvollendete	gebeugte Form	2026-12-12
+unvollendeten	gebeugte Form	2026-12-12
+unvollkommenheit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unvollständige	gebeugte Form	2026-12-12
+unvollständigen	gebeugte Form	2026-12-12
+unvollständiger	gebeugte Form	2026-12-12
+unvoreingenommen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unvorhergesehen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unvorhergesehene	gebeugte Form	2026-12-12
+unvorsichtigkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unvorstellbare	gebeugte Form	2026-12-12
+unvorstellbaren	gebeugte Form	2026-12-12
+unwägbarkeiten	gebeugte Form	2026-12-12
+unwahrhaftigkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unwahrscheinlich	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unwandelbarkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unwegsamen	gebeugte Form	2026-12-12
+unwesentliche	gebeugte Form	2026-12-12
+unwesentlichkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unwetterschaden	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unwetterwarnung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unwidersprochen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unwiderstehlich	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unwirtlichen	gebeugte Form	2026-12-12
+unwirtschaftlich	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unwürdige	gebeugte Form	2026-12-12
+unzählige	gebeugte Form	2026-12-12
+unzähligen	gebeugte Form	2026-12-12
+unzähliger	gebeugte Form	2026-12-12
+unzeitgemäßheit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unzerstörbarkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unzertrennliche	gebeugte Form	2026-12-12
+unzufriedene	gebeugte Form	2026-12-12
+unzufriedenen	gebeugte Form	2026-12-12
+unzufriedenheit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unzugänglichen	gebeugte Form	2026-12-12
+unzugänglichkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unzukömmlichkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unzulänglichkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unzulässige	gebeugte Form	2026-12-12
+unzulässigen	gebeugte Form	2026-12-12
+unzulässiger	gebeugte Form	2026-12-12
+unzulässigkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unzumutbare	gebeugte Form	2026-12-12
+unzureichende	gebeugte Form	2026-12-12
+unzureichenden	gebeugte Form	2026-12-12
+unzureichender	gebeugte Form	2026-12-12
+unzuständigkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unzuträglichkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unzweckmäßigkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+unzweideutigkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+upcycele	gebeugte Form	2026-12-12
+upcyceln	gebeugte Form	2026-12-12
+upcycelnd	gebeugte Form	2026-12-12
+upcycelnde	gebeugte Form	2026-12-12
+upcycelndem	gebeugte Form	2026-12-12
+upcycelnden	gebeugte Form	2026-12-12
+upcycelnder	gebeugte Form	2026-12-12
+upcycelndes	gebeugte Form	2026-12-12
+upcycelt	gebeugte Form	2026-12-12
+upcycelte	gebeugte Form	2026-12-12
+upcycelten	gebeugte Form	2026-12-12
+upcyceltet	gebeugte Form	2026-12-12
+upcycle	Fremdwort/englisch	2026-12-12
+updatend	gebeugte Form	2026-12-12
+updatende	gebeugte Form	2026-12-12
+updatendem	gebeugte Form	2026-12-12
+updatenden	gebeugte Form	2026-12-12
+updatender	gebeugte Form	2026-12-12
+updatendes	gebeugte Form	2026-12-12
+updates	Fremdwort/englisch	2026-12-12
+updatet	gebeugte Form	2026-12-12
+updatete	gebeugte Form	2026-12-12
+updateten	gebeugte Form	2026-12-12
+updatetet	gebeugte Form	2026-12-12
+uploade	Fremdwort/englisch	2026-12-12
+uploadend	gebeugte Form	2026-12-12
+uploadende	gebeugte Form	2026-12-12
+uploadendem	gebeugte Form	2026-12-12
+uploadenden	gebeugte Form	2026-12-12
+uploadender	gebeugte Form	2026-12-12
+uploadendes	gebeugte Form	2026-12-12
+uploadet	gebeugte Form	2026-12-12
+uploadete	gebeugte Form	2026-12-12
+uploadeten	gebeugte Form	2026-12-12
+uploadetet	gebeugte Form	2026-12-12
+uploads	Fremdwort/englisch	2026-12-12
+üppige	gebeugte Form	2026-12-12
+üppigen	gebeugte Form	2026-12-12
+üppiger	gebeugte Form	2026-12-12
+urach	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+urahne	gebeugte Form	2026-12-12
+uralte	gebeugte Form	2026-12-12
+uralten	gebeugte Form	2026-12-12
+uraltkonto	Fremdwort/englisch	2026-12-12
+urananreicherung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urantarget	Fremdwort/englisch	2026-12-12
+uraufführungen	gebeugte Form	2026-12-12
+urbach	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+urbahn	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+urbane	gebeugte Form	2026-12-12
+urbanen	gebeugte Form	2026-12-12
+urbaner	gebeugte Form	2026-12-12
+urbino	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+ureigenen	gebeugte Form	2026-12-12
+urformen	gebeugte Form	2026-12-12
+urgemütlichkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urgeschichtlich	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urgroßmutter	Duplikat	2026-12-12
+urgroßmütterlich	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urgroßvater	Duplikat	2026-12-12
+urgroßväterlich	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urheberrechte	gebeugte Form	2026-12-12
+urheberrechtlich	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urhg	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+uri	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+uribe	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+uriniert	gebeugte Form	2026-12-12
+urkunden	gebeugte Form	2026-12-12
+urkundeneinsicht	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urkundenfälscher	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urkundensammler	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urkundenstempel	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urkundenzeichen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urkundliche	gebeugte Form	2026-12-12
+urkundlichen	gebeugte Form	2026-12-12
+urlauben	gebeugte Form	2026-12-12
+urlauberfamilie	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urlaubern	gebeugte Form	2026-12-12
+urlaubersiedlung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urlauberverkehr	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urlauberzentrum	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urlaubs	gebeugte Form	2026-12-12
+urlaubsanschrift	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urlaubsanspruch	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urlaubserlebnis	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urlaubslektüre	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urlaubsparadies	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urlaubsprogramm	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urlaubsquartier	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urlaubsreglung	Altschreibung/Tippfehler	2026-12-12
+urlaubsreisen	gebeugte Form	2026-12-12
+urlaubsreisende	gebeugte Form	2026-12-12
+urlaubsstimmung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urlaubstage	gebeugte Form	2026-12-12
+urlaubsvergnügen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urlaubsverhalten	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urnenabstimmung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urnenbeisetzung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urnenbestattung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urs	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+ursachenanalyse	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urschel	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+urschen	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+ursprünge	gebeugte Form	2026-12-12
+ursprüngliche	gebeugte Form	2026-12-12
+ursprünglichen	gebeugte Form	2026-12-12
+ursprünglicher	gebeugte Form	2026-12-12
+ursprüngliches	gebeugte Form	2026-12-12
+ursprünglichkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+ursprünglichste	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+ursprungszeugnis	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+ursprungszustand	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urständ	Altschreibung/Tippfehler	2026-12-12
+urteile	gebeugte Form	2026-12-12
+urteilsabfassung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urteilsberatung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urteilsfähigkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urteilsklärung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urteilskräftig	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urteilslosigkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urteilssprechung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urteilsvermögen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urteilt	gebeugte Form	2026-12-12
+urteilte	gebeugte Form	2026-12-12
+urteilten	gebeugte Form	2026-12-12
+urtümlichen	gebeugte Form	2026-12-12
+ururgroßeltern	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+ururgroßmutter	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urverwandtschaft	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+urzeiten	gebeugte Form	2026-12-12
+usbekischen	gebeugte Form	2026-12-12
+uschi	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+use	Fremdwort/englisch	2026-12-12
+usenet	Fremdwort/englisch	2026-12-12
+user	Fremdwort/englisch	2026-12-12
+usern	Fremdwort/englisch	2026-12-12
+usingen	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+usinger	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+uslar	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+uster	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+ustorf	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+usual	Fremdwort/englisch	2026-12-12
+usw	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+ute	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+utensilien	gebeugte Form	2026-12-12
+utilitaristisch	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+utility	Fremdwort/englisch	2026-12-12
+utopia	Fremdwort/englisch	2026-12-12
+utopien	gebeugte Form	2026-12-12
+utopische	gebeugte Form	2026-12-12
+utopischen	gebeugte Form	2026-12-12
+utz	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+uvd	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+vaart	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+vaatz	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+vaclav	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+vag	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+vagabundenleben	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+vagantendichtung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+vail	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+vajrayana	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+vakante	gebeugte Form	2026-12-12
+vakanten	gebeugte Form	2026-12-12
+vakuumtrocknung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+vakuumverpackung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+val	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+valar	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+valdez	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+valdivia	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+vale	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+valens	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+valentinian	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+valentino	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+valeria	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+valerius	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+valiant	Fremdwort/englisch	2026-12-12
+valid	Fremdwort/englisch	2026-12-12
+valleri	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+valley	Fremdwort/englisch	2026-12-12
+vallon	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+valor	Fremdwort/englisch	2026-12-12
+value	Fremdwort/englisch	2026-12-12
+valutaumrechnung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+valve	Fremdwort/englisch	2026-12-12
+valverde	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+vampire	gebeugte Form	2026-12-12
+vampiren	gebeugte Form	2026-12-12
+van	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+vanguard	Fremdwort/englisch	2026-12-12
+vanilla	Fremdwort/englisch	2026-12-12
+vanillegeschmack	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+vanity	Fremdwort/englisch	2026-12-12
+vans	Fremdwort/englisch	2026-12-12
+varel	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+varela	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+vargas	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+varianten	gebeugte Form	2026-12-12
+variationen	gebeugte Form	2026-12-12
+variationsbreite	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+variationsfähig	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+variationsreich	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+varietäten	gebeugte Form	2026-12-12
+variety	Fremdwort/englisch	2026-12-12
+variiert	gebeugte Form	2026-12-12
+variierte	gebeugte Form	2026-12-12
+variierten	gebeugte Form	2026-12-12
+varus	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+vary	Fremdwort/englisch	2026-12-12
+vasallen	gebeugte Form	2026-12-12
+vasallenpflicht	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+vasco	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+vasen	gebeugte Form	2026-12-12
+vashem	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+vasomotoren	gebeugte Form	2026-12-12
+väter	gebeugte Form	2026-12-12
+vätergeneration	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+vaterlandes	gebeugte Form	2026-12-12
+vaterländischen	gebeugte Form	2026-12-12
+vaterlandsfeind	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+vaterlandsliebe	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+vaterlandsverrat	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+väterliche	gebeugte Form	2026-12-12
+väterlichen	gebeugte Form	2026-12-12
+väterlicherseits	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+vätern	gebeugte Form	2026-12-12
+vaters	gebeugte Form	2026-12-12
+vaterschaftstest	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+vatikanische	gebeugte Form	2026-12-12
+vatikanischen	gebeugte Form	2026-12-12
+vatikans	gebeugte Form	2026-12-12
+vatikansprecher	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+vaux	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+vauxhall	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+vdk	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+veba	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+vecchio	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+vechelder	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+vechta	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+vedischen	gebeugte Form	2026-12-12
+vegane	gebeugte Form	2026-12-12
+veganem	gebeugte Form	2026-12-12
+veganen	gebeugte Form	2026-12-12
+veganerinnen	gebeugte Form	2026-12-12
+veganers	gebeugte Form	2026-12-12
+veganes	gebeugte Form	2026-12-12
+vegas	Fremdwort/englisch	2026-12-12
+vegesack	Fremdwort/englisch	2026-12-12
+vegetarierinnen	gebeugte Form	2026-12-12
+vegetarische	gebeugte Form	2026-12-12
+vegetationskarte	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+vegetationszeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+vegetationszone	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+vegetative	gebeugte Form	2026-12-12
+vegetativen	gebeugte Form	2026-12-12
+vegetiert	gebeugte Form	2026-12-12
+veh	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+vehementer	gebeugte Form	2026-12-12
+vehicle	Fremdwort/englisch	2026-12-12
+veiel	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+veilchendienstag	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+veilchenstrauß	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+veit	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+vektoren	gebeugte Form	2026-12-12
+vektors	gebeugte Form	2026-12-12
+velasco	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+velbert	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+velde	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+velen	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+velten	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+veltheim	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+veltlin	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+veltroni	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+velvet	Fremdwort/englisch	2026-12-12
+venen	gebeugte Form	2026-12-12
+venenentzündung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+venenerkrankung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+venezianische	gebeugte Form	2026-12-12
+venezianischen	gebeugte Form	2026-12-12
+venezianischer	gebeugte Form	2026-12-12
+venezolanische	gebeugte Form	2026-12-12
+venezolanischen	gebeugte Form	2026-12-12
+venezuelas	gebeugte Form	2026-12-12
+vengeance	Fremdwort/englisch	2026-12-12
+venice	Fremdwort/englisch	2026-12-12
+venlo	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+venn	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+venoge	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+venösen	gebeugte Form	2026-12-12
+ventilatoren	gebeugte Form	2026-12-12
+ventile	gebeugte Form	2026-12-12
+ventilen	gebeugte Form	2026-12-12
+ventiliert	gebeugte Form	2026-12-12
+ventilsteuerung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+ventilverschluss	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+ventura	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+venture	Fremdwort/englisch	2026-12-12
+ventures	Fremdwort/englisch	2026-12-12
+veolia	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+veraasen	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+verabredet	gebeugte Form	2026-12-12
+verabredete	gebeugte Form	2026-12-12
+verabredeten	gebeugte Form	2026-12-12
+verabredungen	gebeugte Form	2026-12-12
+verabreicht	gebeugte Form	2026-12-12
+verabreichte	gebeugte Form	2026-12-12
+verabscheut	gebeugte Form	2026-12-12
+verabschiedet	gebeugte Form	2026-12-12
+verabschiedete	gebeugte Form	2026-12-12
+verabschiedeten	gebeugte Form	2026-12-12
+verabsolutieren	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verabsolutierung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verachtenswürdig	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verachtet	gebeugte Form	2026-12-12
+verächtlichkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verachtungsvoll	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verallgemeinern	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verallgemeinert	gebeugte Form	2026-12-12
+veraltete	gebeugte Form	2026-12-12
+veralteten	gebeugte Form	2026-12-12
+veralteter	gebeugte Form	2026-12-12
+veränderbarkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verändere	gebeugte Form	2026-12-12
+veränderliche	gebeugte Form	2026-12-12
+veränderlichkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verändernden	gebeugte Form	2026-12-12
+verändert	gebeugte Form	2026-12-12
+veränderte	gebeugte Form	2026-12-12
+verändertem	gebeugte Form	2026-12-12
+veränderten	gebeugte Form	2026-12-12
+veränderter	gebeugte Form	2026-12-12
+verändertes	gebeugte Form	2026-12-12
+veränderungen	gebeugte Form	2026-12-12
+verankert	gebeugte Form	2026-12-12
+verankerte	gebeugte Form	2026-12-12
+verankerten	gebeugte Form	2026-12-12
+veranlasst	gebeugte Form	2026-12-12
+veranlaßt	Altschreibung/Tippfehler	2026-12-12
+veranlasste	gebeugte Form	2026-12-12
+veranlassten	gebeugte Form	2026-12-12
+veranschaulichen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+veranschaulicht	gebeugte Form	2026-12-12
+veranschlagt	gebeugte Form	2026-12-12
+veranschlagte	gebeugte Form	2026-12-12
+veranschlagten	gebeugte Form	2026-12-12
+veranstaltend	gebeugte Form	2026-12-12
+veranstaltenden	gebeugte Form	2026-12-12
+veranstaltern	gebeugte Form	2026-12-12
+veranstalters	gebeugte Form	2026-12-12
+veranstalterteam	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+veranstaltet	gebeugte Form	2026-12-12
+veranstaltete	gebeugte Form	2026-12-12
+veranstalteten	gebeugte Form	2026-12-12
+veranstaltungen	gebeugte Form	2026-12-12
+verantwortet	gebeugte Form	2026-12-12
+verantwortete	gebeugte Form	2026-12-12
+verantwortliche	gebeugte Form	2026-12-12
+verantwortlichen	gebeugte Form	2026-12-12
+verantwortlicher	gebeugte Form	2026-12-12
+verarbeitend	gebeugte Form	2026-12-12
+verarbeitende	gebeugte Form	2026-12-12
+verarbeitenden	gebeugte Form	2026-12-12
+verarbeitet	gebeugte Form	2026-12-12
+verarbeitete	gebeugte Form	2026-12-12
+verarbeiteten	gebeugte Form	2026-12-12
+verärgerte	gebeugte Form	2026-12-12
+verärgerten	gebeugte Form	2026-12-12
+verarmte	gebeugte Form	2026-12-12
+verarmten	gebeugte Form	2026-12-12
+verästelt	gebeugte Form	2026-12-12
+verauktionieren	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verausgabt	gebeugte Form	2026-12-12
+veräußerlichen	gebeugte Form	2026-12-12
+veräußerlichung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+veräußert	gebeugte Form	2026-12-12
+veräußerte	gebeugte Form	2026-12-12
+verbalabstraktum	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbale	gebeugte Form	2026-12-12
+verbalen	gebeugte Form	2026-12-12
+verbaler	gebeugte Form	2026-12-12
+verbalkonkordanz	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verballhornt	gebeugte Form	2026-12-12
+verbände	gebeugte Form	2026-12-12
+verbanden	gebeugte Form	2026-12-12
+verbänden	gebeugte Form	2026-12-12
+verbandes	gebeugte Form	2026-12-12
+verbandmaterial	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbandpäckchen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbands	gebeugte Form	2026-12-12
+verbandsangabe	gebeugte Form	2026-12-12
+verbandsauswahl	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbandsdirektor	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbandsführung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbandsgemeinde	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbandsgericht	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbandskapitän	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbandsleitung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbandsligisten	gebeugte Form	2026-12-12
+verbandsmaterial	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbandsmeister	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbandsmitglied	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbandspolitik	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbandssekretär	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbandssprecher	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbandsstruktur	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbandstrainer	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbandsvorstand	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbandswechsel	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbandszentrale	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbannt	gebeugte Form	2026-12-12
+verbannte	gebeugte Form	2026-12-12
+verbannten	gebeugte Form	2026-12-12
+verbarg	gebeugte Form	2026-12-12
+verbarrikadieren	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbarrikadiert	gebeugte Form	2026-12-12
+verbat	gebeugte Form	2026-12-12
+verbaute	gebeugte Form	2026-12-12
+verbauten	gebeugte Form	2026-12-12
+verbeamtet	gebeugte Form	2026-12-12
+verben	gebeugte Form	2026-12-12
+verbessere	gebeugte Form	2026-12-12
+verbessert	gebeugte Form	2026-12-12
+verbesserte	gebeugte Form	2026-12-12
+verbesserten	gebeugte Form	2026-12-12
+verbesserter	gebeugte Form	2026-12-12
+verbessertes	gebeugte Form	2026-12-12
+verbesserungen	gebeugte Form	2026-12-12
+verbeugt	gebeugte Form	2026-12-12
+verbier	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+verbiestert	gebeugte Form	2026-12-12
+verbiete	gebeugte Form	2026-12-12
+verbietet	gebeugte Form	2026-12-12
+verbildet	gebeugte Form	2026-12-12
+verbilligt	gebeugte Form	2026-12-12
+verbilligte	gebeugte Form	2026-12-12
+verbilligten	gebeugte Form	2026-12-12
+verbinde	gebeugte Form	2026-12-12
+verbindende	gebeugte Form	2026-12-12
+verbindenden	gebeugte Form	2026-12-12
+verbindet	gebeugte Form	2026-12-12
+verbindliche	gebeugte Form	2026-12-12
+verbindlichen	gebeugte Form	2026-12-12
+verbindlicher	gebeugte Form	2026-12-12
+verbindliches	gebeugte Form	2026-12-12
+verbindlichkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbindungen	gebeugte Form	2026-12-12
+verbindungsbahn	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbindungsbüro	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbindungsdaten	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbindungsdatum	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbindungsfaden	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbindungsgang	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbindungsgleis	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbindungsglied	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbindungshaus	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbindungskanal	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbindungskurve	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbindungsleute	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbindungslinie	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbindungsmann	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbindungsnaht	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbindungsstück	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbindungstrakt	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbindungstür	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbirgt	gebeugte Form	2026-12-12
+verbiss	gebeugte Form	2026-12-12
+verblasst	gebeugte Form	2026-12-12
+verblasste	gebeugte Form	2026-12-12
+verbleibend	gebeugte Form	2026-12-12
+verbleibende	gebeugte Form	2026-12-12
+verbleibenden	gebeugte Form	2026-12-12
+verbleibt	gebeugte Form	2026-12-12
+verblendet	gebeugte Form	2026-12-12
+verblichen	gebeugte Form	2026-12-12
+verblichene	gebeugte Form	2026-12-12
+verblichenen	gebeugte Form	2026-12-12
+verblieb	gebeugte Form	2026-12-12
+verblieben	gebeugte Form	2026-12-12
+verbliebene	gebeugte Form	2026-12-12
+verbliebenen	gebeugte Form	2026-12-12
+verblödet	gebeugte Form	2026-12-12
+verblüffende	gebeugte Form	2026-12-12
+verblüffenden	gebeugte Form	2026-12-12
+verblüffender	gebeugte Form	2026-12-12
+verblüffte	gebeugte Form	2026-12-12
+verblüfften	gebeugte Form	2026-12-12
+verblüht	gebeugte Form	2026-12-12
+verblutet	gebeugte Form	2026-12-12
+verbogen	gebeugte Form	2026-12-12
+verborgene	gebeugte Form	2026-12-12
+verborgenen	gebeugte Form	2026-12-12
+verbote	gebeugte Form	2026-12-12
+verboten	gebeugte Form	2026-12-12
+verbotene	gebeugte Form	2026-12-12
+verbotenen	gebeugte Form	2026-12-12
+verbotener	gebeugte Form	2026-12-12
+verbotenerweise	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbotes	gebeugte Form	2026-12-12
+verbots	gebeugte Form	2026-12-12
+verbotsverfahren	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbotsverfügung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbracht	gebeugte Form	2026-12-12
+verbrachte	gebeugte Form	2026-12-12
+verbrachten	gebeugte Form	2026-12-12
+verbrämt	gebeugte Form	2026-12-12
+verbrannt	gebeugte Form	2026-12-12
+verbrannte	gebeugte Form	2026-12-12
+verbrannten	gebeugte Form	2026-12-12
+verbraucherbank	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbraucherfrage	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbraucherland	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbrauchermarkt	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbrauchermesse	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbrauchern	gebeugte Form	2026-12-12
+verbraucherpreis	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbraucherrecht	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbrauchers	gebeugte Form	2026-12-12
+verbraucherschau	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbrauchertipp	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbrauchs	gebeugte Form	2026-12-12
+verbrauchsabgabe	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbrauchsdatum	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbrauchsgüter	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbrauchskosten	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbrauchssteuer	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbrauchsteuer	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbrauchte	gebeugte Form	2026-12-12
+verbrauchten	gebeugte Form	2026-12-12
+verbrechens	gebeugte Form	2026-12-12
+verbrechensopfer	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbrechensrate	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbrecheralbum	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbrecherbande	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbrechergehirn	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbrecherhöhle	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbrecherische	gebeugte Form	2026-12-12
+verbrecherischen	gebeugte Form	2026-12-12
+verbrecherkartei	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbrechern	gebeugte Form	2026-12-12
+verbreite	gebeugte Form	2026-12-12
+verbreitert	gebeugte Form	2026-12-12
+verbreiterte	gebeugte Form	2026-12-12
+verbreiterten	gebeugte Form	2026-12-12
+verbreitet	gebeugte Form	2026-12-12
+verbreitete	gebeugte Form	2026-12-12
+verbreiteten	gebeugte Form	2026-12-12
+verbreiteter	gebeugte Form	2026-12-12
+verbreitetes	gebeugte Form	2026-12-12
+verbreitetste	gebeugte Form	2026-12-12
+verbreitetsten	gebeugte Form	2026-12-12
+verbreitungsweg	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbrennt	gebeugte Form	2026-12-12
+verbrennungen	gebeugte Form	2026-12-12
+verbrennungsgas	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbrennungsgrad	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbrennungsofen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbrennungsraum	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbrieft	gebeugte Form	2026-12-12
+verbringe	gebeugte Form	2026-12-12
+verbringt	gebeugte Form	2026-12-12
+verbs	gebeugte Form	2026-12-12
+verbucht	gebeugte Form	2026-12-12
+verbuchte	gebeugte Form	2026-12-12
+verbuchten	gebeugte Form	2026-12-12
+verbundbauweise	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbundene	gebeugte Form	2026-12-12
+verbundenen	gebeugte Form	2026-12-12
+verbundener	gebeugte Form	2026-12-12
+verbündet	gebeugte Form	2026-12-12
+verbündete	gebeugte Form	2026-12-12
+verbündeten	gebeugte Form	2026-12-12
+verbündeter	gebeugte Form	2026-12-12
+verbundpflaster	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbundwerkstoff	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbürgerlichen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verbürgt	gebeugte Form	2026-12-12
+verbüßt	gebeugte Form	2026-12-12
+verbüßte	gebeugte Form	2026-12-12
+verchromt	gebeugte Form	2026-12-12
+verdächtige	gebeugte Form	2026-12-12
+verdächtigen	gebeugte Form	2026-12-12
+verdächtiger	gebeugte Form	2026-12-12
+verdächtiges	gebeugte Form	2026-12-12
+verdächtigt	gebeugte Form	2026-12-12
+verdächtigte	gebeugte Form	2026-12-12
+verdächtigten	gebeugte Form	2026-12-12
+verdächtigungen	gebeugte Form	2026-12-12
+verdachtsfälle	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verdachtsfläche	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verdachtsmoment	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verdachtsmomente	gebeugte Form	2026-12-12
+verdammte	gebeugte Form	2026-12-12
+verdammten	gebeugte Form	2026-12-12
+verdampft	gebeugte Form	2026-12-12
+verdanke	gebeugte Form	2026-12-12
+verdankt	gebeugte Form	2026-12-12
+verdankte	gebeugte Form	2026-12-12
+verdarb	gebeugte Form	2026-12-12
+verdaut	gebeugte Form	2026-12-12
+verdauungskanal	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verdauungsorgan	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verdauungssystem	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verdauungstrakt	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verde	gebeugte Form	2026-12-12
+verdeckte	gebeugte Form	2026-12-12
+verdeckten	gebeugte Form	2026-12-12
+verdeckter	gebeugte Form	2026-12-12
+verden	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+verderbt	gebeugte Form	2026-12-12
+verdeutlicht	gebeugte Form	2026-12-12
+verdeutlichte	gebeugte Form	2026-12-12
+verdichtete	gebeugte Form	2026-12-12
+verdichteten	gebeugte Form	2026-12-12
+verdichtungsraum	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verdickt	gebeugte Form	2026-12-12
+verdiene	gebeugte Form	2026-12-12
+verdienend	gebeugte Form	2026-12-12
+verdienende	gebeugte Form	2026-12-12
+verdienenden	gebeugte Form	2026-12-12
+verdienstausfall	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verdienste	gebeugte Form	2026-12-12
+verdiensten	gebeugte Form	2026-12-12
+verdienstgrenze	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verdienstordens	gebeugte Form	2026-12-12
+verdienstquelle	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verdienstspanne	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verdienstzeichen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verdient	gebeugte Form	2026-12-12
+verdiente	gebeugte Form	2026-12-12
+verdienten	gebeugte Form	2026-12-12
+verdienter	gebeugte Form	2026-12-12
+verdientermaßen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verdientes	gebeugte Form	2026-12-12
+verdingt	gebeugte Form	2026-12-12
+verdingte	gebeugte Form	2026-12-12
+verdirbt	gebeugte Form	2026-12-12
+verdis	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+verdolmetschung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verdonnert	gebeugte Form	2026-12-12
+verdoppelte	gebeugte Form	2026-12-12
+verdoppelten	gebeugte Form	2026-12-12
+verdrängt	gebeugte Form	2026-12-12
+verdrängte	gebeugte Form	2026-12-12
+verdrängten	gebeugte Form	2026-12-12
+verdreckt	gebeugte Form	2026-12-12
+verdrehte	gebeugte Form	2026-12-12
+verdreifachte	gebeugte Form	2026-12-12
+verdrießlichkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verdrückt	gebeugte Form	2026-12-12
+verdruß	Altschreibung/Tippfehler	2026-12-12
+verdunkelt	gebeugte Form	2026-12-12
+verdünnisieren	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+verdünnter	gebeugte Form	2026-12-12
+verdunstet	gebeugte Form	2026-12-12
+verdurstet	gebeugte Form	2026-12-12
+verdüstert	gebeugte Form	2026-12-12
+verdutzten	gebeugte Form	2026-12-12
+verebbt	gebeugte Form	2026-12-12
+verehrt	gebeugte Form	2026-12-12
+verehrte	gebeugte Form	2026-12-12
+verehrten	gebeugte Form	2026-12-12
+verehrungswürdig	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
+variohalle	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
