@@ -336,3 +336,11 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
 - Entfernt mit Grund „unbekannt“: 70 (nur unbekannte Familien-/Vor-/Kleinortsnamen, z. B. `vaclav`, `velbert`, `vechta`; = 3,5 % der geprüften Wörter); Schema-Zusammensetzung: 0
 - Hinzugefügt: 0 (davon Eigennamen: 0) · Umgeschrieben (ä/ö/ü/ß → ae/oe/ue/ss): 182
 - Unsichere Fälle (drin gelassen): `upcyceln`, `uploaden`, `urformen`, `ursendung`, `verammeln`, `verbomben`, `verdrucken`, `urteilsklärung`, `urkundentinte`, `ursuline`, `vena`, `urbane`
+
+### 2026-12-12 – ERGAENZEN – Tag 13 / Paket 6 (N–Z)
+- Paket 6 (N–Z): `unterzuckerung` – `wasserhahn` (Ergänzung über den ganzen Paketbereich)
+- **Geprüft bis:** `vereidigen` (unverändert – im Modus ERGAENZEN wurden keine Bestandswörter geprüft; nächster BEREINIGEN-Lauf für Paket 6 N–Z setzt beim darauffolgenden Wort fort)
+- Hinzugefügt: 2 (davon Eigennamen: 0) · Entfernt: 0
+  - Rund 400 kindgerechte Kandidaten gegen Liste (inkl. Umlaut-Schreibweisen) und Entfernt-Datei geprüft; Grundwortschatz praktisch vollständig vorhanden, keine Schema-Komposita.
+  - Liste: wachsmalstift wasserschildkroete
+- Unsichere Fälle: keine (Duden-Wörter nach eigener Kenntnis)
