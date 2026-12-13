@@ -9928,3 +9928,606 @@ verehrte	gebeugte Form	2026-12-12
 verehrten	gebeugte Form	2026-12-12
 verehrungswürdig	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-12
 variohalle	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-12
+wasserhäuschen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserhindernis	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserisolation	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserknappheit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserkraftwerk	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserkraftwerke	gebeugte Form	2026-12-13
+wasserkreislauf	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserlandschaft	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserläufe	gebeugte Form	2026-12-13
+wasserläufen	gebeugte Form	2026-12-13
+wasserleitungen	gebeugte Form	2026-12-13
+wasserlieferung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserlösliche	gebeugte Form	2026-12-13
+wassermanagement	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wassermengen	gebeugte Form	2026-12-13
+wassermühlen	gebeugte Form	2026-12-13
+wasseroberfläche	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserpantomime	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserpflanzen	gebeugte Form	2026-12-13
+wasserproben	gebeugte Form	2026-12-13
+wasserqualität	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserrechtlich	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserreinigung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserreservoir	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserressource	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserrohrbruch	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserrückstand	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserrutschbahn	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wassers	gebeugte Form	2026-12-13
+wasserschildkroete	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserschutzzone	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserskifahrer	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserspiele	gebeugte Form	2026-12-13
+wasserspielplatz	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserspringerin	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserstände	gebeugte Form	2026-12-13
+wasserstandes	gebeugte Form	2026-12-13
+wasserstellen	gebeugte Form	2026-12-13
+wasserstoffatom	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserstoffatome	gebeugte Form	2026-12-13
+wasserstoffblond	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserstoffbombe	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserstoffs	gebeugte Form	2026-12-13
+wasserstraßen	gebeugte Form	2026-12-13
+wasserstraßenbau	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wassertemperatur	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wassertransport	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wassertretbecken	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserungeheuer	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserverbrauch	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserversorger	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserversorgung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasservögel	gebeugte Form	2026-12-13
+wasservorkommen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserwege	gebeugte Form	2026-12-13
+wasserwerfern	gebeugte Form	2026-12-13
+wasserwerke	gebeugte Form	2026-12-13
+wasserwirtschaft	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserzapfstelle	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wasserzuleitung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wassili	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wäßrig	Tippfehler/Altschreibung	2026-12-13
+wässrigen	gebeugte Form	2026-12-13
+wässriger	gebeugte Form	2026-12-13
+wäßrigkeit	Tippfehler/Altschreibung	2026-12-13
+wasted	Fremdwort/englische Form	2026-12-13
+wat	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+watch	Fremdwort/englische Form	2026-12-13
+water	Fremdwort/englische Form	2026-12-13
+waterfront	Fremdwort/englische Form	2026-12-13
+watergate	Fremdwort/englische Form	2026-12-13
+watford	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+watson	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wattendorf	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wattenheim	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wattenheimer	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wattenscheid	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wattenscheider	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wattenscheiderin	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+watzke	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wau	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+way	Fremdwort/englische Form	2026-12-13
+weather	Fremdwort/englische Form	2026-12-13
+web	Fremdwort/englische Form	2026-12-13
+webanwendungen	gebeugte Form	2026-12-13
+webb	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+webber	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+webern	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+webers	gebeugte Form	2026-12-13
+weberschiffchen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+webinare	gebeugte Form	2026-12-13
+webinaren	gebeugte Form	2026-12-13
+webinars	gebeugte Form	2026-12-13
+weblinks	gebeugte Form	2026-12-13
+weblogs	gebeugte Form	2026-12-13
+webpage	Fremdwort/englische Form	2026-12-13
+websites	gebeugte Form	2026-12-13
+webster	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wechselberg	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wechselberger	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wechselbeziehung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wechseleinlösung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wechselfälschung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wechselgerücht	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wechselgespräch	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wechselgetriebe	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wechselhaften	gebeugte Form	2026-12-13
+wechseljahre	gebeugte Form	2026-12-13
+wechseljahren	gebeugte Form	2026-12-13
+wechselkurse	gebeugte Form	2026-12-13
+wechselkursen	gebeugte Form	2026-12-13
+wechselnde	gebeugte Form	2026-12-13
+wechselndem	gebeugte Form	2026-12-13
+wechselnden	gebeugte Form	2026-12-13
+wechselnder	gebeugte Form	2026-12-13
+wechselobjektiv	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wechsels	gebeugte Form	2026-12-13
+wechselschalter	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wechselseitige	gebeugte Form	2026-12-13
+wechselseitigen	gebeugte Form	2026-12-13
+wechselspannung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wechselständig	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wechselständigen	gebeugte Form	2026-12-13
+wechselstimmung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wechselt	gebeugte Form	2026-12-13
+wechselte	gebeugte Form	2026-12-13
+wechselten	gebeugte Form	2026-12-13
+wechseltierchen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wechselvolle	gebeugte Form	2026-12-13
+wechselvollen	gebeugte Form	2026-12-13
+wechselwirkungen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weckbach	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weckglasöffner	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weckt	gebeugte Form	2026-12-13
+weckte	gebeugte Form	2026-12-13
+weckten	gebeugte Form	2026-12-13
+weda	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wedding	Fremdwort/englische Form	2026-12-13
+weddinger	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wedeler	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wedelt	gebeugte Form	2026-12-13
+wedemark	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+week	Fremdwort/englische Form	2026-12-13
+weekend	Fremdwort/englische Form	2026-12-13
+weekendhaus	Fremdwort/englische Form	2026-12-13
+weekly	Fremdwort/englische Form	2026-12-13
+weener	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weg	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wega	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wegbeschreibung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wegener	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wegerle	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weges	gebeugte Form	2026-12-13
+wegfällt	gebeugte Form	2026-12-13
+weggablung	Tippfehler/Altschreibung	2026-12-13
+weggebrochen	gebeugte Form	2026-12-13
+weggefahren	gebeugte Form	2026-12-13
+weggefährten	gebeugte Form	2026-12-13
+weggefallen	gebeugte Form	2026-12-13
+weggegangen	gebeugte Form	2026-12-13
+weggegeben	gebeugte Form	2026-12-13
+weggelassen	gebeugte Form	2026-12-13
+weggelaufen	gebeugte Form	2026-12-13
+weggenommen	gebeugte Form	2026-12-13
+weggeputzt	gebeugte Form	2026-12-13
+weggerannt	gebeugte Form	2026-12-13
+weggeräumt	gebeugte Form	2026-12-13
+weggerissen	gebeugte Form	2026-12-13
+weggerutscht	gebeugte Form	2026-12-13
+weggeschafft	gebeugte Form	2026-12-13
+weggeschaut	gebeugte Form	2026-12-13
+weggeschleudert	gebeugte Form	2026-12-13
+weggeschwemmt	gebeugte Form	2026-12-13
+weggesperrt	gebeugte Form	2026-12-13
+weggesprengt	gebeugte Form	2026-12-13
+weggespült	gebeugte Form	2026-12-13
+weggesteckt	gebeugte Form	2026-12-13
+weggeswipt	gebeugte Form	2026-12-13
+weggeswipte	gebeugte Form	2026-12-13
+weggeswiptem	gebeugte Form	2026-12-13
+weggeswipten	gebeugte Form	2026-12-13
+weggeswipter	gebeugte Form	2026-12-13
+weggeswiptes	gebeugte Form	2026-12-13
+weggetragen	gebeugte Form	2026-12-13
+weggeworfen	gebeugte Form	2026-12-13
+weggezogen	gebeugte Form	2026-12-13
+weghorn	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wegmann	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wegner	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wegpraktizieren	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wegretuschieren	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wegs	gebeugte Form	2026-12-13
+wegscheider	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wegswipen	gebeugte Form	2026-12-13
+wegswipend	gebeugte Form	2026-12-13
+wegswipende	gebeugte Form	2026-12-13
+wegswipendem	gebeugte Form	2026-12-13
+wegswipenden	gebeugte Form	2026-12-13
+wegswipender	gebeugte Form	2026-12-13
+wegswipendes	gebeugte Form	2026-12-13
+wegzudenken	gebeugte Form	2026-12-13
+wegzukommen	gebeugte Form	2026-12-13
+wegzunehmen	gebeugte Form	2026-12-13
+wegzusenden	gebeugte Form	2026-12-13
+wegzuswipen	gebeugte Form	2026-12-13
+weh	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wehbach	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wehend	gebeugte Form	2026-12-13
+wehenden	gebeugte Form	2026-12-13
+wehener	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wehgetan	gebeugte Form	2026-12-13
+wehler	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wehmann	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wehner	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wehranlagen	gebeugte Form	2026-12-13
+wehrbeauftragte	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wehrdienstopfer	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wehre	gebeugte Form	2026-12-13
+wehrersatzdienst	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wehrertüchtigung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wehrhafte	gebeugte Form	2026-12-13
+wehrhaften	gebeugte Form	2026-12-13
+wehrheim	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wehrkräfte	gebeugte Form	2026-12-13
+wehrleute	gebeugte Form	2026-12-13
+wehrlose	gebeugte Form	2026-12-13
+wehrlosen	gebeugte Form	2026-12-13
+wehrmachtsoldat	Tippfehler/Altschreibung	2026-12-13
+wehrmachtssoldat	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wehrpflichtarmee	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wehrpflichtige	gebeugte Form	2026-12-13
+wehrpflichtigen	gebeugte Form	2026-12-13
+wehrspartakiade	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wehrsportgruppe	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wehrsportübung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wehrt	gebeugte Form	2026-12-13
+wehrte	gebeugte Form	2026-12-13
+wehrten	gebeugte Form	2026-12-13
+wehrtürmen	gebeugte Form	2026-12-13
+weht	gebeugte Form	2026-12-13
+wehte	gebeugte Form	2026-12-13
+wehtun	gebeugte Form	2026-12-13
+wehtut	gebeugte Form	2026-12-13
+wei	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weibchens	gebeugte Form	2026-12-13
+weiber	gebeugte Form	2026-12-13
+weiberfastnacht	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weibergeschichte	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weibergeschwätz	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weibergetratsch	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiberherrschaft	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiberwirtschaft	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weibler	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weibliche	gebeugte Form	2026-12-13
+weiblichen	gebeugte Form	2026-12-13
+weiblicher	gebeugte Form	2026-12-13
+weibliches	gebeugte Form	2026-12-13
+weibsen	gebeugte Form	2026-12-13
+weibsleute	gebeugte Form	2026-12-13
+weichem	gebeugte Form	2026-12-13
+weichenstellung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weicher	gebeugte Form	2026-12-13
+weicheren	gebeugte Form	2026-12-13
+weichert	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weiches	gebeugte Form	2026-12-13
+weichgeklopft	gebeugte Form	2026-12-13
+weichgekocht	gebeugte Form	2026-12-13
+weichgespült	gebeugte Form	2026-12-13
+weichgezeichnet	gebeugte Form	2026-12-13
+weichherzigkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weichmütigkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weichs	gebeugte Form	2026-12-13
+weichseleiszeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weichselkirsche	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weicht	gebeugte Form	2026-12-13
+weichtiere	gebeugte Form	2026-12-13
+weida	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weidenbach	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weidener	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weidenfeller	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weidenkätzchen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weider	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weidewirtschaft	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weidmannsbrauch	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weidner	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weigand	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weigel	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weiger	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weigert	gebeugte Form	2026-12-13
+weigerte	gebeugte Form	2026-12-13
+weigerten	gebeugte Form	2026-12-13
+weiherschleife	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weihnachtliche	gebeugte Form	2026-12-13
+weihnachtlichen	gebeugte Form	2026-12-13
+weihnachtsabend	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsaktion	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsarbeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsbasar	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsbäume	gebeugte Form	2026-12-13
+weihnachtsbesuch	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsbraten	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsbrauch	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsbrief	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsbummel	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtschoral	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsengel	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsessen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsfeier	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsfeiern	gebeugte Form	2026-12-13
+weihnachtsferien	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsfreude	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsgebäck	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsglocke	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsgruß	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtshilfe	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsinsel	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtskaktus	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtskarte	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtskerze	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtskrippe	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtskugel	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtslicht	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtslieder	gebeugte Form	2026-12-13
+weihnachtsmänner	gebeugte Form	2026-12-13
+weihnachtsmarkt	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsmärkte	gebeugte Form	2026-12-13
+weihnachtsmenü	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsmesse	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsmonat	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsmotiv	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsmusik	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsnacht	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtspaket	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsparty	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtspause	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsplatte	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsrevue	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsrummel	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtssaison	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsspende	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsspiel	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsstadt	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsstern	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsstolle	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsstress	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsstube	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsstück	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtstanne	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtstisch	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtstrubel	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtsurlaub	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtswoche	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtswunder	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtswunsch	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtszauber	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihnachtszirkus	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiht	gebeugte Form	2026-12-13
+weihte	gebeugte Form	2026-12-13
+weihwasserbecken	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weihwasserkessel	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weikersheim	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weilerbach	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weilern	gebeugte Form	2026-12-13
+weilers	gebeugte Form	2026-12-13
+weilheim	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weilt	gebeugte Form	2026-12-13
+weilte	gebeugte Form	2026-12-13
+weimarer	gebeugte Form	2026-12-13
+weimars	gebeugte Form	2026-12-13
+weimer	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weinanbaugebiet	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weinbach	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weinbauern	gebeugte Form	2026-12-13
+weinbaugemeinde	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weinbauminister	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weinbaupräsident	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weinbaus	gebeugte Form	2026-12-13
+weinberge	gebeugte Form	2026-12-13
+weinbergen	gebeugte Form	2026-12-13
+weinbergschnecke	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weinbergsfläche	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weinblütenfest	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weinbruderschaft	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weindegustation	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weine	gebeugte Form	2026-12-13
+weinend	gebeugte Form	2026-12-13
+weinenden	gebeugte Form	2026-12-13
+weiner	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weinert	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weines	gebeugte Form	2026-12-13
+weingärten	gebeugte Form	2026-12-13
+weingüter	gebeugte Form	2026-12-13
+weinguts	gebeugte Form	2026-12-13
+weingutsbesitzer	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weinheim	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weinheimer	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weinherstellung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weinhold	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weinig	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weinmarktordnung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weinprämierung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weinpräsentation	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weinprobierstand	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weinreben	gebeugte Form	2026-12-13
+weinsberg	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weinsberger	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weinsheimer	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weinstadt	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weinsteinsäure	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weint	gebeugte Form	2026-12-13
+weinte	gebeugte Form	2026-12-13
+weinten	gebeugte Form	2026-12-13
+weintrauben	gebeugte Form	2026-12-13
+weintraubenkern	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weinverfälschung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weinzierl	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weir	Fremdwort/englische Form	2026-12-13
+weird	Fremdwort/englische Form	2026-12-13
+weisenauer	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weisenheim	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weiser	gebeugte Form	2026-12-13
+weishaupt	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weisheiten	gebeugte Form	2026-12-13
+weiß	Duplikat nach Umschreibung	2026-12-13
+weißbrotschnitte	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weisse	gebeugte Form	2026-12-13
+weiße	gebeugte Form	2026-12-13
+weißem	gebeugte Form	2026-12-13
+weissen	gebeugte Form	2026-12-13
+weißen	gebeugte Form	2026-12-13
+weissenbach	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weißenbach	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weißenberg	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weissenberger	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weißenburg	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weißenfels	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weissenhof	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weißenhorn	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weißenkirche	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weißensee	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weißenstein	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weissensteiner	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weißer	gebeugte Form	2026-12-13
+weißeritz	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weißes	gebeugte Form	2026-12-13
+weißflog	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weißhaarige	gebeugte Form	2026-12-13
+weißhaupt	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weißkirche	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weißliche	gebeugte Form	2026-12-13
+weißlichen	gebeugte Form	2026-12-13
+weißmann	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weißrussen	gebeugte Form	2026-12-13
+weißrussische	gebeugte Form	2026-12-13
+weißrussischen	gebeugte Form	2026-12-13
+weißrußland	Tippfehler/Altschreibung	2026-12-13
+weißrusslands	gebeugte Form	2026-12-13
+weißt	gebeugte Form	2026-12-13
+weißwurstäquator	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weist	gebeugte Form	2026-12-13
+weisungen	gebeugte Form	2026-12-13
+weisungsbefugnis	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weisungsgebunden	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weisungsgemäß	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weisweiler	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weitefeld	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weitem	gebeugte Form	2026-12-13
+weiten	gebeugte Form	2026-12-13
+weiterbearbeiten	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterbefördern	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterbehandeln	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterbehandlung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterbetreiben	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterbetrieben	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterbildungen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterblättern	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weitere	gebeugte Form	2026-12-13
+weiterem	gebeugte Form	2026-12-13
+weiterempfehlen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiteren	gebeugte Form	2026-12-13
+weiterentwickeln	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterentwickelt	gebeugte Form	2026-12-13
+weiterer	gebeugte Form	2026-12-13
+weitererzählen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiteres	gebeugte Form	2026-12-13
+weiterexistieren	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterflüstern	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterführende	gebeugte Form	2026-12-13
+weiterführenden	gebeugte Form	2026-12-13
+weiterführt	gebeugte Form	2026-12-13
+weiterführte	gebeugte Form	2026-12-13
+weitergab	gebeugte Form	2026-12-13
+weitergebaut	gebeugte Form	2026-12-13
+weitergefahren	gebeugte Form	2026-12-13
+weitergefeiert	gebeugte Form	2026-12-13
+weitergeführt	gebeugte Form	2026-12-13
+weitergegangen	gebeugte Form	2026-12-13
+weitergegeben	gebeugte Form	2026-12-13
+weitergehe	gebeugte Form	2026-12-13
+weitergeht	gebeugte Form	2026-12-13
+weitergekommen	gebeugte Form	2026-12-13
+weitergeleitet	gebeugte Form	2026-12-13
+weitergemacht	gebeugte Form	2026-12-13
+weitergereicht	gebeugte Form	2026-12-13
+weitergetragen	gebeugte Form	2026-12-13
+weitergibt	gebeugte Form	2026-12-13
+weitern	gebeugte Form	2026-12-13
+weiterschleppen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterschleusen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterschlummern	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterschlurfen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterschlürfen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterschreiben	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterschreiten	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterschwatzen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterschwimmen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterspazieren	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterstudieren	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weitertrainieren	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weitertransport	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weitertratschen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterveräußern	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterverbreiten	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weitervererbt	gebeugte Form	2026-12-13
+weiterverfolgen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterverfolgt	gebeugte Form	2026-12-13
+weiterverfolgung	gebeugte Form	2026-12-13
+weiterverhandeln	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterverhandelt	gebeugte Form	2026-12-13
+weiterverkaufen	gebeugte Form	2026-12-13
+weiterverkauft	gebeugte Form	2026-12-13
+weitervermieten	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weitervermietung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weitervermitteln	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weitervermittelt	gebeugte Form	2026-12-13
+weiterverweisen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterverwenden	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterverwendet	gebeugte Form	2026-12-13
+weiterverwendung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterverwertung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiterzuführen	gebeugte Form	2026-12-13
+weiterzugeben	gebeugte Form	2026-12-13
+weiterzukommen	gebeugte Form	2026-12-13
+weiterzuleiten	gebeugte Form	2026-12-13
+weiterzumachen	gebeugte Form	2026-12-13
+weites	gebeugte Form	2026-12-13
+weiteste	gebeugte Form	2026-12-13
+weitesten	gebeugte Form	2026-12-13
+weitet	gebeugte Form	2026-12-13
+weitete	gebeugte Form	2026-12-13
+weitgehende	gebeugte Form	2026-12-13
+weitgehenden	gebeugte Form	2026-12-13
+weitgehender	gebeugte Form	2026-12-13
+weitläufige	gebeugte Form	2026-12-13
+weitläufigen	gebeugte Form	2026-12-13
+weitläufigkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weiträumige	gebeugte Form	2026-12-13
+weiträumigen	gebeugte Form	2026-12-13
+weitreichende	gebeugte Form	2026-12-13
+weitreichenden	gebeugte Form	2026-12-13
+weitsichtigkeit	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weitsprunganlage	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weitsprunggrube	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weitverbreitete	gebeugte Form	2026-12-13
+weitverbreiteten	gebeugte Form	2026-12-13
+weizenbaum	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weizenbrötchen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weizengrießkleie	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weizsäcker	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+welche	gebeugte Form	2026-12-13
+welchem	gebeugte Form	2026-12-13
+welchen	gebeugte Form	2026-12-13
+welcher	gebeugte Form	2026-12-13
+welches	gebeugte Form	2026-12-13
+welcome	Fremdwort/englische Form	2026-12-13
+welfe	gebeugte Form	2026-12-13
+welfen	gebeugte Form	2026-12-13
+welfischen	gebeugte Form	2026-12-13
+welkend	gebeugte Form	2026-12-13
+well	Fremdwort/englische Form	2026-12-13
+wella	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wellblechbaracke	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wellblechgarage	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wellblechgedeckt	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wellblechhütte	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wellblechpalast	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weller	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+welles	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wellfleischessen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wellmann	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+wellnessbereich	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+wells	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+welpen	gebeugte Form	2026-12-13
+welsche	gebeugte Form	2026-12-13
+welschen	gebeugte Form	2026-12-13
+welschneudorf	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+welser	unbekannt (Familien-/Vor-/Kleinortsname)	2026-12-13
+weltabgeschieden	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weltalls	gebeugte Form	2026-12-13
+weltanschaulich	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weltanschauliche	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weltanschauungen	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
+weltausstellung	regelwidrig (Länge >14 oder <4 Buchstaben)	2026-12-13
