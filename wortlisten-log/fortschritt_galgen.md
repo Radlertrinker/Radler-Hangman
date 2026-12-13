@@ -353,3 +353,11 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
 - Hinzugefügt: 0 (davon Eigennamen: 0) · Umgeschrieben (ä/ö/ü/ß → ae/oe/ue/ss): 205
 - Unsichere Fälle (drin gelassen): `wattestepperei`, `wehrzollhaus`, `wegeskizze`, `weichsel­…`-Reihe, `weiherede`, `weizengrießkleie`, `weihnachtsshow`, `wasserkakao`, `wechselgerücht`, `wegbord`, `webe`
 - Hinweis: Das ist der letzte Tag des Zeitraums (Tag 14).
+
+### 2026-12-13 – ERGAENZEN – Tag 14 / Paket 7 (N–Z)
+- Paket 7 (N–Z): `wasserhaltig` – `zytologie` (Ergänzung über den ganzen Paketbereich)
+- **Geprüft bis:** `weltausstellung` (unverändert – im Modus ERGAENZEN wurden keine Bestandswörter geprüft)
+- Hinzugefügt: 4 (davon Eigennamen: 0) · Entfernt: 0
+  - Rund 170 kindgerechte Kandidaten gegen Liste (inkl. Umlaut-Schreibweisen) und Entfernt-Datei geprüft; Grundwortschatz praktisch vollständig vorhanden.
+  - Liste: wischmopp wollmaus zahnfee zahnseide
+- Unsichere Fälle: `zahnfee` (Wiktionary, nicht sicher im Duden)
