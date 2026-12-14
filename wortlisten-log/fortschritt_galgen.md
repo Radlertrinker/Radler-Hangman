@@ -344,3 +344,20 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
   - Rund 400 kindgerechte Kandidaten gegen Liste (inkl. Umlaut-Schreibweisen) und Entfernt-Datei geprüft; Grundwortschatz praktisch vollständig vorhanden, keine Schema-Komposita.
   - Liste: wachsmalstift wasserschildkroete
 - Unsichere Fälle: keine (Duden-Wörter nach eigener Kenntnis)
+
+### 2026-12-13 – BEREINIGEN – Tag 14 / Paket 7 (N–Z)
+- Paket 7 (N–Z): `wasserhaltig` – `zytologie`, geprüft in diesem Lauf: `wasserhaltig` – `weltausstellung` (2.000 Wörter, erster Lauf für dieses Paket)
+- **Geprüft bis:** `weltausstellung` (nächster BEREINIGEN-Lauf für Paket 7 N–Z setzt beim darauffolgenden Wort fort)
+- Entfernt: 603 (262 gebeugte Formen, 223 regelwidrig – Länge über 14 bzw. unter 4, 18 Fremdwörter/englische Formen, 5 Tippfehler/Altschreibung, 1 Duplikat)
+- Entfernt mit Grund „unbekannt“: 94 (nur Familien-/Vor-/Kleinortsnamen, z. B. `wattendorf`, `weinzierl`, `weißflog`; = 4,7 % der geprüften Wörter); Schema-Zusammensetzung: 0
+- Hinzugefügt: 0 (davon Eigennamen: 0) · Umgeschrieben (ä/ö/ü/ß → ae/oe/ue/ss): 205
+- Unsichere Fälle (drin gelassen): `wattestepperei`, `wehrzollhaus`, `wegeskizze`, `weichsel­…`-Reihe, `weiherede`, `weizengrießkleie`, `weihnachtsshow`, `wasserkakao`, `wechselgerücht`, `wegbord`, `webe`
+- Hinweis: Das ist der letzte Tag des Zeitraums (Tag 14).
+
+### 2026-12-13 – ERGAENZEN – Tag 14 / Paket 7 (N–Z)
+- Paket 7 (N–Z): `wasserhaltig` – `zytologie` (Ergänzung über den ganzen Paketbereich)
+- **Geprüft bis:** `weltausstellung` (unverändert – im Modus ERGAENZEN wurden keine Bestandswörter geprüft)
+- Hinzugefügt: 4 (davon Eigennamen: 0) · Entfernt: 0
+  - Rund 170 kindgerechte Kandidaten gegen Liste (inkl. Umlaut-Schreibweisen) und Entfernt-Datei geprüft; Grundwortschatz praktisch vollständig vorhanden.
+  - Liste: wischmopp wollmaus zahnfee zahnseide
+- Unsichere Fälle: `zahnfee` (Wiktionary, nicht sicher im Duden)
